@@ -47,8 +47,8 @@ Roteiro.registrar("capitulo35", {
     /* =================== CENA 1 — UM SEGUNDO =================== */
     // Cenário: quarto da SN e hall do prédio, quarta cedo. Música: leve, meio nervosa.
     c1_01: { roupa: "escolar", tipo: "narracao", cenario: "quarto-sn", transicao: "tempo", legenda: "Quarta, 6h30 — Cena 1", sprite: null, texto: "Quarta-feira. Ela acordou antes do despertador, e não foi por causa do Ren, nem da lojinha, nem de nada importante. Foi por causa de um segundo. Um segundo no chão do hall, que ela repassou umas quarenta vezes na cabeça antes de dormir e mais umas vinte agora, olhando para o teto.", proxima: "c1_02" },
-    c1_02: { tipo: "pensamento", texto: "Foi sem querer. Foi a queda. Bocas encostam em quedas. É física. A Hana deve ter uma tabela sobre isso.", proxima: "c1_03" },
-    c1_03: { tipo: "pensamento", texto: "Eu tenho vinte e oito anos por dentro. Eu já beijei gente. De verdade, de propósito. E nenhum desses beijos me deixou acordada às seis e meia da manhã por causa de um segundo.", proxima: "c1_04" },
+    c1_02: { tipo: "pensamento", texto: "Foi sem querer. Foi a queda. Bocas encostam em quedas. É a física.", proxima: "c1_03" },
+    c1_03: { tipo: "pensamento", texto: "Eu tenho vinte e oito anos por dentro, e esse foi o meu primeiro beijo, se é que podemos chamar assim...", proxima: "c1_04" },
     c1_04: { tipo: "narracao", texto: "Às sete em ponto, o celular vibra. Não precisa nem olhar. Ela olha mesmo assim.", proxima: "c1_05" },
     c1_05: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Tô embaixo.", proxima: "c1_06" },
     c1_06: { tipo: "pensamento", texto: "Duas palavras. Todo dia ele manda “Tô embaixo, desce”, ou “Tô embaixo, o tio mandou pão”. Hoje é só “Tô embaixo”. Ele também está esquisito.", proxima: "c1_07" },
@@ -61,7 +61,7 @@ Roteiro.registrar("capitulo35", {
     c1_13: { tipo: "narracao", texto: "Ele fala isso para a caixa de correio. Ela desce os três degraus devagar, pisando bem em cima da fita preta, um por um, e ele acompanha cada passo com o canto do olho, com o corpo meio virado, pronto para segurar.", proxima: "c1_14" },
     c1_14: { tipo: "narracao", texto: "Ela chega embaixo sem tropeçar. Os dois ficam parados, um na frente do outro, no mesmo lugar exato do chão onde ontem os dois estavam deitados. Os dois olham para o chão ao mesmo tempo. Os dois percebem que estão olhando para o chão ao mesmo tempo.", proxima: "c1_15" },
     c1_15: { quem: "kaito", texto: "...Capacete.", proxima: "c1_16" },
-    c1_16: { tipo: "narracao", texto: "Ele estende o capacete. Ela pega. Os dedos encostam. Ele solta tão rápido que o capacete quase cai, e os dois tentam pegar ao mesmo tempo, e as mãos se batem no ar, e o capacete cai mesmo assim, quicando no granito com um barulho oco.", proxima: "c1_17" },
+    c1_16: { tipo: "narracao", texto: "Ele estende o capacete. Ela pega. Os dedos encostam. Ele solta tão rápido que o capacete quase cai, e os dois tentam pegar ao mesmo tempo, batendo a testa um no outro, e o capacete cai mesmo assim, quicando no granito com um barulho oco.", proxima: "c1_17" },
     c1_17: { quem: "eu", texto: "A gente é muito ruim com esse hall.", proxima: "c1_18" },
     c1_18: { tipo: "narracao", texto: "O Kaito ri. Pelo nariz, curto, sem querer. E aí olha para ela, de verdade, pela primeira vez na manhã, e para de rir no meio, e desvia de novo.", proxima: "c1_cam_ont" },
     c1_cam_ont: { caminhos: [
@@ -135,7 +135,7 @@ Roteiro.registrar("capitulo35", {
     c3_13: { quem: "serena", texto: "Foi o maior erro da minha vida. E agora eu voltei. O meu pai voltou pro emprego antigo, e eu voltei pra essa escola, pra essa cidade, pra ele. Eu voltei por ele.", proxima: "c3_14" },
     c3_14: { quem: "serena", texto: "E quando eu chego, no primeiro dia, ele está parando a moto no portão pra tirar o capacete da cabeça de outra menina.", proxima: "c3_15" },
     c3_15: { tipo: "pensamento", texto: "Ex-namorada. Um ano e meio. O banco. E ele nunca falou. Nem uma vez. Nem quando a gente sentou no banco da árvore torta.", proxima: "c3_16" },
-    c3_16: { tipo: "pensamento", texto: "Eu tenho vinte e oito anos por dentro. Eu não devia sentir esse buraco no estômago por causa da ex de um menino de dezesseis. Mas eu estou sentindo. Inteiro.", proxima: "c3_17" },
+    c3_16: { tipo: "pensamento", texto: "Eu tenho vinte e oito anos por dentro. Eu não devia sentir esse buraco no estômago por causa da ex de dele. Mas eu estou sentindo. Inteiro.", proxima: "c3_17" },
     c3_17: { quem: "serena", texto: "Então eu vou pedir uma vez. Com educação. Sai de perto dele. Ele ainda gosta de mim. Eu sei que gosta. Eu conheço ele. Você conhece ele faz quanto tempo? Um mês?", proxima: "c3_esc2" },
 
     // ▶ ESCOLHA 2 — Com a Serena
@@ -218,7 +218,7 @@ Roteiro.registrar("capitulo35", {
     ], proxima: "c4_23" },
     c4_esp: { quem: "victor", texto: "Aliás. O inspetor geral foi embora ontem com o nariz vermelho. Eu vi da janela. Ele espirrou no carro. Fininho. Eu ri sozinho na aula de matemática e levei advertência. Valeu a pena.", proxima: "c4_23" },
     c4_23: { quem: "victor", texto: "Se ela te incomodar de novo, me avisa. Eu não bato em menina. Mas eu sei ser muito, muito chato. E ela me odeia desde o primeiro ano, porque eu chamava ela de “a patroa” na frente dele. Eu fico do lado dela no intervalo contando a história do Caramelo comendo o sofá. Ninguém aguenta.", proxima: "c4_24" },
-    c4_24: { quem: "eu", texto: "Isso é uma ameaça muito séria, Victor.", proxima: "c4_25" },
+    c4_24: { quem: "eu", texto: "Isso é uma ameaça muito séria, Victor. Haha", proxima: "c4_25" },
     c4_25: { quem: "victor", texto: "É a minha arma mais perigosa.", proxima: "c4_26" },
     c4_26: { tipo: "narracao", texto: "Ele coloca o pirulito de volta na boca e dá um tapinha no ombro dela com o dele, de leve, como quem diz “estou aqui” sem precisar dizer. Depois levanta e vai embora antes que ela consiga responder.", proxima: "c5_01" },
 
@@ -467,7 +467,7 @@ Roteiro.registrar("capitulo35", {
     // (todas as rotas continuam aqui)
     r_fim: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Quarta, 23h", sprite: null, texto: "Mais tarde, no escuro do quarto, ela pensa na Serena. No banco da árvore torta, que era “nosso”. Em onze quilômetros a pé no dia do aniversário. Na mão dela no braço dele, e no braço dele que não saiu.", proxima: "f_02" },
     f_02: { tipo: "pensamento", texto: "“Ele sempre volta.” Ela disse. Duas vezes no nono ano. Em uma semana.", proxima: "f_03" },
-    f_03: { tipo: "pensamento", texto: "Amanhã ele vai no banco. Ou não vai. E eu vou estar no pátio, vendo. Igual uma idiota. Igual uma menina de dezesseis anos de verdade.", proxima: "f_04" },
+    f_03: { tipo: "pensamento", texto: "Amanhã ele vai no banco. Ou não vai. E eu vou estar no pátio, vendo. Igual uma idiota. Igual uma menininha", proxima: "f_04" },
     f_04: { tipo: "pensamento", texto: "O que me assusta não é ela. É o “eu não sei” dele. É ele ter ficado branco no portão. Ninguém fica branco por uma coisa que acabou.", proxima: "f_05" },
     f_05: { tipo: "pensamento", texto: "Um segundo. Ainda.", proxima: "ep_fim" },
 

@@ -9,11 +9,11 @@
  *
  *  O QUE ACONTECE
  *    • Manhã: o Kaito busca a SN de moto, como todo dia. Ela ensaiou falar do "beijo" de um segundo
- *      (ela quer mais, mas não pode dizer isso). Não consegue. No portão, a Serena dá bom dia pro Kaito,
- *      e ele responde pelo nome, porque a SN mandou ontem. A SN se arrepende de ter mandado.
+ *      (ela quer mais, mas não pode dizer isso). Não consegue. No portão, a Serena (a ex) dá bom dia e marca
+ *      o intervalo "no banco". O Kaito: "Eu vou. Só pra conversar."
  *    • Aula de geografia: a professora pega no pé da SN e da Mio por conversarem e passa um trabalho de dez
  *      páginas, em dupla, para amanhã. Bacia hidrográfica.
- *    • Intervalo: a Serena senta do lado do Kaito no banco e leva marmita "sem cenoura". Ele come.
+ *    • Intervalo: a Serena senta no "nosso banco" com o yakisoba do nono ano. Ele come. Mão dela na dele, 3 segundos.
  *      A SN odeia. O Blake percebe ("você está quebrando o lápis"). O Victor traz notícias.
  *    • O Ren tenta se aproximar. Na biblioteca, ele deixa um livro marcado na mesa dela. Fala pouco. Ela corta.
  *    • Tarde inteira na biblioteca com a Mio, surtando com o trabalho. O Ryuji aparece com coxinha e entende
@@ -35,7 +35,7 @@
  *    Biblioteca → "clube-leitura" · Lojinha / rua → "beco-mercado" · Quarto → "quarto-sn"
  *
  *  FLAGS DE CAPÍTULOS ANTERIORES USADAS (com caminhos)
- *    Rota_*, Oi_Serena, Nao_esqueci, Voce_esqueceu, Guardou_cartao.
+ *    Rota_*, Vai_conversar, Nao_esqueci, Voce_esqueceu, Guardou_cartao.
  *
  *  Crie a entrada "capitulo36" em dados/capitulos.js.
  */
@@ -50,7 +50,7 @@ Roteiro.registrar("capitulo36", {
     c1_03: { quem: "eu", texto: "“E aí, Kaito, lembra do hall? Haha.” Não. Pior. Muito pior.", proxima: "c1_04" },
     c1_04: { quem: "eu", texto: "“Kaito, aquele segundo. Eu queria mais uns. Segundos. Tipo, vários.”", proxima: "c1_05" },
     c1_05: { tipo: "narracao", texto: "Ela larga a escova em cima da cômoda e cobre o rosto com as duas mãos.", proxima: "c1_06" },
-    c1_06: { tipo: "pensamento", texto: "Eu não posso falar isso. Eu não posso falar nada disso. Ontem ele começou “ontem, no hall” e desviou pra fita preta. Se ele desviou, e eu falo que quero mais, eu viro a maluca do hall.", proxima: "c1_cam_msg" },
+    c1_06: { tipo: "pensamento", texto: "Eu não posso falar isso. Eu não posso falar nada disso. Ontem ele falou “não teve nada a ver com ela”. E depois falou “ela foi importante”. E depois “eu não sei”. Se eu falo que quero mais, e ele não sabe, eu viro a maluca do hall. A que ficou no lugar de alguém.", proxima: "c1_cam_msg" },
     c1_cam_msg: { caminhos: [
       { flag: "Nao_esqueci", proxima: "c1_esq" },
       { flag: "Voce_esqueceu", proxima: "c1_sal" }
@@ -68,51 +68,48 @@ Roteiro.registrar("capitulo36", {
     c1_15: { quem: "eu", texto: "...sobre esse pão de queijo. Ele está com cara de bom.", proxima: "c1_16" },
     c1_16: { quem: "kaito", texto: "Ele é bom. O tio fez de novo com queijo de verdade.", proxima: "c1_17" },
     c1_17: { tipo: "pensamento", texto: "Pão de queijo. Eu desviei pro pão de queijo. Ontem ele desviou pra fita preta. A gente é um casal de covardes. Não. A gente não é um casal. A gente é dois covardes separados.", proxima: "c1_18" },
-    c1_18: { tipo: "narracao", cenario: "saida-colegio", transicao: "tempo", sprite: null, texto: "Na frente da escola, ele para no meio-fio do portão, como sempre. E a Serena está no muro, como sempre. Só que hoje ela não está olhando para a SN.", proxima: "c1_19" },
-    c1_19: { tipo: "narracao", sprite: "serena", texto: "Ela desencosta do muro quando o Kaito tira o capacete. Vem andando até a moto, com o cabelo comprido balançando, os chaveiros da mochila tilintando, e um sorriso que hoje é bonito de verdade, sem nada de ameaça.", proxima: "c1_20" },
-    c1_20: { quem: "serena", texto: "Bom dia, Kaito.", proxima: "c1_cam_oi" },
-    c1_cam_oi: { caminhos: [
-      { flag: "Oi_Serena", proxima: "c1_oi" }
-    ], proxima: "c1_semoi" },
-    c1_oi: { quem: "kaito", sprite: "kaito", texto: "...Bom dia, Serena.", proxima: "c1_oi2" },
-    c1_oi2: { tipo: "pensamento", texto: "Ele respondeu pelo nome. Porque ontem eu mandei. Eu falei “fala com ela, um oi, só um oi, pelo nome”. Eu. Eu fiz isso. Eu sou a pessoa mais burra desse portão.", proxima: "c1_21" },
-    c1_semoi: { quem: "kaito", sprite: "kaito", texto: "...Bom dia. Serena. Né? Do bolo.", proxima: "c1_semoi2" },
-    c1_semoi2: { tipo: "pensamento", texto: "“Do bolo.” Ele lembrou. Ontem ele não lembrava, e hoje ele lembra, porque eu expliquei pra ele no portão. Eu. Eu fiz isso. Eu sou a pessoa mais burra desse portão.", proxima: "c1_21" },
-    c1_21: { tipo: "narracao", sprite: "serena", texto: "A Serena fica vermelha, de felicidade, e não esconde. Ela olha para a SN por cima do ombro do Kaito. E agora o sorriso tem uma ponta de vitória, pequena, afiada.", proxima: "c1_22" },
-    c1_22: { quem: "serena", texto: "Eu fiz uma coisa pra você. Eu te entrego no intervalo. Tchau, Kaito.", proxima: "c1_23" },
-    c1_23: { tipo: "narracao", sprite: null, texto: "E vai embora para o portão, com as duas amigas atrás, que olham para trás e riem baixinho. O Kaito fica parado com o capacete na mão, sem entender absolutamente nada.", proxima: "c1_24" },
-    c1_24: { sprite: "kaito", quem: "kaito", texto: "Ela fez uma coisa pra mim?", proxima: "c1_25" },
-    c1_25: { quem: "eu", texto: "Parece que sim.", proxima: "c1_26" },
-    c1_26: { quem: "kaito", texto: "Por quê?", proxima: "c1_27" },
-    c1_27: { tipo: "pensamento", texto: "Porque ela gosta de você desde o primeiro ano, seu tapado. Porque você deu bom dia pelo nome. Porque você é o único menino da escola que não percebe quando uma menina leva bolo de aniversário.", proxima: "c1_esc1" },
+    c1_18: { tipo: "narracao", cenario: "saida-colegio", transicao: "tempo", sprite: null, texto: "Na frente da escola, ele para no meio-fio do portão, como sempre. E a Serena está no muro, como ontem. Só que hoje ela não está olhando para a SN. Ela está olhando só para ele.", proxima: "c1_19" },
+    c1_19: { tipo: "narracao", sprite: "serena", texto: "Ela desencosta do muro quando o Kaito tira o capacete. Vem andando até a moto, devagar, com o cabelo comprido balançando, e um sorriso que hoje é outro. Não é ameaça. É o sorriso de quem já fez isso mil vezes. De quem sabe exatamente o efeito.", proxima: "c1_20" },
+    c1_20: { quem: "serena", texto: "Bom dia, Kaito.", proxima: "c1_20b" },
+    c1_20b: { quem: "kaito", sprite: "kaito", texto: "...Bom dia.", proxima: "c1_20c" },
+    c1_20c: { quem: "serena", sprite: "serena", texto: "Intervalo. No banco. Eu trouxe uma coisa. Você vai lembrar.", proxima: "c1_21" },
+    c1_21: { sprite: "serena", tipo: "narracao", texto: "Ela olha para a SN por cima do ombro dele. Não é vitória ainda. É uma promessa de vitória. Pequena, afiada.", proxima: "c1_23" },
+    c1_23: { tipo: "narracao", sprite: null, texto: "E vai embora para o portão, com as duas amigas atrás, que olham para trás e riem baixinho. O Kaito fica parado com o capacete na mão, olhando para o portão por onde ela entrou.", proxima: "c1_cam_conv" },
+    c1_cam_conv: { caminhos: [
+      { flag: "Vai_conversar", proxima: "c1_conv" }
+    ], proxima: "c1_24" },
+    c1_conv: { tipo: "pensamento", texto: "“Vai conversar com ela, Kaito. Vocês precisam.” Eu falei isso ontem. Eu. Com a minha boca. Eu sou a pessoa mais burra desse portão.", proxima: "c1_24" },
+    c1_24: { quem: "kaito", sprite: "kaito", texto: "Eu vou. No intervalo. Só pra conversar.", proxima: "c1_25" },
+    c1_25: { tipo: "narracao", texto: "Ele fala para o chão. Não para ela. Como quem pede licença e avisa ao mesmo tempo.", proxima: "c1_27" },
+    c1_27: { tipo: "pensamento", texto: "“Só pra conversar.” Com a ex. Que voltou de outra cidade por causa dele. No banco que era deles. Claro. Só conversar.", proxima: "c1_esc1" },
 
     // ▶ ESCOLHA 1 — No portão
     c1_esc1: { escolhas: [
-      { texto: "A. “Sei lá, Kaito. Vai ver ela é muito educada.” Com a voz mais doce e mais falsa do mundo.", proxima: "c1_1a_1", pontos: { kaito: 1 }, flags: ["Voz_falsa"] },
-      { texto: "B. “Porque você deu bom dia pra ela.” E entrar pelo portão sem esperar resposta.", proxima: "c1_1b_1", pontos: { kaito: 2 }, flags: ["Entrou_sem_esperar"] },
-      { texto: "C. Pegar o pão de queijo da mão dele e morder. “Não sei. Tchau.” De boca cheia.", proxima: "c1_1c_1", pontos: { kaito: 2 }, flags: ["Roubou_pao"] }
+      { texto: "A. “Vai. Conversa.” Com a voz mais doce e mais falsa do mundo.", proxima: "c1_1a_1", pontos: { kaito: 1 }, flags: ["Voz_falsa"] },
+      { texto: "B. “Você não precisa me avisar, Kaito. Ela é sua ex. Não eu.” E entrar sem esperar resposta.", proxima: "c1_1b_1", pontos: { kaito: 2 }, flags: ["Entrou_sem_esperar"] },
+      { texto: "C. Pegar o pão de queijo da mão dele e morder. “Boa conversa. Tchau.” De boca cheia.", proxima: "c1_1c_1", pontos: { kaito: 2 }, flags: ["Roubou_pao"] }
     ]},
-    c1_1a_1: { quem: "eu", texto: "Sei lá, Kaito. Vai ver ela é muito educada.", proxima: "c1_1a_2" },
+    c1_1a_1: { quem: "eu", texto: "Vai. Conversa.", proxima: "c1_1a_2" },
     c1_1a_2: { tipo: "narracao", texto: "Ela fala com uma voz tão doce que dá cárie. O Kaito franze a testa, olhando para ela como quem olha para uma panela que está fazendo um barulho estranho.", proxima: "c1_1a_3" },
     c1_1a_3: { quem: "kaito", texto: "...Você está brava?", proxima: "c1_1a_4" },
     c1_1a_4: { quem: "eu", texto: "Eu? Imagina. Eu estou ótima. Eu estou maravilhosa. Bom dia de aula.", proxima: "c1_28" },
-    c1_1b_1: { quem: "eu", texto: "Porque você deu bom dia pra ela.", proxima: "c1_1b_2" },
-    c1_1b_2: { tipo: "narracao", texto: "Ela vira e entra pelo portão sem olhar para trás. Atrás dela, ela escuta o Kaito falar “mas você que mandou...”, baixinho, confuso, para ninguém.", proxima: "c1_28" },
+    c1_1b_1: { quem: "eu", texto: "Você não precisa me avisar, Kaito. Ela é sua ex. Não eu.", proxima: "c1_1b_2" },
+    c1_1b_2: { tipo: "narracao", texto: "Ela vira e entra pelo portão sem olhar para trás. Atrás dela, ela escuta o Kaito chamar o nome dela uma vez. Baixo. Ela não para.", proxima: "c1_28" },
     c1_1c_1: { tipo: "narracao", texto: "Ela pega o pão de queijo da mão dele e dá uma mordida enorme.", proxima: "c1_1c_2" },
-    c1_1c_2: { quem: "eu", texto: "Não sei. Tchau.", proxima: "c1_1c_3" },
+    c1_1c_2: { quem: "eu", texto: "Boa conversa. Tchau.", proxima: "c1_1c_3" },
     c1_1c_3: { tipo: "narracao", texto: "Sai de boca cheia, com metade do pão de queijo dele na mão. O Kaito fica olhando para a própria mão vazia, depois para ela indo embora, depois para a mão de novo.", proxima: "c1_28" },
 
     // (todas as opções continuam aqui)
-    c1_28: { tipo: "pensamento", texto: "Eu não estou com ciúme. Eu tenho vinte e oito anos por dentro. Mulher de vinte e oito anos não tem ciúme de menina de dezesseis com chaveiro na mochila.", proxima: "c1_29" },
+    c1_28: { tipo: "pensamento", texto: "Eu não estou com ciúme. Eu tenho vinte e oito anos por dentro. Mulher de vinte e oito anos não tem ciúme da ex de um menino de dezesseis.", proxima: "c1_29" },
     c1_29: { tipo: "pensamento", texto: "Eu estou com muito ciúme.", proxima: "c2_01" },
 
     /* =================== CENA 2 — A PROFESSORA =================== */
     // Cenário: sala de aula, aula de geografia. Música: tensa, cômica.
     c2_01: { tipo: "narracao", cenario: "sala-de-aula", transicao: "tempo", legenda: "Geografia — Cena 2", sprite: null, texto: "A aula de geografia é a primeira. A professora de geografia é conhecida na escola inteira por três coisas: o coque perfeito, a caneta vermelha, e a capacidade de ouvir um cochicho do outro lado da sala com as costas viradas.", proxima: "c2_02" },
-    c2_02: { tipo: "narracao", sprite: "mio", texto: "A Mio, do lado, rabisca no caderno e passa para ela: “O QUE ACONTECEU NO PORTÃO. A REDE DE FOFOCA DISSE QUE A SERENA DEU BOM DIA PRO KAITO E ELE RESPONDEU.”", proxima: "c2_03" },
-    c2_03: { quem: "eu", texto: "Ele respondeu porque eu mandei.", proxima: "c2_04" },
-    c2_04: { quem: "mio", texto: "Você mandou?! Por quê?!", proxima: "c2_05" },
-    c2_05: { quem: "eu", texto: "Porque eu sou uma pessoa boa e burra.", proxima: "c2_06" },
+    c2_02: { tipo: "narracao", sprite: "mio", texto: "A Mio, do lado, rabisca no caderno e passa para ela: “A REDE DE FOFOCA ESTÁ DIZENDO QUE A SERENA É EX DO KAITO. EX!!! E QUE VAI TER CONVERSA NO BANCO NO INTERVALO.”", proxima: "c2_03" },
+    c2_03: { quem: "eu", texto: "É verdade. Um ano e meio.", proxima: "c2_04" },
+    c2_04: { quem: "mio", texto: "E ele nunca te falou?! Um ano e meio?!", proxima: "c2_05" },
+    c2_05: { quem: "eu", texto: "Ele não fala de nada que dói. Foi o que ela disse.", proxima: "c2_06" },
     c2_06: { quem: "desconhecido", rotulo: "Professora de geografia", texto: "SN. Mio.", proxima: "c2_07" },
     c2_07: { tipo: "narracao", sprite: null, texto: "A professora não vira. Ela continua escrevendo no quadro, de costas, e mesmo assim as duas param de respirar.", proxima: "c2_08" },
     c2_08: { quem: "desconhecido", rotulo: "Professora de geografia", texto: "Essa é a terceira semana seguida que vocês duas conversam na minha aula. E ontem a professora de português me contou que a SN respondeu “fita preta” numa pergunta sobre metáfora.", proxima: "c2_09" },
@@ -120,7 +117,7 @@ Roteiro.registrar("capitulo36", {
     c2_10: { quem: "desconhecido", rotulo: "Professora de geografia", texto: "Já que vocês têm tanta coisa pra conversar, vocês vão conversar sobre bacia hidrográfica. Trabalho em dupla. Dez páginas. Escrito à mão. Com mapa desenhado. Para amanhã, primeira aula.", proxima: "c2_11" },
     c2_11: { quem: "mio", texto: "Amanhã?! Dez páginas até amanhã?!", proxima: "c2_12" },
     c2_12: { quem: "desconhecido", rotulo: "Professora de geografia", texto: "Doze, se continuar falando.", proxima: "c2_13" },
-    c2_13: { tipo: "narracao", texto: "A Mio fecha a boca com tanta força que dá para ouvir os dentes. A Hana, do outro lado, já está abrindo o caderno de gatinho numa página nova, com cara de quem vai montar um cronograma de resgate.", proxima: "c2_14" },
+    c2_13: { tipo: "narracao", texto: "A Mio fecha a boca com tanta força que dá para ouvir os dentes. A Hana, do outro lado, não fala nada. Só olha para a SN, um olhar comprido, quieto, de quem percebe mais do que diz. E escreve no canto do caderno de gatinho, virado para ela: “Você está bem?”", proxima: "c2_14" },
     c2_14: { tipo: "narracao", sprite: "takeo:machucado", texto: "Da carteira de trás, o Takeo cutuca o ombro dela com a mão boa, e sussurra tão baixo que só ela ouve.", proxima: "c2_15" },
     c2_15: { quem: "takeo", sprite: "takeo:machucado", texto: "Eu estou de plantão na biblioteca hoje à tarde. Eu reservo a mesa do canto pra vocês. A que tem tomada. E eu sei onde ficam os atlas.", proxima: "c2_16" },
     c2_16: { quem: "eu", texto: "Takeo, você é um anjo.", proxima: "c2_17" },
@@ -132,25 +129,26 @@ Roteiro.registrar("capitulo36", {
     // Cenário: pátio dos fundos, intervalo. Música: leve, depois irritada.
     c3_01: { tipo: "narracao", cenario: "patio-fundos", transicao: "tempo", legenda: "Intervalo — Cena 3", sprite: null, texto: "No intervalo, ela desce para o pátio dos fundos com a Mio, e as duas sentam no muro baixo do lado do bebedouro com o caderno aberto, tentando começar o trabalho. A Mio escreve “Bacia hidrográfica é” e para.", proxima: "c3_02" },
     c3_02: { quem: "mio", texto: "Bacia hidrográfica é... o quê? Uma bacia? De água? Tipo de lavar roupa?", proxima: "c3_03" },
-    c3_03: { tipo: "narracao", texto: "A SN não responde. Ela está olhando para o banco de concreto do lado da árvore torta. O banco onde ela come com o Blake. Onde hoje está o Kaito, sozinho, de pernas abertas, comendo um onigiri do tio.", proxima: "c3_04" },
-    c3_04: { tipo: "narracao", sprite: "serena", texto: "E onde, agora, chega a Serena. Com uma marmita de plástico rosa, embrulhada num pano de prato com laço. Ela senta do lado dele. Não longe. Do lado.", proxima: "c3_05" },
-    c3_05: { quem: "serena", texto: "Eu fiz pra você. Yakisoba. Sem cenoura. Eu lembrei que você não gosta de cenoura.", proxima: "c3_06" },
+    c3_03: { tipo: "narracao", texto: "A SN não responde. Ela está olhando para o banco de concreto do lado da árvore torta. O banco onde ela come com o Blake. O banco que, segundo a Serena, era “o nosso banco”. Onde hoje está o Kaito, sozinho, de pernas abertas, com os cotovelos nos joelhos, esperando.", proxima: "c3_04" },
+    c3_04: { tipo: "narracao", sprite: "serena", texto: "E onde, agora, chega a Serena. Com uma marmita de plástico rosa, embrulhada num pano de prato com laço. Ela senta do lado dele. Não longe. Do lado. No canto esquerdo do banco, que ela ocupa sem pensar, como quem volta para casa.", proxima: "c3_05" },
+    c3_05: { quem: "serena", texto: "Yakisoba. Sem cenoura. Igual eu fazia no nono ano, quando você ia lá em casa depois do treino.", proxima: "c3_06" },
     c3_06: { tipo: "narracao", texto: "A voz dela chega até o muro do bebedouro. Todo mundo no pátio está ouvindo, porque a rede de fofoca está trabalhando ao vivo hoje.", proxima: "c3_07" },
-    c3_07: { tipo: "narracao", sprite: "kaito", texto: "O Kaito olha para a marmita. Olha para a Serena. Olha para a marmita de novo, com a cara de quem está tentando lembrar quando foi que ele contou que não gosta de cenoura.", proxima: "c3_08" },
-    c3_08: { quem: "kaito", texto: "...Como você sabe que eu não gosto de cenoura?", proxima: "c3_09" },
-    c3_09: { quem: "serena", sprite: "serena", texto: "O bolo. Do primeiro ano. Você deu pro Ryuji. Eu perguntei pra ele por quê.", proxima: "c3_10" },
-    c3_10: { tipo: "narracao", sprite: "kaito", texto: "O Kaito fica em silêncio um tempo. Depois pega a marmita. Abre. Pega os hashis. E come. Ele come o yakisoba sem cenoura da Serena, no banco da árvore torta, na frente do pátio inteiro.", proxima: "c3_11" },
-    c3_11: { quem: "kaito", texto: "...Está bom. Obrigado.", proxima: "c3_12" },
-    c3_12: { tipo: "narracao", sprite: "serena", texto: "A Serena sorri tanto que parece que vai explodir. Ela não fala mais nada. Só fica sentada do lado, olhando ele comer, com as mãos no colo.", proxima: "c3_13" },
+    c3_07: { tipo: "narracao", sprite: "kaito", texto: "O Kaito olha para a marmita. Muito tempo. Com a cara de quem está vendo uma coisa que achou que não ia ver nunca mais.", proxima: "c3_08" },
+    c3_08: { quem: "kaito", texto: "...Você lembra.", proxima: "c3_09" },
+    c3_09: { quem: "serena", sprite: "serena", texto: "Eu lembro de tudo, Kaito. Do banco. Da bicicleta. Do seu aniversário de quinze. Eu pensei nisso todo dia, lá. Todo dia.", proxima: "c3_10" },
+    c3_10: { tipo: "narracao", sprite: "kaito", texto: "O Kaito fica em silêncio um tempo. Depois pega a marmita. Abre. Pega os hashis. E come. Devagar. Como quem come uma lembrança. No banco da árvore torta, na frente do pátio inteiro.", proxima: "c3_11" },
+    c3_11: { tipo: "narracao", texto: "Ela fala baixinho com ele. Ele não responde muito. Mas ouve. E, num momento, a Serena coloca a mão em cima da mão dele, no banco. Ele para de comer. Fica olhando para a mão dela. Um segundo. Dois. Três.", proxima: "c3_12" },
+    c3_12: { tipo: "narracao", sprite: "serena", texto: "Só no quarto segundo ele puxa a mão. Devagar. Não com raiva. Com cuidado. A Serena sorri mesmo assim. Porque ela contou os três segundos. A SN também contou.", proxima: "c3_13" },
     c3_13: { tipo: "narracao", sprite: null, efeito: "tremor", texto: "Do muro do bebedouro, faz um estalo seco. A Mio olha para baixo. O lápis da SN está partido ao meio. As duas metades na mão dela. Ela nem percebeu que estava apertando.", proxima: "c3_14" },
     c3_14: { quem: "mio", sprite: "mio", texto: "...SN. Você quebrou o lápis.", proxima: "c3_15" },
     c3_15: { quem: "eu", texto: "Ele era fraco. Era um lápis muito fraco.", proxima: "c3_16" },
-    c3_16: { tipo: "pensamento", texto: "Ele comeu. Ele pegou a marmita e comeu. Ele nem pergunta quando o tio manda pão de queijo pra mim, ele só entrega. E agora ele está comendo yakisoba rosa de laço.", proxima: "c3_17" },
-    c3_17: { tipo: "pensamento", texto: "Eu não tenho direito nenhum de ficar brava. Ele não é meu. A gente não é nada. Foi um segundo sem querer num hall.", proxima: "c3_18" },
+    c3_16: { tipo: "pensamento", texto: "Ele comeu. Ele pegou a marmita e comeu. E deixou a mão dela em cima da dele três segundos. Três. Eu contei.", proxima: "c3_17" },
+    c3_17: { tipo: "pensamento", texto: "Eu não tenho direito nenhum de ficar brava. Ele não é meu. A gente não é nada. Foi um segundo sem querer num hall. Ela teve um ano e meio.", proxima: "c3_18" },
     c3_18: { tipo: "pensamento", texto: "Eu estou muito brava.", proxima: "c3_19" },
-    c3_19: { tipo: "narracao", sprite: "blake", texto: "Alguém senta do outro lado dela no muro. É o Blake, com a lancheira térmica azul, que foi expulso do próprio banco e não reclamou. Ele olha para o lápis quebrado na mão dela. Depois para o banco. Depois para ela.", proxima: "c3_20" },
-    c3_20: { quem: "blake", texto: "Ela pegou o meu banco.", proxima: "c3_21" },
-    c3_21: { quem: "eu", texto: "Ela pegou o seu banco.", proxima: "c3_22" },
+    c3_19: { tipo: "narracao", sprite: "blake", texto: "Alguém senta do outro lado dela no muro. É o Blake, com a lancheira térmica azul, que saiu do banco quando viu a Serena chegando e não reclamou. Ele olha para o lápis quebrado na mão dela. Depois para o banco. Depois para ela.", proxima: "c3_20" },
+    c3_20: { quem: "blake", texto: "Ela pegou o banco.", proxima: "c3_21" },
+    c3_21: { quem: "eu", texto: "Ela disse que era o banco deles.", proxima: "c3_21b" },
+    c3_21b: { quem: "blake", texto: "Era. Antes de ser meu. Eu sentei lá porque ninguém mais sentava, depois que ela foi embora.", proxima: "c3_22" },
     c3_22: { quem: "blake", texto: "E você quebrou um lápis.", proxima: "c3_23" },
     c3_23: { quem: "eu", texto: "O lápis era fraco, Blake.", proxima: "c3_24" },
     c3_24: { tipo: "narracao", texto: "Ele não fala nada. Ele abre a lancheira, tira um lápis novo do bolso de fora, que ele sempre carrega porque perde lápis o tempo todo, e coloca na mão dela, no lugar das duas metades.", proxima: "c3_25" },
@@ -165,7 +163,7 @@ Roteiro.registrar("capitulo36", {
     c3_2a_1: { tipo: "narracao", texto: "Ela aperta o lápis com força. Muita força. Ele não quebra. É de marcenaria mesmo. Ela olha para ele com uma decepção sincera.", proxima: "c3_2a_2" },
     c3_2a_2: { quem: "blake", texto: "Eu sabia que você ia tentar.", proxima: "c3_2a_3" },
     c3_2a_3: { tipo: "narracao", texto: "Ele fala isso olhando para a frente, e ela vê o canto da boca dele tremer, e de repente ela está rindo, e a raiva diminui um pouco, só um pouco, o suficiente para ela conseguir respirar.", proxima: "c3_26" },
-    c3_2b_1: { quem: "eu", texto: "Você não vai falar nada? Do banco? Ela tomou o seu banco.", proxima: "c3_2b_2" },
+    c3_2b_1: { quem: "eu", texto: "Você não vai falar nada? Ela sentou no lugar dela como se nunca tivesse saído.", proxima: "c3_2b_2" },
     c3_2b_2: { quem: "blake", texto: "O banco não é meu. Eu só sento lá.", proxima: "c3_2b_3" },
     c3_2b_3: { tipo: "narracao", texto: "Ele fala isso devagar, olhando para o Kaito e a Serena, e depois olha para ela, de lado, um segundo a mais.", proxima: "c3_2b_4" },
     c3_2b_4: { quem: "blake", texto: "Tem coisa que a gente acha que é da gente porque está acostumado. Não quer dizer que é.", proxima: "c3_2b_5" },
@@ -176,9 +174,9 @@ Roteiro.registrar("capitulo36", {
 
     // (todas as opções continuam aqui)
     c3_26: { tipo: "narracao", sprite: "victor", texto: "O Victor aparece correndo do bloco C, com o pirulito na boca e o celular na mão, e para na frente das duas, ofegante.", proxima: "c3_27" },
-    c3_27: { quem: "victor", texto: "Boletim da rede. A Serena acordou às cinco da manhã pra fazer o yakisoba. As amigas dela contaram pra menina do primeiro ano, que contou pra moça da cantina, que contou pra mim. Ela pesquisou receita. Ela fez três vezes até ficar bom.", proxima: "c3_28" },
+    c3_27: { quem: "victor", texto: "Boletim da rede. A Serena acordou às cinco da manhã pra fazer o yakisoba. As amigas dela contaram pra menina do primeiro ano, que contou pra moça da cantina, que contou pra mim. Ela ligou pra mãe dela pra lembrar a receita do nono ano. Ela fez três vezes até ficar igual.", proxima: "c3_28" },
     c3_28: { quem: "mio", sprite: "mio", texto: "Três vezes?", proxima: "c3_29" },
-    c3_29: { quem: "victor", texto: "A primeira queimou, a segunda ficou salgada. A terceira é essa. O líder está comendo a terceira tentativa da Serena.", proxima: "c3_30" },
+    c3_29: { quem: "victor", texto: "A primeira queimou, a segunda ficou salgada. A terceira é essa. O líder está comendo o nono ano de novo. Ai. Eu não queria ter falado isso em voz alta.", proxima: "c3_30" },
     c3_30: { tipo: "narracao", texto: "Ele olha para a SN. Para o lápis de marcenaria na mão dela. Para as duas metades do lápis quebrado no colo. E o sorriso torto dele diminui um pouco.", proxima: "c3_31" },
     c3_31: { quem: "victor", texto: "...Você quer que eu vá lá contar a história do Caramelo comendo o sofá? Eu ofereci. Eu estou oferecendo. É a minha arma mais perigosa.", proxima: "c3_32" },
     c3_32: { quem: "eu", texto: "Não, Victor. Deixa.", proxima: "c3_33" },
@@ -199,7 +197,7 @@ Roteiro.registrar("capitulo36", {
     c4_08: { quem: "eu", texto: "Você precisa de diploma pra ser locutora.", proxima: "c4_09" },
     c4_09: { quem: "mio", sprite: "mio", texto: "Não precisa! Precisa? Eu não sei! Eu não sei nada! Eu não sei nem o que é jusante!", proxima: "c4_10" },
     c4_10: { tipo: "narracao", sprite: null, texto: "Uma sombra cai em cima da mesa. Alguém parou do lado delas. A SN levanta os olhos.", proxima: "c4_11" },
-    c4_11: { tipo: "narracao", sprite: "ren", texto: "É o Ren.", proxima: "c4_12" },
+    c4_11: { sprite: "ren", tipo: "narracao", texto: "É o Ren.", proxima: "c4_12" },
     c4_12: { tipo: "narracao", texto: "De uniforme, com a mochila num ombro, com um livro na mão. Um livro grosso, de capa azul, com uma tira de papel marcando uma página no meio. Ele coloca o livro em cima da mesa, do lado do caderno dela. Sem barulho.", proxima: "c4_13" },
     c4_13: { quem: "ren", texto: "Página cento e doze. Tem o mapa.", proxima: "c4_14" },
     c4_14: { tipo: "narracao", texto: "A Mio fica completamente parada, com a caneta no ar. Na mesa do balcão, o Takeo para de carimbar e fica olhando.", proxima: "c4_15" },
@@ -259,13 +257,13 @@ Roteiro.registrar("capitulo36", {
     c5_19: { quem: "ryuji", sprite: "ryuji", texto: "Eu aceito o amor de jusante.", proxima: "c5_20" },
     c5_20: { tipo: "narracao", sprite: null, texto: "A Mio vai embora. Na mesa do canto, ficam a SN e o Ryuji, com as coxinhas acabando, o atlas verde aberto, o livro azul do Ren fechado num canto, e a biblioteca quase vazia, só o Takeo no balcão.", proxima: "c5_21" },
     c5_21: { tipo: "narracao", texto: "O celular dela vibra em cima da mesa, virado para baixo. Ela vira.", proxima: "c5_22" },
-    c5_22: { quem: "mensagem", rotulo: "Mensagem — Mio", texto: "SN. NÃO SURTA. A rede de fofoca disse que a Serena foi atrás do Kaito na saída e seguiu ele até a lojinha. Ela está lá agora. Comendo caldo. No balcão. Do lado dele.", proxima: "c5_23" },
+    c5_22: { quem: "mensagem", rotulo: "Mensagem — Mio", texto: "SN. NÃO SURTA. A rede de fofoca disse que a Serena foi atrás do Kaito na saída e seguiu ele até a lojinha. O TIO ABRAÇOU ELA. Parece que o tio adorava ela. Ela está lá agora. Comendo caldo. No balcão. Do lado dele.", proxima: "c5_23" },
     c5_23: { tipo: "narracao", texto: "Logo embaixo, chega outra.", proxima: "c5_24" },
     c5_24: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Cadê você? Saí e você não estava no portão.", proxima: "c5_25" },
     c5_25: { tipo: "narracao", efeito: "tremor", texto: "A SN fica olhando para as duas mensagens, uma em cima da outra. Sente o rosto esquentar. Sente a mão apertar o celular. Lembra do lápis. Solta o celular na mesa antes que ele vire duas metades também.", proxima: "c5_26" },
-    c5_26: { tipo: "pensamento", texto: "“Cadê você.” Ele está na lojinha com a Serena comendo caldo no balcão e manda “cadê você”. O balcão é meu. Não é meu. É do tio. Mas eu que sento lá. Eu que corto cebolinha lá.", proxima: "c5_27" },
+    c5_26: { tipo: "pensamento", texto: "“Cadê você.” Ele está na lojinha com a ex comendo caldo no balcão, com o tio abraçando ela como se fosse da família, e manda “cadê você”. O balcão é meu. Não é meu. É do tio. Mas eu que sento lá. Eu que corto cebolinha lá.", proxima: "c5_27" },
     c5_27: { tipo: "pensamento", texto: "E ele vai colocar cebolinha demais no caldo dela também? Vai? Vai dizer “eu fiz caldo” com a orelha vermelha pra ela?", proxima: "c5_28" },
-    c5_28: { tipo: "pensamento", texto: "Eu estou sendo ridícula. Eu sei que estou. Eu fiquei na biblioteca porque a professora do coque me deu dez páginas. Ele não tem culpa de nada. Ele nem sabe que ela gosta dele.", proxima: "c5_29" },
+    c5_28: { tipo: "pensamento", texto: "Eu estou sendo ridícula. Eu sei que estou. Eu fiquei na biblioteca porque a professora do coque me deu dez páginas. Ela era da família. Do tio, do banco, da bicicleta. Eu cheguei faz um mês.", proxima: "c5_29" },
     c5_29: { tipo: "pensamento", texto: "Eu estou com muita raiva dele.", proxima: "c5_30" },
     c5_30: { quem: "ryuji", sprite: "ryuji", texto: "...SN? Você está fazendo uma cara de incêndio classe A. Do tipo que espalha rápido.", proxima: "c5_esc4" },
 
@@ -282,7 +280,7 @@ Roteiro.registrar("capitulo36", {
     c5_4b_2: { tipo: "narracao", texto: "Ela vira o celular para baixo antes que ele responda. Sente ele vibrar contra a mesa uma vez. Duas. Não vira.", proxima: "c5_4b_3" },
     c5_4b_3: { quem: "ryuji", texto: "Ele está vibrando.", proxima: "c5_4b_4" },
     c5_4b_4: { quem: "eu", texto: "Ele é um celular. Celular vibra. É a função dele.", proxima: "c5_31" },
-    c5_4c_1: { quem: "eu", texto: "A Serena deu bom dia e ele respondeu porque eu mandei, aí ela levou yakisoba sem cenoura que ela fez três vezes, e ele comeu, e agora ela seguiu ele até a lojinha e está comendo caldo no balcão, no meu banquinho, não, no banquinho do canto, que não é meu, e ele manda “cadê você” como se nada!", proxima: "c5_4c_2" },
+    c5_4c_1: { quem: "eu", texto: "Ela é a ex dele, Ryuji! Um ano e meio! E ela voltou e levou yakisoba do nono ano e ele comeu e deixou a mão dela em cima da dele três segundos, e agora ela está na lojinha e o tio abraçou ela, e ela está no banquinho do canto, que não é meu, e ele manda “cadê você” como se nada!", proxima: "c5_4c_2" },
     c5_4c_2: { tipo: "narracao", texto: "Ela fala tudo de uma vez, sem respirar, em voz baixa e muito rápida, para o Takeo não ouvir do balcão. O Ryuji escuta tudo, de olho arregalado, segurando a última coxinha no ar.", proxima: "c5_4c_3" },
     c5_4c_3: { quem: "ryuji", texto: "...Uau.", proxima: "c5_4c_4" },
     c5_4c_4: { quem: "eu", texto: "Eu sei. Eu sei que eu estou parecendo maluca.", proxima: "c5_4c_5" },
@@ -293,7 +291,7 @@ Roteiro.registrar("capitulo36", {
     c5_31: { tipo: "narracao", sprite: null, transicao: "tempo", legenda: "18h", texto: "Às seis, a bibliotecária avisa que vai fechar. As duas páginas da SN estão prontas, com o mapa do Ryuji na última, colorido com o lápis de cor do estojo do Takeo. Ficou o mapa mais bonito que ela já fez na vida. Ela não fez. Ele fez.", proxima: "c5_32" },
     c5_32: { tipo: "narracao", sprite: "ryuji", texto: "Na saída da biblioteca, o Ryuji para na porta, com a mochila nas costas e o capacete amarelo na mão.", proxima: "c5_33" },
     c5_33: { quem: "ryuji", texto: "Eu te levo. Na Relâmpago. Está escurecendo e a sua casa é no caminho da minha. Mais ou menos no caminho. Se eu der uma volta grande.", proxima: "c5_34" },
-    c5_34: { tipo: "narracao", texto: "Ela pensa no Kaito. Que todo dia leva ela. Que hoje está na lojinha com a Serena. Que mandou “cadê você”, e depois vibrou mais duas vezes, e ela não leu.", proxima: "c5_esc5" },
+    c5_34: { tipo: "narracao", texto: "Ela pensa no Kaito. Que todo dia leva ela. Que hoje está na lojinha com a ex. Que mandou “cadê você”, e depois vibrou mais duas vezes, e ela não leu.", proxima: "c5_esc5" },
 
     // ▶ ESCOLHA 5 — A carona
     c5_esc5: { escolhas: [
@@ -310,7 +308,7 @@ Roteiro.registrar("capitulo36", {
 
     /* =================== CENA 6 — A RELÂMPAGO =================== */
     // Cenário: rua, de noite (usa "saida-colegio"). Música: motor, depois só vento.
-    c6_01: { tipo: "narracao", cenario: "beco-mercado", sprite: "ryuji", transicao: "tempo", legenda: "18h20 — Cena 6", sprite: null, texto: "Na garupa da Relâmpago, ela segura na cintura do Ryuji, porque ele não tem jaqueta para segurar, só a camiseta do uniforme. Ele percebe. As costas dele ficam duras no primeiro quarteirão. No segundo, relaxam.", proxima: "c6_02" },
+    c6_01: { tipo: "narracao", cenario: "beco-mercado", transicao: "tempo", legenda: "18h20 — Cena 6", sprite: null, texto: "Na garupa da Relâmpago, ela segura na cintura do Ryuji, porque ele não tem jaqueta para segurar, só a camiseta do uniforme. Ele percebe. As costas dele ficam duras no primeiro quarteirão. No segundo, relaxam.", proxima: "c6_02" },
     c6_02: { tipo: "narracao", texto: "Ele vai devagar. Pela volta grande, que é muito grande, que passa pelo parque, pela avenida, pela rua das floriculturas, que nem é caminho de lugar nenhum. O sol está acabando, laranja, e a moto amarela fica dourada de verdade, de novo, por uns segundos.", proxima: "c6_03" },
     c6_03: { quem: "eu", texto: "Ryuji. Ela está dourada de novo.", proxima: "c6_04" },
     c6_04: { quem: "ryuji", texto: "EU SEMPRE FALEI.", proxima: "c6_05" },
@@ -319,7 +317,7 @@ Roteiro.registrar("capitulo36", {
     c6_07: { quem: "ryuji", texto: "O Kaito é meu amigo desde o primário. Eu não vou falar mal dele. Nunca.", proxima: "c6_08" },
     c6_08: { quem: "ryuji", texto: "Mas se ele não perceber o que está na frente dele, ele é muito, muito burro. Mais burro que eu. E eu sou bem burro.", proxima: "c6_09" },
     c6_09: { tipo: "narracao", texto: "O sinal abre. Ele arranca. E não fala mais nada até a frente do prédio dela.", proxima: "c6_10" },
-    c6_10: { tipo: "narracao", cenario: "frente-casa-sn-tarde", sprite: "ryuji", transicao: "tempo", texto: "Na frente do prédio, ela desce, tira o capacete amarelo, devolve. Ele fica sentado na moto, com o capacete no colo, olhando para os três degraus de granito do hall, com a fita preta nova.", proxima: "c6_11" },
+    c6_10: { sprite: "ryuji", tipo: "narracao", cenario: "frente-casa-sn-tarde", transicao: "tempo", texto: "Na frente do prédio, ela desce, tira o capacete amarelo, devolve. Ele fica sentado na moto, com o capacete no colo, olhando para os três degraus de granito do hall, com a fita preta nova.", proxima: "c6_11" },
     c6_11: { quem: "ryuji", texto: "Fita antiderrapante. Boa. Bombeiro aprova.", proxima: "c6_12" },
     c6_12: { tipo: "pensamento", texto: "Foi o Kaito que trouxe. Ele não sabe. Eu não vou falar.", proxima: "c6_13" },
     c6_13: { tipo: "narracao", texto: "O celular dela vibra no bolso. Ela não olha. Ela sabe de quem é. Ela vai olhar depois, sozinha, no quarto, com raiva, e vai ler umas dez vezes.", proxima: "r_cam" },
@@ -340,18 +338,18 @@ Roteiro.registrar("capitulo36", {
     rk_04: { quem: "kaito", texto: "Você está brava comigo.", proxima: "rk_05" },
     rk_05: { quem: "eu", texto: "Não estou.", proxima: "rk_06" },
     rk_06: { quem: "kaito", texto: "Você não respondeu direito as minhas mensagens, e você sempre responde. Você estava esquisita no portão hoje de manhã. Você está brava.", proxima: "rk_07" },
-    rk_07: { quem: "kaito", texto: "A Serena foi na lojinha. Eu não chamei. Ela apareceu. O tio deu caldo pra ela porque o tio dá caldo pra todo mundo. Eu fiquei esperando você chegar. Você não chegou.", proxima: "rk_esc" },
+    rk_07: { quem: "kaito", texto: "A Serena foi na lojinha. Eu não chamei. Ela apareceu. O tio abraçou ela. Ele gostava muito dela. Eu fiquei esperando você chegar. Você não chegou.", proxima: "rk_esc" },
     rk_esc: { escolhas: [
-      { texto: "A. “Ela gosta de você, Kaito. Desde o primeiro ano. Todo mundo sabe. Menos você.”", proxima: "rk_a1", pontos: { kaito: 2 }, flags: ["Contou_Serena_gosta"] },
+      { texto: "A. “Ela quer você de volta, Kaito. E você não sabe se quer.”", proxima: "rk_a1", pontos: { kaito: 2 }, flags: ["Contou_Serena_gosta"] },
       { texto: "B. “E se eu estiver brava? Muda alguma coisa?”", proxima: "rk_b1", pontos: { kaito: 3 }, flags: ["Muda_alguma_coisa"] },
       { texto: "C. “Você ficou me esperando?”", proxima: "rk_c1", pontos: { kaito: 3 }, flags: ["Ficou_esperando_Kaito"] }
     ]},
-    rk_a1: { quem: "eu", texto: "Ela gosta de você, Kaito. Desde o primeiro ano. Todo mundo sabe. Menos você.", proxima: "rk_a2" },
-    rk_a2: { tipo: "narracao", texto: "O Kaito fica parado. Pisca. Muito tempo. Ela vê a informação entrar na cabeça dele devagar, como água num terreno seco.", proxima: "rk_a3" },
-    rk_a3: { quem: "kaito", texto: "...O bolo de cenoura.", proxima: "rk_a4" },
-    rk_a4: { quem: "eu", texto: "O bolo de cenoura.", proxima: "rk_a5" },
-    rk_a5: { quem: "kaito", texto: "E você ficou brava porque... ela gosta de mim.", proxima: "rk_a6" },
-    rk_a6: { tipo: "narracao", texto: "Não é pergunta. Ele fala devagar, chegando na conclusão sozinho, olhando para ela. E alguma coisa muda no rosto dele. Ela não espera ele terminar de entender. Ela sobe os três degraus correndo, pisando na fita preta, e fecha a porta do hall.", proxima: "r_fim" },
+    rk_a1: { quem: "eu", texto: "Ela quer você de volta, Kaito. E você não sabe se quer.", proxima: "rk_a2" },
+    rk_a2: { tipo: "narracao", texto: "O Kaito fica parado. Não nega. Ela espera ele negar. Ele não nega.", proxima: "rk_a3" },
+    rk_a3: { quem: "kaito", texto: "...Ela foi embora. Eu fiquei um ano juntando os pedaços. Aí ela volta e é como se nada. E eu...", proxima: "rk_a4" },
+    rk_a4: { quem: "eu", texto: "E você ainda gosta.", proxima: "rk_a5" },
+    rk_a5: { quem: "kaito", texto: "E eu fico pensando em você no muro do bebedouro com o lápis quebrado.", proxima: "rk_a6" },
+    rk_a6: { tipo: "narracao", texto: "Ele fala isso olhando para ela. As duas coisas na mesma frase. Ela não aguenta ficar ali e ver ele dividido no meio. Ela sobe os três degraus correndo e fecha a porta do hall.", proxima: "r_fim" },
     rk_b1: { quem: "eu", texto: "E se eu estiver brava? Muda alguma coisa?", proxima: "rk_b2" },
     rk_b2: { tipo: "narracao", texto: "Ele olha para ela. Tira as mãos dos bolsos. Dá um passo, um degrau, e fica no primeiro degrau, de baixo, com o rosto quase na altura do dela, que está no segundo.", proxima: "rk_b3" },
     rk_b3: { quem: "kaito", texto: "Muda tudo.", proxima: "rk_b4" },
@@ -428,7 +426,7 @@ Roteiro.registrar("capitulo36", {
 
     // ---------- Rota Victor ----------
     rv_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Quinta, 21h", sprite: null, texto: "Às nove da noite, chega uma mensagem do Victor. Um áudio. Ela aperta o play.", proxima: "rv_02" },
-    rv_02: { quem: "mensagem", rotulo: "Áudio — Victor", texto: "Gatinha... SN. Boletim noturno da rede. A Serena saiu da lojinha às seis e meia. O líder levou ela até a esquina, a pé, e voltou. Só até a esquina. Eu sei porque eu estava passando com o Caramelo. Por acaso. Totalmente por acaso.", proxima: "rv_03" },
+    rv_02: { quem: "mensagem", rotulo: "Áudio — Victor", texto: "Gatinha... SN. Boletim noturno da rede. A Serena saiu da lojinha às seis e meia. O líder levou ela até a esquina, a pé, e voltou. Só até a esquina. Ela tentou pegar na mão dele. Ele colocou a mão no bolso. Eu sei porque eu estava passando com o Caramelo. Por acaso. Totalmente por acaso.", proxima: "rv_03" },
     rv_03: { quem: "mensagem", rotulo: "Áudio — Victor", texto: "E ele ficou olhando pro portão da lojinha a tarde inteira, segundo o tio. Esperando alguém. Não era a Serena.", proxima: "rv_04" },
     rv_04: { quem: "mensagem", rotulo: "Áudio — Victor", texto: "...Eu não sei por que eu estou te contando isso. Eu devia estar torcendo pelo outro lado. Boa noite. O Caramelo mandou um beijo. Ele está comendo o sofá de novo.", proxima: "rv_esc" },
     rv_esc: { escolhas: [
@@ -452,7 +450,7 @@ Roteiro.registrar("capitulo36", {
     f_03: { quem: "mensagem", rotulo: "Mensagem — Kaito (18h15)", texto: "Você vem?", proxima: "f_04" },
     f_04: { tipo: "narracao", texto: "Duas mensagens. Simples. Sem nada. Ela fica olhando para elas no escuro, com o rosto iluminado pela tela.", proxima: "f_05" },
     f_05: { tipo: "pensamento", texto: "Eu quero falar do hall. Eu quero falar daquele segundo. Eu quero dizer que eu não esqueci, que eu não quero esquecer, que eu queria mais uns segundos. Muitos.", proxima: "f_06" },
-    f_06: { tipo: "pensamento", texto: "Mas eu não posso. Ele desviou pra fita preta. E agora tem uma menina que acorda às cinco da manhã pra fazer yakisoba sem cenoura pra ele. Três vezes.", proxima: "f_07" },
+    f_06: { tipo: "pensamento", texto: "Mas eu não posso. Ele falou “eu não sei”. E agora tem a ex dele, que acorda às cinco da manhã pra fazer o yakisoba do nono ano. Três vezes. Com o tio abraçando ela.", proxima: "f_07" },
     f_07: { tipo: "pensamento", texto: "E eu tenho um trabalho de bacia hidrográfica pra entregar amanhã, um mapa que o Ryuji desenhou, um livro azul que o Ren deixou na mesa, e o Takeo olhando pra porta de cinco em cinco minutos.", proxima: "f_08" },
     f_08: { tipo: "pensamento", texto: "Amanhã. Sete horas. No hall. Eu falo. Eu juro que eu falo.", proxima: "f_09" },
     f_09: { tipo: "pensamento", texto: "...Provavelmente eu vou falar do pão de queijo de novo.", proxima: "ep_fim" },
@@ -464,9 +462,12 @@ Roteiro.registrar("capitulo36", {
 
 /*
  * GANCHOS PARA O CAPÍTULO 37 (anotações do roteiro)
- *  • SERENA avançando: bom dia no portão (o Kaito respondeu pelo nome por causa da SN), yakisoba sem cenoura
- *    (acordou às cinco, fez três vezes) que o Kaito comeu no banco, e seguiu ele até a lojinha. Comeu caldo
- *    no balcão. O Kaito levou ela até a esquina (Victor viu) e ficou esperando a SN a tarde inteira.
+ *  • SERENA (a ex) avançando: "Intervalo. No banco. Você vai lembrar." O yakisoba sem cenoura do nono ano (acordou às
+ *    cinco, ligou pra mãe pela receita, fez três vezes). O Kaito comeu "como quem come uma lembrança". A mão dela em cima
+ *    da dele: ele só puxou no quarto segundo. Ela seguiu ele até a lojinha: O TIO ABRAÇOU ELA (o tio adorava ela).
+ *    O Kaito levou ela até a esquina; ela tentou pegar na mão; ele colocou no bolso (Victor viu).
+ *  • O KAITO DIVIDIDO (rota): "Eu fiquei um ano juntando os pedaços" / "e eu fico pensando em você com o lápis quebrado".
+ *  • HANA de volta ao jeito dela: quieta, observadora ("Você está bem?" no canto do caderno). Sem planilha.
  *  • SN com ciúme e raiva do Kaito, sabendo que não faz sentido. Quer falar do "beijo" (quer mais), não consegue.
  *    Desvia pro pão de queijo. O lápis partido ao meio.
  *  • O trabalho de bacia hidrográfica (dez páginas, com a Mio) para sexta, primeira aula.
@@ -475,7 +476,7 @@ Roteiro.registrar("capitulo36", {
  *  • RYUJI: passou a tarde inteira com ela. Explicou bacia por causa de enchente e resgate (cartões 17 a 23).
  *    Desenhou o mapa. Levou ela em casa pela volta grande. No sinal: "Se ele não perceber o que está na frente
  *    dele, ele é muito burro." Rota Ryuji: mensagem à noite.
- *  • BLAKE: perdeu o banco pra Serena; deu um lápis de marcenaria pra SN; "Tem coisa que a gente acha que é
+ *  • BLAKE: saiu do banco quando a Serena chegou ("Era deles. Antes de ser meu."); deu um lápis de marcenaria pra SN; "Tem coisa que a gente acha que é
  *    da gente porque está acostumado."
  *  • VICTOR: oferta vitalícia da história do Caramelo comendo o sofá.
  *  • A lojinha: 25 dias.
