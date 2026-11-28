@@ -11,11 +11,13 @@
  *    • Manhã: o Kaito busca a SN de moto, como todo dia. Os dois estão esquisitos por causa do "beijo"
  *      de um segundo no hall. Ninguém fala disso. Todo mundo percebe.
  *    • Escola: o Takeo (mesma sala) percebe que ela está no mundo da lua.
- *    • Intervalo: a Serena, a menina do segundo ano que encarou a SN no portão, vai falar com ela.
- *      Brava porque o Kaito só dá atenção para a SN. Intimidadora. A SN não abaixa a cabeça.
- *    • Depois: o Blake viu de longe. O Victor conta que levou dois foras da Serena. O Ryuji pede para ela
- *      ler os cartões do curso de bombeiro.
- *    • Saída: o Kaito espera a SN no portão, na frente da Serena. Ele quase fala do hall. Quase.
+ *    • Intervalo: a Serena (a menina do portão) vai falar com ela. É a EX-NAMORADA do Kaito (nono ano até o meio
+ *      do primeiro; ela se mudou e terminou por mensagem, no aniversário dele). Voltou essa semana, quer ele de volta.
+ *      "Ele ainda gosta de mim." "Ele sempre volta." A SN não abaixa a cabeça, mas sente o buraco no estômago.
+ *    • Depois: o Blake confirma (três meses quase sem falar, começou a brigar sério). O Victor estava lá (11 km a pé).
+ *      O Ryuji pede para ela ler os cartões do curso de bombeiro.
+ *    • Saída: a Serena vai até o Kaito na frente do portão inteiro. Ele fica branco. "Agora não." "Você me deve uma
+ *      conversa. Amanhã. No nosso banco." Ele fica dividido. No sinal: "Ela foi importante." / "Eu não sei."
  *    • Noite: bloco de rota.
  *
  *  REGRAS
@@ -26,7 +28,7 @@
  *
  *  PERSONAGENS
  *    Mio, Hana, Reina, Akane, Kaito, Takeo, Victor, Blake, Ryuji, Ren, Tio do Kaito, Caramelo.
- *    NOVA (já tem imagem): Serena — segundo ano, outra sala, gosta do Kaito desde o primeiro ano.
+ *    NOVA (já tem imagem): Serena — segundo ano, sala C, ex-namorada do Kaito, voltou de outra cidade nessa semana.
  *    Sem nome / rótulo: Amiga da Serena.
  *
  *  CENÁRIOS
@@ -72,7 +74,7 @@ Roteiro.registrar("capitulo35", {
     c1_20: { quem: "eu", texto: "O quê?", proxima: "c1_21" },
     c1_21: { quem: "kaito", texto: "Nada. Eu falei que o sinal está vermelho.", proxima: "c1_22" },
     c1_22: { tipo: "pensamento", texto: "Ele não falou que o sinal está vermelho. Eu ouvi um pedaço. Eu ouvi “ontem”.", proxima: "c1_23" },
-    c1_23: { tipo: "narracao", cenario: "saida-colegio", sprite: "serena", texto: "Na frente da escola, ele para no meio-fio do portão, como sempre. O portão está cheio. E, encostada no muro, no mesmo lugar de ontem, com o cabelo comprido e a mochila cheia de chaveiro, está a menina. Ela não está olhando para o Kaito. Está olhando para a SN. De novo.", proxima: "c1_24" },
+    c1_23: { cenario: "saida-colegio", sprite: "serena", tipo: "narracao", texto: "Na frente da escola, ele para no meio-fio do portão, como sempre. O portão está cheio. E, encostada no muro, no mesmo lugar de ontem, com o cabelo comprido e a mochila cheia de chaveiro, está a menina. Ela não está olhando para o Kaito. Está olhando para a SN. De novo.", proxima: "c1_24" },
     c1_24: { tipo: "narracao", texto: "Só que hoje, quando a SN desce da moto, a menina desencosta do muro. Fala alguma coisa para a amiga do lado. E sorri. Um sorriso que não tem nada de simpático.", proxima: "c1_25" },
     c1_25: { tipo: "pensamento", texto: "Ah, não. Ela vai fazer alguma coisa.", proxima: "c1_26" },
     c1_26: { sprite: "kaito", quem: "kaito", texto: "Bom dia de aula.", proxima: "c1_27" },
@@ -117,56 +119,50 @@ Roteiro.registrar("capitulo35", {
     c2_11: { tipo: "pensamento", texto: "Ele escuta tudo. Ele escuta até quando finge que não está escutando.", proxima: "c3_01" },
 
     /* =================== CENA 3 — SERENA =================== */
-    // Cenário: corredor do bloco A, intervalo. Música: baixo, tenso, mas com humor.
+    // Cenário: corredor do bloco A, intervalo. Música: baixo, tenso.
     c3_01: { tipo: "narracao", cenario: "corredor", transicao: "tempo", legenda: "Intervalo — Cena 3", sprite: null, texto: "No intervalo, ela vai sozinha até o banheiro do segundo andar, porque a Mio ficou na sala terminando um exercício e a Hana foi devolver um livro. O corredor do bloco A está quase vazio, só uns alunos do primeiro ano passando correndo.", proxima: "c3_02" },
     c3_02: { tipo: "narracao", texto: "Ela está quase chegando na porta do banheiro quando três meninas aparecem do outro lado do corredor, andando juntas, devagar, ocupando a largura inteira. Uma no meio, duas do lado.", proxima: "c3_03" },
-    c3_03: { tipo: "narracao", sprite: "serena", texto: "A do meio é ela. A do muro. Cabelo comprido, liso, brilhando como em propaganda de xampu. Uniforme ajustado do jeito que a diretora proíbe e ninguém tem coragem de reclamar. Unhas feitas. A mochila cheia de chaveiro balançando. E a cara de quem nunca perdeu uma briga na vida.", proxima: "c3_04" },
+    c3_03: { tipo: "narracao", sprite: "serena", texto: "A do meio é ela. A do portão, de ontem, a do olhar de ódio. Cabelo comprido, liso, brilhando. Unhas feitas. Uma mochila nova, ainda com a etiqueta de outra cidade pendurada no zíper. E a cara de quem chegou para pegar uma coisa que é dela.", proxima: "c3_04" },
     c3_04: { tipo: "narracao", texto: "Elas param na frente da SN. A do meio dá mais um passo, sozinha, e fica perto, perto demais, olhando para ela de cima, porque é bem mais alta.", proxima: "c3_05" },
-    c3_05: { quem: "serena", texto: "Oi. A gente não se conhece. Eu sou a Serena. Segundo ano, sala C.", proxima: "c3_06" },
-    c3_06: { quem: "eu", texto: "Oi. Eu sou...", proxima: "c3_07" },
-    c3_07: { quem: "serena", texto: "Eu sei quem você é. Todo mundo sabe quem você é agora. Você é a menina que chega na garupa do Kaito.", proxima: "c3_08" },
-    c3_08: { tipo: "narracao", texto: "Ela fala isso sorrindo. O sorriso é bonito, perfeito, e não chega nem perto dos olhos.", proxima: "c3_09" },
-    c3_09: { quem: "serena", texto: "Eu só quero entender uma coisa. Eu conheço o Kaito desde o primeiro ano. Desde o primeiro dia de aula. Ele nunca deu carona pra ninguém. Ele nunca olhou pra ninguém. Ele nunca nem lembrou o nome de ninguém.", proxima: "c3_10" },
-    c3_10: { quem: "serena", texto: "Eu levei bolo de aniversário pra ele no primeiro ano. Ele agradeceu e deu pro Ryuji. Eu sentei do lado dele no ônibus da excursão. Ele dormiu a viagem inteira. Eu mandei mensagem no aniversário dele dois anos seguidos. Ele respondeu “valeu” nos dois.", proxima: "c3_11" },
-    c3_11: { quem: "serena", texto: "E aí, do nada, esse ano, aparece você. Baixinha. Que ninguém conhecia. E ele busca você em casa todo dia. Todo dia. Ele leva você na frente da escola, na frente de todo mundo. Ontem ele olhou pra trás pra ver você entrar.", proxima: "c3_12" },
-    c3_12: { tipo: "narracao", texto: "A voz dela vai ficando mais baixa e mais dura a cada frase. As duas amigas atrás dela cruzam os braços. Uma delas mexe no celular, como se estivesse pronta para gravar.", proxima: "c3_13" },
-    c3_13: { quem: "serena", texto: "Então eu vou perguntar uma vez só, e eu quero uma resposta de verdade. O que você é dele?", proxima: "c3_14" },
-    c3_14: { tipo: "pensamento", texto: "Eu sou uma mulher de vinte e oito anos dentro de um corpo de dezesseis, sendo encurralada no corredor por uma menina de dezesseis por causa de um menino de dezesseis. Em algum lugar, a minha versão de vinte e oito está rindo muito disso.", proxima: "c3_15" },
-    c3_15: { tipo: "pensamento", texto: "Mas ela também gosta dele de verdade. Desde o primeiro ano. Bolo de aniversário. Dois “valeu”. Isso não é pouca coisa.", proxima: "c3_esc2" },
+    c3_05: { quem: "serena", texto: "Então é você. A menina da garupa.", proxima: "c3_06" },
+    c3_06: { quem: "eu", texto: "Eu tenho nome.", proxima: "c3_07" },
+    c3_07: { quem: "serena", texto: "Eu sei o seu nome. Eu cheguei segunda e na terça eu já sabia o seu nome, a sua sala e a hora que ele te busca. Essa escola fala demais.", proxima: "c3_08" },
+    c3_08: { tipo: "narracao", texto: "Ela sorri. O sorriso é bonito, perfeito, e não chega nem perto dos olhos.", proxima: "c3_09" },
+    c3_09: { quem: "serena", texto: "Eu sou a Serena. Ele não te falou de mim, né? Claro que não falou. O Kaito não fala de nada que dói.", proxima: "c3_10" },
+    c3_10: { quem: "serena", texto: "A gente namorou. Do nono ano até o meio do primeiro. Um ano e meio. Ele me buscava de bicicleta, antes da moto. Aquele banco da árvore torta, lá no pátio? Era o nosso banco.", proxima: "c3_11" },
+    c3_11: { quem: "serena", texto: "Aí o meu pai foi transferido. A gente se mudou. Era longe, era outra cidade, eu tinha quinze anos e achei que não ia dar. Eu terminei. Por mensagem.", proxima: "c3_12" },
+    c3_12: { tipo: "narracao", texto: "A voz dela falha, só um pouco, na palavra “mensagem”. As duas amigas atrás dela cruzam os braços. Uma delas mexe no celular, como se estivesse pronta para gravar.", proxima: "c3_13" },
+    c3_13: { quem: "serena", texto: "Foi o maior erro da minha vida. E agora eu voltei. O meu pai voltou pro emprego antigo, e eu voltei pra essa escola, pra essa cidade, pra ele. Eu voltei por ele.", proxima: "c3_14" },
+    c3_14: { quem: "serena", texto: "E quando eu chego, no primeiro dia, ele está parando a moto no portão pra tirar o capacete da cabeça de outra menina.", proxima: "c3_15" },
+    c3_15: { tipo: "pensamento", texto: "Ex-namorada. Um ano e meio. O banco. E ele nunca falou. Nem uma vez. Nem quando a gente sentou no banco da árvore torta.", proxima: "c3_16" },
+    c3_16: { tipo: "pensamento", texto: "Eu tenho vinte e oito anos por dentro. Eu não devia sentir esse buraco no estômago por causa da ex de um menino de dezesseis. Mas eu estou sentindo. Inteiro.", proxima: "c3_17" },
+    c3_17: { quem: "serena", texto: "Então eu vou pedir uma vez. Com educação. Sai de perto dele. Ele ainda gosta de mim. Eu sei que gosta. Eu conheço ele. Você conhece ele faz quanto tempo? Um mês?", proxima: "c3_esc2" },
 
     // ▶ ESCOLHA 2 — Com a Serena
     c3_esc2: { escolhas: [
-      { texto: "A. Olhar pra cima, nos olhos dela, sem dar um passo pra trás. “Pergunta pra ele.”", proxima: "c3_2a_1", pontos: { kaito: 1 }, flags: ["Pergunta_pra_ele"] },
-      { texto: "B. “A gente é amigo. Mas se você está esperando eu sair do caminho, pode sentar, que vai cansar em pé.”", proxima: "c3_2b_1", pontos: { kaito: 2 }, flags: ["Nao_sai_caminho"] },
-      { texto: "C. “Bolo de aniversário no primeiro ano. Isso é bonito. De verdade. Ele é burro de não ter percebido.”", proxima: "c3_2c_1", pontos: {}, flags: ["Respeitou_Serena"] }
+      { texto: "A. “Se ele ainda gostasse de você, você não estaria aqui falando comigo. Estaria falando com ele.”", proxima: "c3_2a_1", pontos: { kaito: 1 }, flags: ["Fala_com_ele_Serena"] },
+      { texto: "B. “Você terminou com ele por mensagem. E agora quer ele de volta pessoalmente?”", proxima: "c3_2b_1", pontos: { kaito: 2 }, flags: ["Terminou_mensagem"] },
+      { texto: "C. “Isso é entre você e ele. Eu não sou um obstáculo no seu caminho, Serena. Eu sou uma pessoa.”", proxima: "c3_2c_1", pontos: {}, flags: ["Sou_pessoa"] }
     ]},
-    c3_2a_1: { tipo: "narracao", texto: "Ela não dá um passo para trás. Ela levanta o queixo e olha para a Serena, lá de baixo, sem piscar.", proxima: "c3_2a_2" },
-    c3_2a_2: { quem: "eu", texto: "Pergunta pra ele.", proxima: "c3_2a_3" },
-    c3_2a_3: { quem: "serena", texto: "Eu estou perguntando pra você.", proxima: "c3_2a_4" },
-    c3_2a_4: { quem: "eu", texto: "E eu estou dizendo que quem sabe o que eu sou dele é ele. Eu não respondo pelo Kaito. Ninguém responde pelo Kaito. Você conhece ele desde o primeiro ano, você devia saber disso melhor que eu.", proxima: "c3_2a_5" },
-    c3_2a_5: { tipo: "narracao", texto: "A Serena fica parada. Pela primeira vez, o sorriso dela vacila, só um pouquinho, no canto. Ela não esperava resposta. Esperava choro, ou desculpa, ou alguém abaixando a cabeça.", proxima: "c3_16" },
-    c3_2b_1: { quem: "eu", texto: "A gente é amigo.", proxima: "c3_2b_2" },
-    c3_2b_2: { quem: "serena", texto: "Amigo. Tá.", proxima: "c3_2b_3" },
-    c3_2b_3: { quem: "eu", texto: "Mas se você está esperando eu sair do caminho pra você passar, pode sentar, porque vai cansar em pé.", proxima: "c3_2b_4" },
-    c3_2b_4: { tipo: "narracao", texto: "Uma das amigas da Serena solta um “uuuh” baixinho, sem querer, e tapa a boca. A Serena vira a cabeça devagar para ela, e a amiga para de respirar.", proxima: "c3_2b_5" },
-    c3_2b_5: { tipo: "narracao", texto: "Quando a Serena vira de volta, o sorriso sumiu. Agora é só a cara. Bonita, dura, com os olhos apertados, medindo a SN de cima a baixo como se fosse pela primeira vez.", proxima: "c3_16" },
-    c3_2c_1: { quem: "eu", texto: "Bolo de aniversário no primeiro ano. Isso é bonito. De verdade.", proxima: "c3_2c_2" },
-    c3_2c_2: { quem: "eu", texto: "Ele é burro de não ter percebido. O Kaito é burro pra essas coisas. Ele não percebe nada que não seja panela ou briga.", proxima: "c3_2c_3" },
-    c3_2c_3: { tipo: "narracao", texto: "A Serena pisca. Abre a boca. Fecha. Ela veio preparada para uma guerra e alguém acabou de oferecer um guarda-chuva.", proxima: "c3_2c_4" },
-    c3_2c_4: { quem: "serena", texto: "...Não fala dele assim. Você nem conhece ele direito.", proxima: "c3_2c_5" },
-    c3_2c_5: { tipo: "narracao", texto: "Ela fala isso mais baixo, e por um segundo a SN vê embaixo da Serena intimidadora uma menina que levou um bolo e viu ele ir parar na mão do Ryuji. Depois some. A Serena endireita as costas de novo.", proxima: "c3_16" },
+    c3_2a_1: { quem: "eu", texto: "Se ele ainda gostasse de você, você não estaria aqui falando comigo. Estaria falando com ele.", proxima: "c3_2a_2" },
+    c3_2a_2: { tipo: "narracao", texto: "A Serena fica parada. O sorriso some de uma vez, como luz apagada. Por um segundo, só um, os olhos dela ficam molhados. Depois ela pisca, forte, e eles secam.", proxima: "c3_2a_3" },
+    c3_2a_3: { quem: "serena", texto: "Eu vou falar com ele. Pode ter certeza. Eu só quis olhar na sua cara antes.", proxima: "c3_18" },
+    c3_2b_1: { quem: "eu", texto: "Você terminou com ele por mensagem. E agora quer ele de volta pessoalmente?", proxima: "c3_2b_2" },
+    c3_2b_2: { tipo: "narracao", texto: "Uma das amigas da Serena solta um “uuuh” baixinho, sem querer, e tapa a boca. A Serena vira a cabeça devagar para ela, e a amiga para de respirar.", proxima: "c3_2b_3" },
+    c3_2b_3: { quem: "serena", texto: "Você não sabe nada. Você não estava lá. Você não sabe o que eu chorei naquela cidade. Todo dia. Olhando a foto dele.", proxima: "c3_2b_4" },
+    c3_2b_4: { tipo: "narracao", texto: "A voz dela sobe e quebra no meio. Dois alunos do primeiro ano param no fim do corredor para olhar. A Serena percebe. E endireita as costas na hora, como quem desliga um choro no botão.", proxima: "c3_18" },
+    c3_2c_1: { quem: "eu", texto: "Isso é entre você e ele. Eu não sou um obstáculo no seu caminho, Serena. Eu sou uma pessoa.", proxima: "c3_2c_2" },
+    c3_2c_2: { tipo: "narracao", texto: "A Serena pisca. Ela veio preparada para choro ou para briga. Não para isso.", proxima: "c3_2c_3" },
+    c3_2c_3: { quem: "serena", texto: "Uma pessoa. Tá. Uma pessoa que senta no meu banco.", proxima: "c3_18" },
 
     // (todas as opções continuam aqui)
-    c3_16: { quem: "serena", texto: "Escuta aqui. Eu não sei de onde você saiu. Eu não sei o que você fez pra ele. Mas eu estou de olho em você. Todo dia. No portão. No intervalo. Na saída.", proxima: "c3_17" },
-    c3_17: { tipo: "narracao", texto: "Ela dá mais um passo. Agora está tão perto que a SN sente o perfume dela, doce, caro, e vê que o rímel dela está perfeito, sem nenhum borrão.", proxima: "c3_18" },
-    c3_18: { quem: "serena", texto: "E se você machucar ele, de qualquer jeito, eu fico sabendo. Eu sempre fico sabendo.", proxima: "c3_19" },
-    c3_19: { tipo: "pensamento", texto: "“Se você machucar ele.” Ela veio me ameaçar e, no meio da ameaça, está protegendo ele. Que menina esquisita. Eu quase gosto dela.", proxima: "c3_20" },
-    c3_20: { quem: "eu", texto: "Eu não vou machucar ele.", proxima: "c3_21" },
-    c3_21: { quem: "serena", texto: "Ótimo. Então a gente vai se dar muito bem. Ou muito mal. Depende de você.", proxima: "c3_22" },
-    c3_22: { tipo: "narracao", texto: "Ela vira, joga o cabelo comprido por cima do ombro, e o cabelo passa a dois centímetros do rosto da SN. As amigas vão atrás. As três somem pela escada, os chaveiros da mochila balançando, e o corredor fica em silêncio.", proxima: "c3_23" },
-    c3_23: { tipo: "narracao", sprite: null, texto: "A SN fica parada na porta do banheiro. Respira fundo uma vez.", proxima: "c3_24" },
-    c3_24: { tipo: "pensamento", texto: "Eu encarei doze da Midorata num fliperama. Eu encarei o Ren no oitavo andar de um prédio sem parede. E o meu coração está batendo mais rápido agora do que em qualquer um desses.", proxima: "c3_25" },
-    c3_25: { tipo: "pensamento", texto: "Não é medo dela. É a parte do “ele nunca olhou pra ninguém”.", proxima: "c4_01" },
+    c3_18: { tipo: "narracao", texto: "Ela dá mais um passo. Agora está tão perto que a SN sente o perfume dela, doce, caro. E vê, de perto, que o rímel dela está um pouco borrado no canto do olho esquerdo. Como se ela tivesse chorado antes de vir. Ou como se tivesse ensaiado chorar.", proxima: "c3_19" },
+    c3_19: { quem: "serena", texto: "Ele vai voltar pra mim. Ele sempre volta. A gente terminou duas vezes no nono ano. Nas duas, ele voltou em uma semana.", proxima: "c3_20" },
+    c3_20: { quem: "serena", texto: "Então aproveita a garupa. Enquanto dura.", proxima: "c3_21" },
+    c3_21: { tipo: "narracao", texto: "Ela vira, joga o cabelo comprido por cima do ombro, e o cabelo passa a dois centímetros do rosto da SN. As amigas vão atrás. As três somem pela escada, e o corredor fica em silêncio.", proxima: "c3_22" },
+    c3_22: { tipo: "narracao", sprite: null, texto: "A SN fica parada na porta do banheiro. A mão dela está fechada. Ela abre, dedo por dedo.", proxima: "c3_23" },
+    c3_23: { sprite: null, tipo: "pensamento", texto: "Eu encarei doze da Midorata num fliperama. Eu encarei o Ren no oitavo andar de um prédio sem parede. E nenhum deles me deu esse buraco no estômago.", proxima: "c3_24" },
+    c3_24: { tipo: "pensamento", texto: "Não é medo dela. É o “ele ainda gosta de mim”. E é o pior de tudo: eu não sei se é mentira.", proxima: "c4_01" },
 
     /* =================== CENA 4 — O BANCO (Blake e Victor) =================== */
     // Cenário: pátio dos fundos, resto do intervalo. Música: violão.
@@ -178,12 +174,15 @@ Roteiro.registrar("capitulo35", {
     c4_06: { quem: "eu", texto: "E se eu encostasse nela?", proxima: "c4_07" },
     c4_07: { quem: "blake", texto: "Aí eu subia pra salvar ela.", proxima: "c4_08" },
     c4_08: { tipo: "narracao", texto: "Ele fala isso sério, e ela ri com o sanduíche na boca, e ele quase ri também, com o canto da boca, do jeito novo dele.", proxima: "c4_09" },
-    c4_09: { quem: "blake", texto: "Ela é assim com todo mundo que chega perto dele. No primeiro ano, uma menina do terceiro emprestou um caderno pro Kaito. Na semana seguinte, a menina pediu transferência de turno.", proxima: "c4_10" },
-    c4_10: { quem: "eu", texto: "Por causa da Serena?", proxima: "c4_11" },
-    c4_11: { quem: "blake", texto: "Ninguém sabe. Ninguém pergunta. É mais seguro.", proxima: "c4_12" },
-    c4_12: { tipo: "narracao", texto: "Ele come o resto do sanduíche em duas mordidas, olhando para a árvore torta. Depois fala, mais baixo, sem virar para ela.", proxima: "c4_13" },
-    c4_13: { quem: "blake", texto: "O Kaito está esquisito desde ontem. Ele colocou sal no café hoje de manhã. Ele não colocou sal no café, ele colocou o café no sal. Eu não sei explicar. O tio teve que limpar.", proxima: "c4_14" },
-    c4_14: { tipo: "narracao", texto: "Ele não pergunta por que o Kaito está esquisito. Mas olha para ela de lado, um segundo, do jeito de quem sabe que a resposta está sentada no banco do lado dele.", proxima: "c4_esc3" },
+    c4_09: { quem: "eu", texto: "Ela disse que namorou o Kaito.", proxima: "c4_10" },
+    c4_10: { quem: "blake", texto: "Namorou. Um ano e meio. Ela terminou por mensagem. No dia do aniversário dele.", proxima: "c4_11" },
+    c4_11: { quem: "blake", texto: "Ele ficou três meses sem falar quase nada. Foi quando ele começou a brigar sério. Antes ele só brigava quando precisava. Depois dela, ele brigava porque queria.", proxima: "c4_11b" },
+    c4_11b: { tipo: "narracao", texto: "O Blake fala isso sem emoção, como quem conta o resultado de um jogo antigo. Mas aperta o papel do sanduíche na mão até virar uma bolinha.", proxima: "c4_11c" },
+    c4_11c: { quem: "eu", texto: "Ele nunca me falou.", proxima: "c4_11d" },
+    c4_11d: { quem: "blake", texto: "Ele não fala disso. Nem comigo. Eu era o melhor amigo dele e soube pelo Ryuji.", proxima: "c4_12" },
+    c4_12: { tipo: "narracao", texto: "Ele joga a bolinha de papel no lixo, de longe, sem errar. Olha para a árvore torta. Depois fala, mais baixo, sem virar para ela.", proxima: "c4_13" },
+    c4_13: { quem: "blake", texto: "O Kaito está esquisito desde ontem. Ele colocou o café no sal hoje de manhã. O tio teve que limpar. E ontem à noite ele recebeu uma mensagem e ficou olhando o celular uma hora sem responder. Eu acho que eu sei de quem era.", proxima: "c4_14" },
+    c4_14: { tipo: "narracao", texto: "Ele não fala mais nada. Mas olha para ela de lado, um segundo, do jeito de quem sabe que agora o Kaito tem dois motivos para estar esquisito, e um deles está sentado no banco do lado dele.", proxima: "c4_esc3" },
 
     // ▶ ESCOLHA 3 — Com o Blake
     c4_esc3: { escolhas: [
@@ -209,15 +208,16 @@ Roteiro.registrar("capitulo35", {
     c4_16: { quem: "victor", texto: "Gatinha... SN. Eu soube. A escola inteira soube. A Serena da sala C te encurralou no corredor do bloco A. Uma menina do primeiro ano viu e contou pra outra, que contou pra outra, que contou pra mim, que estava na cantina.", proxima: "c4_17" },
     c4_17: { quem: "eu", texto: "A escola inteira em quinze minutos?", proxima: "c4_18" },
     c4_18: { quem: "victor", texto: "A rede de fofoca dessa escola é mais rápida que a internet. É a única coisa que funciona aqui.", proxima: "c4_19" },
-    c4_19: { quem: "victor", texto: "E eu tenho experiência com a Serena. Ela me deu dois foras. No primeiro ano. Duas vezes. No mesmo dia.", proxima: "c4_20" },
-    c4_20: { quem: "eu", texto: "Dois foras no mesmo dia?", proxima: "c4_21" },
-    c4_21: { quem: "victor", texto: "Eu chamei ela de gatinha de manhã, ela disse “não”. Eu achei que ela não tinha ouvido e chamei de novo na saída. Ela disse “eu ouvi da primeira vez”. Foi o fora mais educado da minha vida. Eu respeito muito ela desde então.", proxima: "c4_22" },
+    c4_19: { quem: "victor", texto: "A Serena voltou. A Serena. Eu achei que era fofoca. Eu achei que ela estava a mil quilômetros. Ai, não. Ai, não, não, não.", proxima: "c4_20" },
+    c4_20: { quem: "eu", texto: "Você conhece ela?", proxima: "c4_21" },
+    c4_21: { quem: "victor", texto: "Eu estava lá. Na festa junina do primeiro ano, no aniversário dele. Ele leu a mensagem dela do lado da barraca de pescaria. Não falou nada. Saiu andando. Foi a pé pra casa. Onze quilômetros. Eu fui atrás de bicicleta, o caminho inteiro, sem ele saber. Ele não chorou. Eu chorei por ele.", proxima: "c4_21b" },
+    c4_21b: { tipo: "pensamento", texto: "Onze quilômetros a pé. No aniversário. E ele nunca falou nada.", proxima: "c4_22" },
     c4_22: { tipo: "narracao", texto: "Ele tira o pirulito da boca e olha para ela de lado, com o sorriso torto diminuindo um pouco, como ontem, no armário.", proxima: "c4_cam_esp" },
     c4_cam_esp: { caminhos: [
       { flag: "Espirro_gatinho", proxima: "c4_esp" }
     ], proxima: "c4_23" },
     c4_esp: { quem: "victor", texto: "Aliás. O inspetor geral foi embora ontem com o nariz vermelho. Eu vi da janela. Ele espirrou no carro. Fininho. Eu ri sozinho na aula de matemática e levei advertência. Valeu a pena.", proxima: "c4_23" },
-    c4_23: { quem: "victor", texto: "Se ela te incomodar de novo, me avisa. Eu não bato em menina. Mas eu sei ser muito, muito chato. Eu fico do lado dela no intervalo contando a história do Caramelo comendo o sofá. Ninguém aguenta.", proxima: "c4_24" },
+    c4_23: { quem: "victor", texto: "Se ela te incomodar de novo, me avisa. Eu não bato em menina. Mas eu sei ser muito, muito chato. E ela me odeia desde o primeiro ano, porque eu chamava ela de “a patroa” na frente dele. Eu fico do lado dela no intervalo contando a história do Caramelo comendo o sofá. Ninguém aguenta.", proxima: "c4_24" },
     c4_24: { quem: "eu", texto: "Isso é uma ameaça muito séria, Victor.", proxima: "c4_25" },
     c4_25: { quem: "victor", texto: "É a minha arma mais perigosa.", proxima: "c4_26" },
     c4_26: { tipo: "narracao", texto: "Ele coloca o pirulito de volta na boca e dá um tapinha no ombro dela com o dele, de leve, como quem diz “estou aqui” sem precisar dizer. Depois levanta e vai embora antes que ela consiga responder.", proxima: "c5_01" },
@@ -269,66 +269,67 @@ Roteiro.registrar("capitulo35", {
     // Cenário: portão, saída. Música: tensão leve, depois silêncio.
     c6_01: { tipo: "narracao", cenario: "saida-colegio", transicao: "tempo", legenda: "Saída — Cena 6", sprite: null, texto: "Na saída, o portão está mais cheio do que o normal. A SN entende por quê quando vê: a rede de fofoca trabalhou bem. Tem gente parada sem motivo. Tem gente olhando para o meio-fio onde o Kaito sempre estaciona.", proxima: "c6_02" },
     c6_02: { tipo: "narracao", sprite: "serena", texto: "E, encostada no muro, no lugar de sempre, com as duas amigas, a Serena. De braços cruzados. Olhando para a moto preta com tanque vermelho estacionada no meio-fio.", proxima: "c6_03" },
-    c6_03: { tipo: "narracao", sprite: "kaito", texto: "O Kaito está encostado na moto, com o capacete vermelho no braço, mexendo no celular. Ele levanta a cabeça quando ela sai pelo portão. E não abaixa mais.", proxima: "c6_04" },
-    c6_04: { tipo: "narracao", texto: "Ele vê a multidão. Vê a Serena no muro. Vê todo mundo olhando. E franze a testa, sem entender nada, do jeito que o Kaito franze a testa para tudo que não é panela ou briga.", proxima: "c6_05" },
-    c6_05: { quem: "kaito", texto: "Por que tem tanta gente aqui?", proxima: "c6_06" },
-    c6_06: { quem: "eu", texto: "Longa história. Envolve a Serena.", proxima: "c6_07" },
-    c6_07: { quem: "kaito", texto: "Quem é Serena?", proxima: "c6_08" },
-    c6_08: { tipo: "narracao", texto: "Lá no muro, a Serena ouve. Ela não estava perto, mas ouve, porque o portão inteiro ficou em silêncio para ouvir. A SN vê o rosto dela mudar. Não fica com raiva. Fica pior. Fica triste, e esconde a tristeza em menos de um segundo, e vira o rosto para a amiga.", proxima: "c6_09" },
-    c6_09: { tipo: "pensamento", texto: "“Quem é Serena?” Ele não lembra. Bolo de aniversário, ônibus da excursão, dois anos de mensagem. E ele não lembra o nome dela.", proxima: "c6_10" },
-    c6_10: { tipo: "pensamento", texto: "E ela tinha razão. Ele nunca olhou pra ninguém. Ninguém. Até...", proxima: "c6_11" },
-    c6_11: { quem: "eu", texto: "Kaito. A menina do muro. Cabelo comprido. Sala C. Ela te deu um bolo no primeiro ano.", proxima: "c6_12" },
-    c6_12: { quem: "kaito", texto: "...Ah. O bolo de cenoura. Eu dei pro Ryuji porque eu não gosto de cenoura.", proxima: "c6_13" },
-    c6_13: { quem: "eu", texto: "Kaito.", proxima: "c6_14" },
-    c6_14: { quem: "kaito", texto: "O quê? Eu agradeci.", proxima: "c6_esc5" },
+    c6_03: { tipo: "narracao", sprite: "kaito", texto: "O Kaito está encostado na moto, com o capacete vermelho no braço, mexendo no celular. Ele levanta a cabeça quando ela sai pelo portão. Sorri, pequeno. E aí os olhos dele passam por cima do ombro dela. Para o muro.", proxima: "c6_04" },
+    c6_04: { tipo: "narracao", texto: "E param.", proxima: "c6_05" },
+    c6_05: { tipo: "narracao", texto: "O sorriso some. A cara dele fica branca, devagar, de cima para baixo. O capacete vermelho escorrega do braço dele e ele pega no último segundo, antes de cair no chão. O Kaito, que pega qualquer coisa no ar sem olhar, quase deixou cair.", proxima: "c6_06" },
+    c6_06: { tipo: "narracao", sprite: "serena", texto: "A Serena desencosta do muro. Atravessa a calçada. Devagar. Na frente do portão inteiro, que fica em silêncio para ver. Ela para na frente dele. Do lado da SN.", proxima: "c6_07" },
+    c6_07: { quem: "serena", texto: "Oi, Kaito.", proxima: "c6_08" },
+    c6_08: { tipo: "narracao", texto: "Ele não responde na hora. Ele fica olhando para ela como quem vê um fantasma de um lugar onde já doeu muito.", proxima: "c6_09" },
+    c6_09: { quem: "kaito", texto: "...Serena.", proxima: "c6_10" },
+    c6_10: { quem: "serena", texto: "Eu voltei. Eu te mandei mensagem. Domingo. Você leu. Eu sei que você leu.", proxima: "c6_11" },
+    c6_11: { quem: "kaito", texto: "Agora não.", proxima: "c6_12" },
+    c6_12: { quem: "serena", texto: "Agora não. Depois de um ano. Agora não.", proxima: "c6_13" },
+    c6_13: { tipo: "narracao", texto: "Ela segura no braço dele. Leve. Do jeito de quem já segurou aquele braço mil vezes e sabe exatamente onde colocar a mão. Ele não tira. Ele olha para a mão dela no braço dele. Depois para a SN. Ela vê, na cara dele, as duas coisas brigando.", proxima: "c6_13b" },
+    c6_13b: { quem: "serena", texto: "Você me deve uma conversa. Amanhã. No nosso banco. Eu vou estar lá.", proxima: "c6_13c" },
+    c6_13c: { tipo: "narracao", texto: "Ela solta o braço dele. Olha para a SN, um segundo, de cima a baixo. E volta para o muro, sem pressa, enquanto o portão inteiro solta o ar ao mesmo tempo. “Nosso banco.” Alguém repete baixinho. A rede de fofoca já está digitando.", proxima: "c6_14" },
+    c6_14: { tipo: "narracao", sprite: "kaito", texto: "O Kaito fica parado. Com o capacete vermelho na mão. Olhando para o chão. Ela nunca viu ele assim. Nem quando ele chegou do posto. Nem quando o tio passou mal. Ele está com cara de quem perdeu o chão.", proxima: "c6_esc5" },
 
     // ▶ ESCOLHA 5 — Sobre a Serena
     c6_esc5: { escolhas: [
-      { texto: "A. “Fala com ela. Um oi. Só um oi. Pelo nome.”", proxima: "c6_5a_1", pontos: { kaito: 1 }, flags: ["Oi_Serena"] },
-      { texto: "B. “Esquece. Vamos.” E subir na moto, na frente de todo mundo.", proxima: "c6_5b_1", pontos: { kaito: 2, desvio: 1 }, flags: ["Subiu_frente_todos"] },
-      { texto: "C. “Você nunca percebe ninguém, né?”", proxima: "c6_5c_1", pontos: { kaito: 2 }, flags: ["Nunca_percebe"] }
+      { texto: "A. “Você namorou ela. Um ano e meio. E nunca me falou.”", proxima: "c6_5a_1", pontos: { kaito: 2 }, flags: ["Nunca_falou_Serena"] },
+      { texto: "B. “Vai conversar com ela, Kaito. Vocês precisam.” E doer dizendo isso.", proxima: "c6_5b_1", pontos: { kaito: 1 }, flags: ["Vai_conversar"] },
+      { texto: "C. Não falar nada. Pegar o capacete da mão dele e subir na garupa.", proxima: "c6_5c_1", pontos: { kaito: 2 }, flags: ["Subiu_sem_falar"] }
     ]},
-    c6_5a_1: { quem: "eu", texto: "Fala com ela. Um oi. Só um oi. Pelo nome.", proxima: "c6_5a_2" },
-    c6_5a_2: { tipo: "narracao", texto: "O Kaito olha para ela como se ela tivesse pedido para ele dançar no meio do portão. Depois olha para o muro. Respira. E levanta a mão, meio sem jeito, na direção da Serena.", proxima: "c6_5a_3" },
-    c6_5a_3: { quem: "kaito", texto: "...Oi, Serena.", proxima: "c6_5a_4" },
-    c6_5a_4: { tipo: "narracao", sprite: "serena", texto: "A Serena congela. As amigas dela congelam. O portão inteiro congela. Depois ela levanta a mão também, devagar, sem conseguir disfarçar, e fica vermelha até o pescoço. Ela olha para a SN por cima do ombro do Kaito, com uma cara que a SN não consegue ler. Não é obrigado. Não é ódio. É uma coisa no meio.", proxima: "c6_15" },
-    c6_5b_1: { quem: "eu", texto: "Esquece. Vamos.", proxima: "c6_5b_2" },
-    c6_5b_2: { tipo: "narracao", texto: "Ela pega o capacete da mão dele, coloca, e sobe na garupa. Na frente do portão inteiro. Na frente da Serena. O portão faz um barulho coletivo, um “oooh” baixo, como plateia de novela.", proxima: "c6_5b_3" },
-    c6_5b_3: { tipo: "pensamento", texto: "Pronto. Agora eu fiz de propósito. Eu sei que fiz. A minha versão de vinte e oito anos está balançando a cabeça de vergonha. A minha versão de dezesseis está muito satisfeita.", proxima: "c6_15" },
-    c6_5c_1: { quem: "eu", texto: "Você nunca percebe ninguém, né?", proxima: "c6_5c_2" },
-    c6_5c_2: { tipo: "narracao", texto: "O Kaito para. Olha para ela. Muito tempo, no meio do portão cheio, como se não tivesse mais ninguém lá.", proxima: "c6_5c_3" },
-    c6_5c_3: { quem: "kaito", texto: "Eu percebo.", proxima: "c6_5c_4" },
-    c6_5c_4: { tipo: "narracao", texto: "Ele não fala o que percebe. Ele não precisa. Ele estende o capacete para ela, e não tira os olhos dela, e ela sente o rosto inteiro esquentar na frente da escola inteira.", proxima: "c6_15" },
+    c6_5a_1: { quem: "eu", texto: "Você namorou ela. Um ano e meio. E nunca me falou.", proxima: "c6_5a_2" },
+    c6_5a_2: { quem: "kaito", texto: "Não tinha o que falar. Acabou.", proxima: "c6_5a_3" },
+    c6_5a_3: { quem: "eu", texto: "Ela não acha que acabou.", proxima: "c6_5a_4" },
+    c6_5a_4: { tipo: "narracao", texto: "Ele não responde. Ele não fala “acabou” de novo. E é esse silêncio que fica com ela.", proxima: "c6_15" },
+    c6_5b_1: { quem: "eu", texto: "Vai conversar com ela, Kaito. Vocês precisam.", proxima: "c6_5b_2" },
+    c6_5b_2: { tipo: "narracao", texto: "Ela fala isso calma, e cada palavra arranha a garganta na saída. Ele olha para ela, surpreso. Como se quisesse que ela pedisse o contrário.", proxima: "c6_5b_3" },
+    c6_5b_3: { quem: "kaito", texto: "...Você quer que eu vá?", proxima: "c6_5b_4" },
+    c6_5b_4: { quem: "eu", texto: "Eu quero que você saiba o que você quer.", proxima: "c6_15" },
+    c6_5c_1: { tipo: "narracao", texto: "Ela não fala nada. Ela pega o capacete da mão dele, coloca, fecha a fivela sozinha, e sobe na garupa. Na frente do portão inteiro. Na frente da Serena no muro.", proxima: "c6_5c_2" },
+    c6_5c_2: { tipo: "narracao", texto: "Ele fica parado mais um segundo, olhando para o muro. Depois sobe. E, quando liga a moto, ela sente pelas costas dele que ele ainda está olhando.", proxima: "c6_15" },
 
     // (todas as opções continuam aqui)
-    c6_15: { tipo: "narracao", cenario: "rua", sprite: null, texto: "Na moto, saindo da frente da escola, ela segura na camisa dele, como sempre. No primeiro sinal vermelho, ele não fala nada. No segundo, também não. No terceiro, ele levanta a viseira, só um pouco, sem virar a cabeça.", proxima: "c6_16" },
-    c6_16: { quem: "kaito", texto: "Ontem. No hall.", proxima: "c6_17" },
-    c6_17: { tipo: "narracao", texto: "Ela para de respirar. A mão dela aperta a jaqueta dele sem querer. Ele sente, porque os ombros dele ficam duros.", proxima: "c6_18" },
-    c6_18: { quem: "kaito", texto: "...A fita preta ficou boa, né?", proxima: "c6_19" },
-    c6_19: { tipo: "pensamento", texto: "A fita preta. Ele ia falar. Ele começou a falar. E desviou pra fita preta. O Kaito, que encara qualquer um sem piscar, fugindo de mim num sinal vermelho.", proxima: "c6_esc6" },
+    c6_15: { cenario: "rua", tipo: "narracao", sprite: null, texto: "Na moto, saindo da frente da escola, ela segura na camisa dele, como sempre. No primeiro sinal vermelho, ele não fala nada. No segundo, também não. No terceiro, ele levanta a viseira, só um pouco, sem virar a cabeça.", proxima: "c6_16" },
+    c6_16: { quem: "kaito", texto: "Ontem. No hall. Não teve nada a ver com ela.", proxima: "c6_17" },
+    c6_17: { tipo: "narracao", texto: "Ela para de respirar. A mão dela aperta a camisa dele sem querer. Ele sente, porque os ombros dele ficam duros.", proxima: "c6_18" },
+    c6_18: { quem: "kaito", texto: "...Ela foi importante. Muito. Eu não esperava ela voltar.", proxima: "c6_19" },
+    c6_19: { tipo: "pensamento", texto: "“Foi importante.” No passado. Mas a voz dele não estava no passado. A voz dele estava ali, no sinal vermelho, com ela.", proxima: "c6_esc6" },
 
     // ▶ ESCOLHA 6 — No sinal vermelho
     c6_esc6: { escolhas: [
-      { texto: "A. “A fita ficou ótima.” E deixar ele fugir dessa vez.", proxima: "c6_6a_1", pontos: { kaito: 1 }, flags: ["Deixou_fugir"] },
-      { texto: "B. “Você não ia falar da fita, Kaito.”", proxima: "c6_6b_1", pontos: { kaito: 3 }, flags: ["Nao_era_fita"] },
+      { texto: "A. “Tudo bem.” E deixar ele não falar mais nada.", proxima: "c6_6a_1", pontos: { kaito: 1 }, flags: ["Deixou_fugir"] },
+      { texto: "B. “Kaito. Você ainda gosta dela?”", proxima: "c6_6b_1", pontos: { kaito: 3 }, flags: ["Ainda_gosta"] },
       { texto: "C. Encostar a testa do capacete nas costas dele. Não falar nada até o sinal abrir.", proxima: "c6_6c_1", pontos: { kaito: 3 }, flags: ["Testa_costas_Kaito"] }
     ]},
-    c6_6a_1: { quem: "eu", texto: "A fita ficou ótima.", proxima: "c6_6a_2" },
-    c6_6a_2: { tipo: "narracao", texto: "Ele abaixa a viseira. O sinal abre. Ela sente os ombros dele relaxarem, só um pouco, aliviados e decepcionados ao mesmo tempo, se é que ombros conseguem ser as duas coisas.", proxima: "c6_20" },
-    c6_6b_1: { quem: "eu", texto: "Você não ia falar da fita, Kaito.", proxima: "c6_6b_2" },
+    c6_6a_1: { quem: "eu", texto: "Tudo bem.", proxima: "c6_6a_2" },
+    c6_6a_2: { tipo: "narracao", texto: "Não está tudo bem. Ele sabe que não está. Ele abaixa a viseira. O sinal abre. Ela sente os ombros dele relaxarem, só um pouco, aliviados e culpados ao mesmo tempo.", proxima: "c6_20" },
+    c6_6b_1: { quem: "eu", texto: "Kaito. Você ainda gosta dela?", proxima: "c6_6b_2" },
     c6_6b_2: { tipo: "narracao", texto: "Silêncio. O sinal continua vermelho. Um carro buzina atrás, porque o sinal abriu, e o Kaito não se mexe. A buzina de novo. Ele não se mexe.", proxima: "c6_6b_3" },
-    c6_6b_3: { quem: "kaito", texto: "...Não. Não ia.", proxima: "c6_6b_4" },
-    c6_6b_4: { tipo: "narracao", texto: "Ele arranca, porque o carro de trás está quase subindo na moto. E não fala mais nada o caminho inteiro. Mas ele não precisava falar mais nada. O “não ia” ficou no ar, entre o capacete dele e o dela, até a frente do prédio.", proxima: "c6_20" },
-    c6_6c_1: { tipo: "narracao", texto: "Ela encosta a testa do capacete nas costas dele. Ele fica completamente imóvel. O sinal fica verde. Ele não arranca logo. Fica mais um segundo parado, sentindo o peso da cabeça dela nas costas.", proxima: "c6_6c_2" },
+    c6_6b_3: { quem: "kaito", texto: "...Eu não sei.", proxima: "c6_6b_4" },
+    c6_6b_4: { tipo: "narracao", texto: "Ele arranca, porque o carro de trás está quase subindo na moto. E não fala mais nada o caminho inteiro. O “eu não sei” fica no ar, entre o capacete dele e o dela, pesado, até a frente do prédio. É pior que um sim. É muito pior que um não.", proxima: "c6_20" },
+    c6_6c_1: { tipo: "narracao", texto: "Ela encosta a testa do capacete nas costas dele. Ele fica completamente imóvel. O sinal fica verde. Ele não arranca logo. Fica mais um segundo parado, e ela sente ele respirar fundo, uma vez, como quem segura uma coisa que está quebrando por dentro.", proxima: "c6_6c_2" },
     c6_6c_2: { tipo: "narracao", texto: "Depois arranca, devagar, mais devagar do que nunca, como quem carrega uma coisa que não pode derramar.", proxima: "c6_20" },
 
     // (todas as opções continuam aqui)
-    c6_20: { tipo: "narracao", cenario: "frente-casa-sn-tarde", sprite: "kaito", transicao: "tempo", texto: "Na frente do prédio, ela desce, devolve o capacete. Ele fica sentado na moto, olhando para os três degraus de granito com a fita preta nova.", proxima: "c6_21" },
+    c6_20: { sprite: "kaito", tipo: "narracao", cenario: "frente-casa-sn-tarde", transicao: "tempo", texto: "Na frente do prédio, ela desce, devolve o capacete. Ele fica sentado na moto, olhando para os três degraus de granito com a fita preta nova.", proxima: "c6_21" },
     c6_21: { quem: "kaito", texto: "Amanhã. Sete horas.", proxima: "c6_22" },
     c6_22: { quem: "eu", texto: "Como sempre.", proxima: "c6_23" },
     c6_23: { quem: "kaito", texto: "Como sempre.", proxima: "c6_24" },
     c6_24: { tipo: "narracao", texto: "Ele vai embora. Ela sobe os três degraus, pisando em cima da fita preta. No último, ela para e olha para o chão do hall, para o lugar exato.", proxima: "c6_25" },
-    c6_25: { tipo: "pensamento", texto: "Um segundo. Ainda.", proxima: "r_cam" },
+    c6_25: { tipo: "pensamento", texto: "Um segundo, ontem. Um ano e meio, ela. Eu não sei fazer essa conta.", proxima: "r_cam" },
 
     /* =================== ROTA — QUARTA À NOITE =================== */
     r_cam: { caminhos: [
@@ -340,13 +341,14 @@ Roteiro.registrar("capitulo35", {
     ], proxima: "rk_01" },
 
     // ---------- Rota Kaito ----------
-    rk_01: { tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Quarta, 22h", sprite: null, texto: "À noite, no quarto. Ela está com o livro de história aberto, lendo a mesma frase sobre a máquina a vapor pela sexta vez, quando o celular vibra.", proxima: "rk_02" },
+    rk_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Quarta, 22h", sprite: null, texto: "À noite, no quarto. Ela está com o livro de história aberto, lendo a mesma frase sobre a máquina a vapor pela sexta vez, quando o celular vibra.", proxima: "rk_02" },
     rk_02: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Tá acordada?", proxima: "rk_03" },
     rk_03: { quem: "mensagem", rotulo: "Mensagem — SN", texto: "Tô.", proxima: "rk_04" },
     rk_04: { tipo: "narracao", texto: "Digitando. Para. Digitando. Para. Digitando. Ela fica olhando para a tela com o coração na boca, por quase dois minutos.", proxima: "rk_05" },
     rk_05: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Foi sem querer. No hall.", proxima: "rk_06" },
     rk_06: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Eu sei que foi sem querer. Eu só queria que você soubesse que eu sei.", proxima: "rk_07" },
-    rk_07: { tipo: "narracao", texto: "Ela fica olhando para as duas mensagens. Digitando de novo, do lado dele. Para. Mais nada vem.", proxima: "rk_esc" },
+    rk_07: { tipo: "narracao", texto: "Ela fica olhando para as duas mensagens. Digitando de novo, do lado dele. Para. Digitando.", proxima: "rk_07b" },
+    rk_07b: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "E a Serena. Eu devia ter te contado. Eu não sabia que ela ia voltar. Eu não sei o que eu sinto. Desculpa.", proxima: "rk_esc" },
     rk_esc: { escolhas: [
       { texto: "A. Responder: “Eu sei também.”", proxima: "rk_a1", pontos: { kaito: 2 }, flags: ["Sei_tambem"] },
       { texto: "B. Responder: “Foi sem querer. Mas eu não esqueci.”", proxima: "rk_b1", pontos: { kaito: 3 }, flags: ["Nao_esqueci"] },
@@ -463,10 +465,10 @@ Roteiro.registrar("capitulo35", {
 
     /* =================== FIM =================== */
     // (todas as rotas continuam aqui)
-    r_fim: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Quarta, 23h", sprite: null, texto: "Mais tarde, no escuro do quarto, ela pensa na Serena. No bolo de cenoura que foi parar na mão do Ryuji. Em dois anos de “valeu”. No “Quem é Serena?” no meio do portão.", proxima: "f_02" },
-    f_02: { tipo: "pensamento", texto: "Ela vai ficar de olho em mim. No portão, no intervalo, na saída. Ela disse.", proxima: "f_03" },
-    f_03: { tipo: "pensamento", texto: "Tudo bem. Eu já tenho alguém de olho em mim que é muito, muito pior que ela. Uma menina com rímel perfeito e chaveiro na mochila não me assusta.", proxima: "f_04" },
-    f_04: { tipo: "pensamento", texto: "O que me assusta é que, por um segundo, no portão, eu entendi ela. Ele nunca olhou pra ninguém. E agora ele olha.", proxima: "f_05" },
+    r_fim: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Quarta, 23h", sprite: null, texto: "Mais tarde, no escuro do quarto, ela pensa na Serena. No banco da árvore torta, que era “nosso”. Em onze quilômetros a pé no dia do aniversário. Na mão dela no braço dele, e no braço dele que não saiu.", proxima: "f_02" },
+    f_02: { tipo: "pensamento", texto: "“Ele sempre volta.” Ela disse. Duas vezes no nono ano. Em uma semana.", proxima: "f_03" },
+    f_03: { tipo: "pensamento", texto: "Amanhã ele vai no banco. Ou não vai. E eu vou estar no pátio, vendo. Igual uma idiota. Igual uma menina de dezesseis anos de verdade.", proxima: "f_04" },
+    f_04: { tipo: "pensamento", texto: "O que me assusta não é ela. É o “eu não sei” dele. É ele ter ficado branco no portão. Ninguém fica branco por uma coisa que acabou.", proxima: "f_05" },
     f_05: { tipo: "pensamento", texto: "Um segundo. Ainda.", proxima: "ep_fim" },
 
     // Fim do Capítulo 35 (crie a entrada "capitulo35" em dados/capitulos.js).
@@ -476,18 +478,22 @@ Roteiro.registrar("capitulo35", {
 
 /*
  * GANCHOS PARA O CAPÍTULO 36 (anotações do roteiro)
- *  • SERENA (nova, já tem imagem): segundo ano, sala C. Gosta do Kaito desde o primeiro ano (bolo de cenoura
- *    que ele deu pro Ryuji, ônibus da excursão, dois "valeu" de aniversário). Encurralou a SN no corredor do
- *    bloco A com duas amigas: "Eu estou de olho em você." / "Se você machucar ele, eu fico sabendo."
- *    O Kaito, no portão: "Quem é Serena?" (ou, se a SN pediu, "Oi, Serena").
- *    Rumor: uma menina do terceiro ano pediu transferência de turno depois de emprestar caderno pro Kaito.
+ *  • SERENA (nova, já tem imagem): EX DO KAITO. Namoraram do nono ano até o meio do primeiro (um ano e meio). O pai dela
+ *    foi transferido; ela terminou POR MENSAGEM, no aniversário dele (festa junina; ele voltou a pé, 11 km; o Victor foi atrás).
+ *    Ele ficou três meses quase sem falar e começou a brigar sério (Blake). Ela voltou na segunda dessa semana e quer ele.
+ *    "O banco da árvore torta era o nosso banco." "Ele ainda gosta de mim." "Ele sempre volta." (terminaram 2x no nono ano).
+ *    Ela mandou mensagem no domingo; ele leu e não respondeu.
+ *    No portão: "Oi, Kaito." / "...Serena." / "Agora não." / "Você me deve uma conversa. Amanhã. No nosso banco."
+ *    O KAITO AINDA GOSTA DELA (não sabe o que sente): ficou branco, quase deixou o capacete cair, não tirou o braço.
+ *    No sinal: "Ontem no hall não teve nada a ver com ela." / "Ela foi importante." / "Você ainda gosta dela?" "...Eu não sei."
+ *    Rota Kaito: "Eu devia ter te contado. Eu não sei o que eu sinto. Desculpa."
  *  • KAITO E SN: os dois ainda pensando no "beijo" de um segundo. A fita preta antiderrapante no hall (ele levou
  *    a fita pro síndico). "Bom dia de aula." O café no sal. No sinal vermelho: "Ontem. No hall... a fita preta
- *    ficou boa, né?". Rota Kaito: mensagens à noite ("Eu também não" / "Eu coloquei o café no sal").
+ *    ficou boa, né?" — trocado: "não teve nada a ver com ela". Rota Kaito: mensagens à noite ("Eu também não" / "Eu coloquei o café no sal").
  *  • TAKEO: "fita preta" como resposta de metáfora na aula; a avó e o doce de caqui (rota).
  *  • BLAKE: "Eu fico sempre. Na escada. Você só não vê." (se escolhido). Desde o festival pensando (rota).
  *  • RYUJI: os cartões; a pergunta da respiração; "rescaldo".
- *  • VICTOR: dois foras da Serena no mesmo dia, no primeiro ano. O nome da mãe pintado na parede (rota).
+ *  • VICTOR: estava lá no dia do término; chamava a Serena de "a patroa". O nome da mãe pintado na parede (rota).
  *  • O Ren: escuta tudo, a página para de virar quando o Takeo ri. Sem mensagem, sem xadrez.
  *  • A lojinha: 26 dias.
  *  • SEGREDOS: o Ren matou o Takeo na primeira linha do tempo · a infância (a SN tinha uns 5 anos) · a tia.
@@ -497,9 +503,9 @@ Roteiro.registrar("capitulo35", {
  *  6 No sinal vermelho (Kaito) · Rota (1 por rota)
  *
  * FLAGS NOVAS
- *  Coisa_idiota · Observa_Takeo · Peteleco_Takeo · Pergunta_pra_ele · Nao_sai_caminho · Respeitou_Serena
+ *  Coisa_idiota · Observa_Takeo · Peteleco_Takeo · Fala_com_ele_Serena · Terminou_mensagem · Sou_pessoa
  *  Nao_sei_Blake · Obrigada_escada · Esquisito_Blake · Rescaldo_Ryuji · Pergunta_inventada · Faixa_torta
- *  Oi_Serena · Subiu_frente_todos · Nunca_percebe · Deixou_fugir · Nao_era_fita · Testa_costas_Kaito
+ *  Nunca_falou_Serena · Vai_conversar · Subiu_sem_falar · Deixou_fugir · Ainda_gosta · Testa_costas_Kaito
  *  Sei_tambem · Nao_esqueci · Voce_esqueceu · Brigar_Serena · Sempre_sobe · Colher_caqui · Ja_olhava
  *  Aceno_escada · Por_que_fica · Sem_desculpa_Ryuji · Guardou_cartao · Pessimo_mentiroso · O_escorreu
  *  Por_que_primeiro · Gerente_parede
