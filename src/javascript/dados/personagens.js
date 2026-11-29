@@ -37,7 +37,7 @@ const Personagens = {
     nome: "Reina", grupo: "amigos", cor: "#e590b5",
     papel: "A garota mais popular do colégio",
     retrato: IMG + "Reina-Retrato.png", corpo: IMG + "reina.png", sprite: IMG + "reina.png",
-    roupas: { festa: IMG + "Reina-festa-sem-fundo.png", festival: IMG + "Reina-festival.png", pijama: IMG + "reina-pijama-sem-fundo.png", fora: IMG + "reina-fora-da-escola-sem-fundo.png" },
+    roupas: { festa: IMG + "Reina-festa-sem-fundo.png", karaoke: IMG + "reina-fora-karaoke.png", festival: IMG + "Reina-festival.png", pijama: IMG + "reina-pijama-sem-fundo.png", fora: IMG + "reina-fora-da-escola-sem-fundo.png" },
     descricao: "Reina é uma garota confiante, inteligente e independente, conhecida por sua beleza e popularidade na escola. Apesar de parecer apenas uma aluna elegante e tranquila, esconde um grande segredo: é a líder de uma das gangues mais poderosas da cidade a Lirio negro. Forte, estratégica e respeitada por seus membros, Reina mantém sua vida como líder completamente separada da escola. Ela é apaixonada por Takeo e vê SN como sua principal rival romântica. Competitiva e provocadora, costuma implicar com SN, mas não é cruel e, com o tempo, passa a respeitá-la.",
     ficha: { "Altura": "1,60 cm", "Peso": "47 kg", "Aniversário": "18 de Dezembro", "Futuro:": "Desconhecido" }
   },
@@ -83,7 +83,7 @@ const Personagens = {
     nome: "Victor", grupo: "paquera", cor: "#8a6f5e",
     papel: "Fantasma",
     retrato: IMG + "Victor-Retrato.png", corpo: IMG + "victor.png", sprite: IMG + "victor.png",
-    roupas: { festa: IMG + "Victor-festa.png", festival: IMG + "victor-festival.png", cap9: IMG + "victor-cap9.png" },
+    roupas: { festa: IMG + "Victor-festa.png", festival: IMG + "victor-festival.png", cap9: IMG + "victor-cap9.png", fora: IMG + "Victor-fora-escola.png" },
     descricao: "Victor é um rapaz reservado e difícil de conhecer. Ele quase nunca aparece na escola e prefere ficar sozinho, evitando chamar atenção ou criar vínculos com outras pessoas. Por trás de seu jeito distante, existem problemas familiares que o fazem se afastar cada vez mais da vida escolar. Apesar de parecer indiferente, Victor é observador e guarda muito mais sentimentos do que demonstra.",
     ficha: { "Altura": "1,78 cm", "Peso": "70 kg", "Aniversário": "30 de Janeiro", "Futuro:": "Desconhecido" }
   },
@@ -103,7 +103,7 @@ const Personagens = {
     nome: "Sayuri", grupo: "outros", cor: "#c96898",
     papel: "Fazia bullying com a SN",
     retrato: IMG + "sayuri-Retrato.png", corpo: IMG + "sayuri.png", sprite: IMG + "sayuri.png",
-    roupas: { festival: IMG + "sayuri-festival.png", semlaco: IMG + "sayuri-sem-laco.png", fora: IMG + "sayuri-fora-da-escola.png" },  // sem laço: fundo tirado de sayuri-sem-laço.png
+    roupas: { festival: IMG + "sayuri-festival.png", amigas: IMG + "Sayuri-amigas.png", semlaco: IMG + "sayuri-sem-laco.png", fora: IMG + "sayuri-fora-da-escola.png" },  // sem laço: fundo tirado de sayuri-sem-laço.png
     descricao: "Sayuri tem 16 anos é colega de turma da protagonista. Está sempre com o rabo de cavalo alto, o laço rosa e as unhas pintadas da mesma cor da caneta que usa nos bilhetes. Popular e sempre acompanhada de duas amigas que riem de tudo o que ela diz, ela foi quem inventou o apelido Fantasma e é a responsável pelo bullying que a protagonista sofre desde o primeiro ano: sapatos cheios de lixo, cadernos jogados na piscina e risadas sempre que ela entra na sala. Sayuri só se sente forte quando tem alguém para humilhar. Por isso, quando a protagonista para de abaixar a cabeça, ela começa a planejar uma vingança.",
     ficha: { "Altura": "1,62 cm", "Peso": "50 kg", "Aniversário": "—", "Futuro:": "Desconhecido" }
   },
@@ -161,8 +161,16 @@ const Personagens = {
   dono_lan: {
     nome: "Dono da lan house", grupo: "outros", cor: "#5a4a3a",
     papel: "Dono da lan house do bairro",
-    retrato: IMG + "tio-lanhouse.png", corpo: IMG + "tio-lanhouse-sem-fundo.png", sprite: IMG + "tio-lanhouse-sem-fundo.png"
+    retrato: IMG + "tio-lanhouse.png", corpo: IMG + "tio-lanhouse-sem-fundo.png", sprite: IMG + "tio-lanhouse-sprite.png"
+
   },
+
+  pipoca:   { nome: "Pipoca",   grupo: "outros", cor: "#c9a25a", papel: "Moleque da lan house",
+    retrato: IMG + "Pipoca.png",   corpo: IMG + "Pipoca.png",   sprite: IMG + "Pipoca-sprite.png" },
+  dentinho: { nome: "Dentinho", grupo: "outros", cor: "#8aa86a", papel: "Moleque da lan house",
+    retrato: IMG + "Dentinho.png", corpo: IMG + "Dentinho.png", sprite: IMG + "Dentinho-sprite.png" },
+  juninho:  { nome: "Juninho",  grupo: "outros", cor: "#6a8ab0", papel: "Moleque da lan house",
+    retrato: IMG + "Juninho.png",  corpo: IMG + "Juninho.png",  sprite: IMG + "Juninho-sprite.png" },
 
   momo: {
     nome: "Momo", grupo: "outros", cor: "#e27a8f",
@@ -242,6 +250,7 @@ const Cenarios = {
   "beco-noite":      { img: CEN + "rua.png", tom: "noite" },
   galpao:            { img: CEN + "galpao.png" },
   "sala-de-karaoke": { img: CEN + "sala-de-karaoke.png" },
+  "frente-karaoke":  { img: CEN + "frente-karaoke.png" },             // calçada na frente do karaokê, à noite
   "loja-lamen":      { img: CEN + "loja-lamen.png" },
   parquinho:         { img: CEN + "parquinho.png" },
   ponte:             { img: CEN + "Ponte-Enferrujada.png" },

@@ -256,7 +256,7 @@ Roteiro.registrar("capitulo3", {
     c4_04: { tipo: "narracao", sprite: "mio", texto: "A Mio já está com o controle na mão, digitando números de música sem parar. Desde que saíram do clube, ela fala sem parar. De tudo. Menos do Blake.", proxima: "c4_05" },
     c4_05: { quem: "mio", texto: "Eu começo! Eu sempre começo! Depois a Hana, depois a SN, e depois a gente faz dueto, e depois a gente faz trio, e depois...", proxima: "c4_06" },
     c4_06: { quem: "hana", sprite: "hana", texto: "Mio. Respira.", proxima: "c4_07" },
-    c4_07: { tipo: "narracao", sprite: "mio", texto: "A Mio canta uma música pop animada, inventada para o jogo, chamada “Coração de Neon”. Ela canta mal. Muito mal. Desafinada, alta, dançando em cima do sofá, errando a letra de propósito para fazer as duas rirem.", proxima: "c4_08" },
+    c4_07: { tipo: "narracao", sprite: "mio", texto: "A Mio canta uma música pop animada. Ela canta mal. Muito mal. Desafinada, alta, dançando em cima do sofá, errando a letra de propósito para fazer as duas rirem.", proxima: "c4_08" },
     c4_08: { tipo: "narracao", texto: "E funciona. A SN ri tanto que precisa segurar a barriga.", proxima: "c4_09" },
     c4_09: { tipo: "narracao", sprite: "hana", texto: "Depois é a vez da Hana. Ela pega o microfone com as duas mãos, como se fosse uma coisa que pudesse explodir. Fica de pé, de costas para elas, encarando a tela.", proxima: "c4_10" },
     c4_10: { quem: "hana", texto: "Não olhem. Por favor. Pelo menos no começo.", proxima: "c4_11" },
@@ -344,8 +344,8 @@ Roteiro.registrar("capitulo3", {
 
     /* =================== CENA 5 — A LÍDER =================== */
     // Cenário: calçada na frente do karaokê, noite (usa "saida-colegio"). Neon piscando. Música: violino tenso.
-    c5_01: { tipo: "narracao", cenario: "rua-noite", transicao: "tempo", legenda: "Cena 5 — A líder", sprite: null, texto: "A SN diz que vai ao banheiro. Desce a escada estreita do prédio e sai na calçada. O letreiro de neon do karaokê pisca em cima dela, rosa e azul.", proxima: "c5_02" },
-    c5_02: { tipo: "narracao", sprite: "reina", texto: "A Reina está encostada na parede do outro lado da rua. Não de uniforme. De jaqueta de couro preta, calça escura, o cabelo longo preso num rabo alto. Ela parece mais velha. E muito mais perigosa.", proxima: "c5_03" },
+    c5_01: { tipo: "narracao", cenario: "frente-karaoke", transicao: "tempo", legenda: "Cena 5 — A líder", sprite: null, texto: "A SN diz que vai ao banheiro. Desce a escada estreita do prédio e sai na calçada. O letreiro de neon do karaokê pisca em cima dela, rosa e azul.", proxima: "c5_02" },
+    c5_02: { tipo: "narracao", sprite: "reina:karaoke", texto: "A Reina está encostada na parede do outro lado da rua. Não de uniforme. De jaqueta de couro preta, calça escura, o cabelo longo preso num rabo alto. Ela parece mais velha. E muito mais perigosa.", proxima: "c5_03" },
     c5_03: { tipo: "narracao", texto: "Atrás dela, nas sombras, três garotas de jaqueta igual. Uma flor branca bordada nas costas de cada jaqueta. Um lírio.", proxima: "c5_04" },
     c5_04: { tipo: "pensamento", texto: "Um lírio. Eu já vi esse desenho. Pichado no muro do galpão.", proxima: "c5_05" },
     c5_05: { quem: "reina", texto: "Pontual. Eu gosto.", proxima: "c5_06" },
