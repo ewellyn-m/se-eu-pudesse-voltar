@@ -288,9 +288,9 @@ Roteiro.registrar("capitulo41", {
 
     // (todas as opções continuam aqui)
     c8_11: { quem: "kaito", texto: "Amanhã. Sete horas.", proxima: "c8_12" },
-    c8_12: { quem: "eu", texto: "Kaito. Não tem nada pra saber.", proxima: "c8_13" },
+    c8_12: { quem: "eu", texto: "Que foto?", proxima: "c8_13" },
     c8_13: { tipo: "narracao", texto: "Ela fala sem saber direito por que fala. Ele já ligou a moto. Ele olha para ela, por cima do ombro, com o capacete na mão.", proxima: "c8_14" },
-    c8_14: { quem: "kaito", texto: "...Não tem?", proxima: "c8_15" },
+    c8_14: { quem: "kaito", texto: "...Nada", proxima: "c8_15" },
     c8_15: { tipo: "narracao", texto: "E vai. Ela fica parada na frente do prédio, com tinta azul na unha, olhando a moto virar a esquina.", proxima: "r_cam" },
 
     /* =================== ROTA — QUINTA À NOITE =================== */

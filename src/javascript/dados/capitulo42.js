@@ -344,7 +344,7 @@ Roteiro.registrar("capitulo42", {
     c11_18: { quem: "serena", sprite: "serena", texto: "Kaito... ela está me assustando...", proxima: "c11_19" },
     c11_19: { tipo: "narracao", sprite: null, texto: "Ela solta a tábua. A tábua cai no chão com um barulho oco. Todo mundo olhando. A rede inteira com o celular na mão. Ela corre.", proxima: "c11_20" },
     c11_20: { tipo: "narracao", sprite: "kaito", texto: "O Kaito dá um passo. Um só. A Serena segura o braço dele com as duas mãos.", proxima: "c11_21" },
-    c11_21: { quem: "serena", texto: "Não vai. Ela precisa de espaço. Você vai piorar.", proxima: "c11_22" },
+    c11_21: { quem: "serena", texto: "Não vai. Ela pode te machucar...", proxima: "c11_22" },
     c11_22: { tipo: "narracao", sprite: null, texto: "Ele fica. Com a Serena pendurada no braço, olhando para o lugar onde ela sumiu. O sinal toca. O inspetor bate palma na porta do pátio, mandando todo mundo subir. E, na escada, ninguém percebe que um menino da sala dela desce, em vez de subir.", proxima: "c12_01" },
 
     /* =================== TERÇA — CENA 12 — ATRÁS DO DEPÓSITO =================== */
@@ -362,7 +362,7 @@ Roteiro.registrar("capitulo42", {
     c12_12: { quem: "ren", texto: "Porque ninguém mais veio.", proxima: "c12_13" },
     c12_13: { tipo: "narracao", texto: "Ele não fala para machucar. Fala como quem fala que está chovendo. E é por isso que machuca. Muito tempo. Ela chorando. Ele olhando para o mato, como quem dá privacidade sem ir embora.", proxima: "c12_14" },
     c12_14: { quem: "ren", texto: "O portão. Ontem. Foi você. A carteira hoje também.", proxima: "c12_15" },
-    c12_15: { quem: "eu", texto: "Você vai contar.", proxima: "c12_16" },
+    c12_15: { quem: "eu", texto: "Você vai contar?", proxima: "c12_16" },
     c12_16: { quem: "ren", texto: "Não.", proxima: "c12_17" },
     c12_17: { tipo: "narracao", texto: "Ele não pergunta como. Não pergunta o que ela é. Não olha para as mãos dela com medo, do jeito que a Serena fingiu ter. Ele tira do casaco um livro velho, de capa mole, e coloca no chão, no meio do caminho entre os dois. E volta para o lugar dele.", proxima: "c12_18" },
     c12_18: { quem: "ren", texto: "Rasga. Papel não machuca ninguém. Eu já li.", proxima: "c12_esc11" },
@@ -384,7 +384,7 @@ Roteiro.registrar("capitulo42", {
     c12_23: { quem: "desconhecido", rotulo: "Inspetor geral", texto: "Quem está aí atrás? O sinal tocou faz vinte minutos! Que barulho foi aquele... O que aconteceu com essa parede?", proxima: "c12_24" },
     c12_24: { tipo: "narracao", texto: "Ela abre a boca. Não sai nada. Não existe mentira que explique uma parede. O Ren levanta, bate a poeira da calça, e coloca as mãos nos bolsos, com aquela cara que faz os meninos do primeiro ano mudarem de corredor.", proxima: "c12_25" },
     c12_25: { quem: "ren", texto: "Fui eu. Com um pedaço de ferro. Joguei no mato. Ela veio ver o barulho. Eu assustei ela.", proxima: "c12_26" },
-    c12_26: { tipo: "narracao", texto: "O inspetor olha para o Ren. Para a parede. Para ela, chorando no chão. E acredita na versão que faz sentido para ele: a do menino problema, de cara fechada, que anda com gente estranha.", proxima: "c12_27" },
+    c12_26: { tipo: "narracao", texto: "O inspetor olha para o Ren. Para a parede. Para ela, chorando no chão. E acredita na versão que faz sentido para ele: a do menino problema, de cara fechada, quenão anda com ninguem", proxima: "c12_27" },
     c12_27: { quem: "desconhecido", rotulo: "Inspetor geral", texto: "Diretoria. Agora. E você, menina, lava esse rosto e sobe. Não precisa ter medo dele.", proxima: "c12_28" },
     c12_28: { tipo: "narracao", texto: "O Ren passa do lado dela sem olhar. E, sem diminuir o passo, fala tão baixo que só ela ouve.", proxima: "c12_29" },
     c12_29: { quem: "ren", texto: "Lava as mãos também.", proxima: "c12_30" },
@@ -455,12 +455,12 @@ Roteiro.registrar("capitulo42", {
     c15_02: { quem: "serena", texto: "Kaito... o degrau... eu não consigo ir de ônibus assim...", proxima: "c15_03" },
     c15_03: { tipo: "narracao", sprite: "kaito", texto: "A calçada inteira espera. Ela também. O Kaito olha para a Serena. Depois vira a cabeça para o lado.", proxima: "c15_04" },
     c15_04: { quem: "kaito", texto: "Ryuji.", proxima: "c15_05" },
-    c15_05: { tipo: "narracao", sprite: "ryuji", texto: "O Ryuji aparece do nada, ainda meio molhado do gêiser, empurrando a Relâmpago, a bicicleta enferrujada dele, com uma buzina de palhaço no guidão.", proxima: "c15_06" },
+    c15_05: { tipo: "narracao", sprite: "ryuji", texto: "O Ryuji aparece do nada, ainda meio molhado do gêiser, empurrando a moto dele, com uma buzina de palhaço no guidão.", proxima: "c15_06" },
     c15_06: { quem: "kaito", texto: "Leva ela.", proxima: "c15_07" },
     c15_07: { quem: "ryuji", texto: "SIM, SENHOR. Sobe, princesa. A Relâmpago aguenta duas pessoas. Às vezes. Se ninguém respirar.", proxima: "c15_08" },
-    c15_08: { tipo: "narracao", sprite: "serena", texto: "A cara da Serena. Ela olha para a bicicleta. Para o Ryuji. Para o Kaito, que já está olhando para outro lugar. E sobe, porque o portão inteiro está assistindo e ela não pode descer do tornozelo agora.", proxima: "c15_09" },
+    c15_08: { tipo: "narracao", sprite: "serena", texto: "A cara da Serena. Ela olha para a moto. Para o Ryuji. Para o Kaito, que já está olhando para outro lugar. E sobe, porque o portão inteiro está assistindo e ela não pode descer do tornozelo agora.", proxima: "c15_09" },
     c15_09: { tipo: "narracao", sprite: null, texto: "A Relâmpago sai rangendo, buzinando, o Ryuji cantando alto. E o Kaito olha para ela. Do outro lado da rua. O capacete vermelho na mão. Ele não chama. Ele espera.", proxima: "c15_10" },
-    c15_10: { tipo: "pensamento", texto: "Uma bicicleta enferrujada. Não é um basta. Mas é a primeira vez que ele não foi.", proxima: "c15_esc14" },
+    c15_10: { tipo: "pensamento", texto: "Uma moto diferente. Não é um basta. Mas é a primeira vez que ele não foi.", proxima: "c15_esc14" },
 
     // ▶ ESCOLHA 14 — A saída
     c15_esc14: { escolhas: [

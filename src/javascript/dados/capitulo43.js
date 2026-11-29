@@ -9,7 +9,7 @@
  *
  *  O QUE ACONTECE
  *    • Feira de talentos à tarde, na quadra. A MIO inscreveu, sem avisar, ela, a HANA e a SN na apresentação de dança:
- *      "Bad Girl Good Girl" (miss A). Ensaio desesperado no vestiário. A Hana canta ao vivo por cima da música.
+ *      "Bad Girl Good Girl" (miss A). Ensaio desesperado no vestiário. As três cantam e dançam ao vivo.
  *      ELAS GANHAM. E ganham admiradores secretos (bilhetes no armário, seguidores novos).
  *    • A SERENA (a ex) inscreveu "Serena & Kaito — Stay With Me" (OST de Goblin) sem perguntar pra ele.
  *      No intervalo, a SN puxa o Kaito pra trás da árvore, na frente da Serena: "Vira homem, Kaito." ... "Então decide."
@@ -65,19 +65,19 @@ Roteiro.registrar("capitulo43", {
     c2_04: { quem: "mio", texto: "E agora a gente vai dançar Bad Girl Good Girl na frente da escola inteira. Às duas da tarde. E a gente vai arrasar. Porque eu decidi.", proxima: "c2_05" },
     c2_05: { tipo: "narracao", sprite: "hana", texto: "A Hana, do lado, está pálida. Ela não fala nada. Ela só olha para a SN com uma cara de quem foi sequestrada e já aceitou o cativeiro.", proxima: "c2_06" },
     c2_06: { quem: "hana", texto: "Ela me inscreveu também. Eu não danço. Eu nunca dancei na frente de ninguém.", proxima: "c2_07" },
-    c2_07: { quem: "mio", sprite: "mio", texto: "Você canta! Você canta melhor que qualquer pessoa dessa escola! Você canta por cima. Ao vivo. Eu já falei com o Takeo. Ele vai baixar a voz da música na hora do refrão e subir o microfone.", proxima: "c2_08" },
-    c2_08: { tipo: "narracao", sprite: "hana", texto: "A Hana fica mais pálida ainda. Mas ela não diz não. Ela olha para as próprias mãos e, baixinho, sem querer, começa a cantarolar a melodia do refrão. Afinada. Perfeita. A carteira da frente vira para trás para ouvir.", proxima: "c2_09" },
-    c2_09: { tipo: "pensamento", texto: "A Hana canta como quem abre uma janela. Eu sempre esqueço. E ela sempre esconde.", proxima: "c2_esc1" },
+    c2_07: { quem: "mio", sprite: "mio", texto: "A gente canta! As três! Ao vivo, a música inteira, dançando. Você canta muito, eu canto muito, e a SN canta escondido no banheiro, eu já ouvi. Eu já falei com o Takeo. Ele vai baixar a voz da música na hora do refrão e subir os microfones.", proxima: "c2_08" },
+    c2_08: { tipo: "narracao", sprite: "hana", texto: "A Hana fica mais pálida ainda. Mas ela não diz não. A Mio começa a cantarolar o refrão, baixinho, batendo o ritmo na carteira. A Hana entra junto, sem querer, afinada. E a SN, sem perceber, entra também. As três, juntas, quase sussurrando. A carteira da frente vira para trás para ouvir.", proxima: "c2_09" },
+    c2_09: { tipo: "pensamento", texto: "Eu passei a outra vida inteira estudando. Eu nunca cantei com ninguém. E a minha voz sai. Sai bonita. E as três juntas soam como quem abre uma janela.", proxima: "c2_esc1" },
 
     // ▶ ESCOLHA 1 — A inscrição
     c2_esc1: { escolhas: [
       { texto: "A. “Tá. Mas se eu cair do palco, eu levo você junto, Mio.”", proxima: "c2_1a_1", pontos: {}, flags: ["Levo_Mio_junto"] },
-      { texto: "B. “Eu danço. Pela Hana. Pra ela cantar.”", proxima: "c2_1b_1", pontos: {}, flags: ["Pela_Hana"] },
+      { texto: "B. “Eu danço. E canto. Pela Hana. Pra ela não cantar sozinha.”", proxima: "c2_1b_1", pontos: {}, flags: ["Pela_Hana"] },
       { texto: "C. “Eu danço. Mas a gente vai ganhar. Senão não vale.”", proxima: "c2_1c_1", pontos: {}, flags: ["Vai_ganhar"] }
     ]},
     c2_1a_1: { quem: "eu", texto: "Tá. Mas se eu cair do palco, eu levo você junto, Mio.", proxima: "c2_1a_2" },
     c2_1a_2: { quem: "mio", texto: "Combinado. A gente cai junto. Com estilo.", proxima: "c2_10" },
-    c2_1b_1: { quem: "eu", texto: "Eu danço. Pela Hana. Pra ela cantar.", proxima: "c2_1b_2" },
+    c2_1b_1: { quem: "eu", texto: "Eu danço. E canto. Pela Hana. Pra ela não cantar sozinha.", proxima: "c2_1b_2" },
     c2_1b_2: { tipo: "narracao", texto: "A Hana olha para ela. Os olhos dela ficam molhados um segundo. Ela faz que sim, uma vez, e aperta a mão da SN por baixo da carteira.", proxima: "c2_10" },
     c2_1c_1: { quem: "eu", texto: "Eu danço. Mas a gente vai ganhar. Senão não vale.", proxima: "c2_1c_2" },
     c2_1c_2: { quem: "mio", texto: "ESSA É A MINHA AMIGA.", proxima: "c2_10" },
@@ -85,7 +85,7 @@ Roteiro.registrar("capitulo43", {
     // (todas as opções continuam aqui)
     c2_10: { tipo: "narracao", sprite: "takeo:escolar", texto: "Atrás dela, o Takeo, com o braço de frango em cima da carteira, levanta a mão como quem pede a palavra.", proxima: "c2_11" },
     c2_11: { quem: "takeo", sprite: "takeo:escolar", texto: "Eu cuido do som. A Reina me colocou. Eu treinei ontem com a música de vocês. A Mio me mandou. Eu sei a hora exata do refrão. Eu decorei a dança também, sem querer. A minha avó viu. Ela gostou.", proxima: "c2_12" },
-    c2_12: { tipo: "narracao", sprite: "ren", texto: "Perto da porta, o Ren está lendo. Ele não levanta os olhos. Mas, quando a Hana cantarolou, a página do livro dele parou de virar.", proxima: "c3_01" },
+    c2_12: { tipo: "narracao", sprite: "ren", texto: "Perto da porta, o Ren está lendo. Ele não levanta os olhos. Mas, quando a SN entrou no refrão, a página do livro dele parou de virar.", proxima: "c3_01" },
 
     /* =================== CENA 3 — O INTERVALO (a árvore) =================== */
     c3_01: { tipo: "narracao", cenario: "patio-fundos", transicao: "tempo", legenda: "Intervalo — Cena 3", sprite: "serena", texto: "No intervalo, a Serena está na grade da quadra, com as amigas em volta, falando alto. Um fone de ouvido passa de mão em mão. A música da inscrição dela. Do lado, o Kaito, encostado na grade, de mãos no bolso, calado.", proxima: "c3_02" },
@@ -114,8 +114,8 @@ Roteiro.registrar("capitulo43", {
     /* =================== CENA 4 — O ENSAIO =================== */
     c4_01: { tipo: "narracao", cenario: "vestiario", transicao: "tempo", legenda: "Aula vaga — Cena 4", sprite: "mio", texto: "Aula vaga antes da feira. O vestiário feminino vira sala de ensaio. A Mio colou o celular no espelho com fita crepe, com o vídeo da coreografia rodando em câmera lenta.", proxima: "c4_02" },
     c4_02: { quem: "mio", texto: "Ok. A gente tem quarenta minutos. A música tem três. A parte difícil é o meio. A parte do quadril. A gente não precisa fazer igual. A gente precisa fazer com cara de quem sabe.", proxima: "c4_03" },
-    c4_03: { tipo: "narracao", texto: "Elas ensaiam. A Mio sabe metade. A SN aprende rápido demais, do jeito que o corpo dela aprende tudo, com uma precisão que assusta. A Hana erra o passo, ri de nervoso, erra de novo, e no quinto ensaio, sem perceber, acerta tudo, e canta junto, baixinho, e a voz dela enche o vestiário inteiro.", proxima: "c4_04" },
-    c4_04: { tipo: "narracao", texto: "As duas param de dançar para ouvir. A Hana percebe. Fica vermelha. Para de cantar.", proxima: "c4_05" },
+    c4_03: { tipo: "narracao", texto: "Elas ensaiam. A Mio sabe metade. A SN aprende rápido demais, do jeito que o corpo dela aprende tudo, com uma precisão que assusta. A Hana erra o passo, ri de nervoso, erra de novo, e no quinto ensaio, sem perceber, acerta tudo. As três cantam a música inteira enquanto dançam, sem perder o fôlego, e as vozes enchem o vestiário inteiro.", proxima: "c4_04" },
+    c4_04: { tipo: "narracao", texto: "No fim, elas param, ofegantes, e ficam ouvindo o eco. A Hana percebe que cantou alto. Fica vermelha. Fica quieta.", proxima: "c4_05" },
     c4_05: { quem: "mio", texto: "NÃO PARA. Hana. Se você parar no palco eu desmaio. Eu caio no meio da coreografia e não levanto.", proxima: "c4_06" },
     c4_06: { quem: "hana", sprite: "hana", texto: "...Eu não paro. Se vocês não pararem.", proxima: "c4_07" },
     c4_07: { tipo: "narracao", sprite: null, texto: "Na última passada, no passo do giro, a SN pisa um pouco forte demais. O chão de cerâmica do vestiário estala embaixo do tênis dela. Uma rachadura fina, do tamanho de uma mão. A Mio olha para o chão. Olha para ela.", proxima: "c4_08" },
@@ -131,8 +131,8 @@ Roteiro.registrar("capitulo43", {
     c5_05: { sprite: null, tipo: "narracao", texto: "A quadra grita. A Mio aperta a mão dela tão forte que dói. A Hana respira fundo três vezes. As três entram.", proxima: "c5_06" },
     c5_06: { tipo: "narracao", texto: "O Takeo aperta o botão. A batida começa, seca, marcada. E alguma coisa muda no corpo dela, igual muda quando ela loga num jogo. Os ombros abaixam. O queixo sobe. Ela para de ter vergonha.", proxima: "c5_07" },
     c5_07: { tipo: "narracao", texto: "Elas dançam. A Mio, do lado esquerdo, com uma confiança absurda, errando dois passos e sorrindo como se fosse de propósito. A SN no meio, cada movimento no lugar exato, rápido, limpo, forte. A quadra começa a gritar no primeiro giro dela.", proxima: "c5_08" },
-    c5_08: { tipo: "narracao", sprite: "hana", texto: "E aí vem o refrão. O Takeo baixa a música. Sobe o microfone. E a Hana, do lado direito, sem parar de dançar, canta. Ao vivo. Por cima da batida.", proxima: "c5_09" },
-    c5_09: { tipo: "narracao", texto: "E a quadra inteira para. A voz dela é limpa, forte, maior que ela, como se viesse de outra pessoa. Gente que estava conversando para de conversar. O inspetor, no canto, de braços cruzados, descruza os braços. A Hana fecha os olhos e canta o refrão inteiro sem errar uma nota, e abre os olhos no final com cara de quem não acredita que fez.", proxima: "c5_10" },
+    c5_08: { tipo: "narracao", sprite: null, texto: "E elas cantam. As três, do primeiro verso até o último, sem parar de dançar. Ao vivo. Por cima da batida. No refrão, o Takeo baixa a música e sobe os três microfones.", proxima: "c5_09" },
+    c5_09: { tipo: "narracao", texto: "E a quadra inteira para. A voz da Hana é limpa, forte, maior que ela. A da Mio é alta, brilhante, sem medo nenhum. A da SN é firme e bonita, de um jeito que ninguém esperava, nem ela. As três cantam bem pra caramba. Gente que estava conversando para de conversar. O inspetor, no canto, de braços cruzados, descruza os braços. As três cantam a música inteira, dançando, sem errar uma nota, e se olham no final com cara de quem não acredita que fez.", proxima: "c5_10" },
     c5_10: { tipo: "narracao", sprite: null, texto: "No final, o passo mais difícil: as três param juntas, de costas, e viram ao mesmo tempo. Ela vira. E pisa. Um pouco mais forte. Só um pouco. E o palco de madeira inteiro treme, um tremor seco, que faz o varal de lâmpadas balançar e piscar tudo ao mesmo tempo, como se fosse efeito especial.", proxima: "c5_11" },
     c5_11: { tipo: "narracao", efeito: "tremor", texto: "A quadra explode.", proxima: "c5_12" },
     c5_12: { quem: "mio", sprite: "mio", texto: "...Foi no final. Igual eu pedi. Eu te amo.", proxima: "c5_13" },
@@ -159,7 +159,7 @@ Roteiro.registrar("capitulo43", {
     c6_16: { tipo: "narracao", texto: "Na coxia, a Mio segura o braço dela. A Hana segura o outro. Nenhuma das duas fala nada. Elas sentem o braço dela duro como pedra.", proxima: "c6_17" },
     c6_17: { sprite: "reina", quem: "reina", texto: "E o vencedor da Feira de Talentos, pela votação dos professores e da plateia... é o número sete! Mio, Hana e SN!", proxima: "c6_18" },
     c6_18: { sprite: null, tipo: "narracao", texto: "A quadra levanta. A Mio grita e pula nela. A Hana chora, de verdade, sem esconder, e ri chorando. As três sobem no palco de novo para pegar um troféu de plástico dourado que alguém comprou na papelaria. A SN segura o troféu. Sorri para a plateia. Por dentro, ela está olhando para a lateral do palco, vazia.", proxima: "c6_19" },
-    c6_19: { tipo: "pensamento", texto: "A gente ganhou. A Hana cantou na frente da escola inteira. Eu devia estar feliz. Eu estou feliz. E eu estou com vontade de quebrar esse troféu no meio.", proxima: "c7_01" },
+    c6_19: { tipo: "pensamento", texto: "A gente ganhou. A gente cantou na frente da escola inteira. Eu devia estar feliz. Eu estou feliz. E eu estou com vontade de quebrar esse troféu no meio.", proxima: "c7_01" },
 
     /* =================== CENA 7 — ADMIRADORES =================== */
     c7_01: { tipo: "narracao", cenario: "corredor", transicao: "tempo", legenda: "Depois da feira — Cena 7", sprite: "mio", texto: "No corredor, uma hora depois, a Mio abre o armário e um bilhete cai no chão. Papel dobrado em quatro, sem nome. Ela lê. Fica vermelha até o cabelo.", proxima: "c7_02" },
@@ -240,11 +240,11 @@ Roteiro.registrar("capitulo43", {
     rt_02: { quem: "takeo", sprite: null, texto: "Eu demorei pra apertar o botão da música dele. A Reina me cutucou. Eu não queria. Eu fiquei olhando pra você na coxia e não queria.", proxima: "rt_03" },
     rt_03: { quem: "takeo", sprite: null, texto: "E a sua dança. Eu apertei o botão do refrão no segundo exato. Foi o melhor trabalho da minha vida.", proxima: "rt_esc" },
     rt_esc: { escolhas: [
-      { texto: "A. “Foi perfeito, Takeo. A Hana só cantou porque você baixou a música na hora certa.”", proxima: "rt_a1", pontos: { takeo: 3 }, flags: ["Hora_certa_Takeo"] },
+      { texto: "A. “Foi perfeito, Takeo. A gente só conseguiu cantar porque você baixou a música na hora certa.”", proxima: "rt_a1", pontos: { takeo: 3 }, flags: ["Hora_certa_Takeo"] },
       { texto: "B. “Eu vi você demorando no botão dele. Obrigada.”", proxima: "rt_b1", pontos: { takeo: 4 }, flags: ["Demorou_botao"] },
       { texto: "C. “Você decorou a dança mesmo?”", proxima: "rt_c1", pontos: { takeo: 3 }, flags: ["Decorou_danca"] }
     ]},
-    rt_a1: { quem: "eu", texto: "Foi perfeito, Takeo. A Hana só cantou porque você baixou a música na hora certa.", proxima: "rt_a2" },
+    rt_a1: { quem: "eu", texto: "Foi perfeito, Takeo. A gente só conseguiu cantar porque você baixou a música na hora certa.", proxima: "rt_a2" },
     rt_a2: { quem: "takeo", sprite: null, texto: "Eu vou contar pra minha avó que eu ajudei a ganhar. Ela vai fazer bolo. Vai afundar. Vai dar sorte.", proxima: "r_fim" },
     rt_b1: { quem: "eu", texto: "Eu vi você demorando no botão dele. Obrigada.", proxima: "rt_b2" },
     rt_b2: { quem: "takeo", sprite: null, texto: "Eu não vou pedir desculpa por ter demorado. Dessa vez não.", proxima: "r_fim" },
@@ -299,7 +299,7 @@ Roteiro.registrar("capitulo43", {
 
     /* =================== FIM =================== */
     r_fim: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Quinta, 23h30", sprite: null, texto: "Quase meia-noite. Ela está deitada no escuro. Os olhos ardem, mas estão secos. Ela segurou. O dia inteiro, ela segurou.", proxima: "f_02" },
-    f_02: { tipo: "pensamento", texto: "A gente ganhou. A Hana cantou. A Mio errou dois passos e ganhou um bilhete. Eu dancei no meio do palco e fiz as lâmpadas piscarem.", proxima: "f_03" },
+    f_02: { tipo: "pensamento", texto: "A gente ganhou. A gente cantou, as três. A Mio errou dois passos e ganhou um bilhete. Eu dancei no meio do palco e fiz as lâmpadas piscarem.", proxima: "f_03" },
     f_03: { tipo: "pensamento", texto: "E ele subiu. Depois de eu falar “então decide”. Ele subiu com ela e cantou nada e ficou olhando pra mim. E na calçada ele falou “você”.", proxima: "f_04" },
     f_04: { tipo: "pensamento", texto: "“Você.” Uma palavra. A palavra certa. Mas eu já ouvi palavra certa dele. E aí veio a chuva. O hall vazio. O palco.", proxima: "f_05" },
     f_05: { tipo: "pensamento", texto: "Amanhã eu não vou chorar. Amanhã eu não vou pedir resposta. Amanhã eu vou cobrar.", proxima: "f_06" },
@@ -313,13 +313,13 @@ Roteiro.registrar("capitulo43", {
 /*
  * GANCHOS PARA O CAPÍTULO 44 (anotações do roteiro)
  *  • FEIRA DE TALENTOS: a MIO inscreveu (duas semanas antes, esqueceu de contar) ela, a HANA e a SN: dança "Bad Girl Good
- *    Girl" (miss A). Ensaio no vestiário (a SN rachou a cerâmica no giro). A HANA CANTOU AO VIVO O REFRÃO por cima da música
+ *    Girl" (miss A). Ensaio no vestiário (a SN rachou a cerâmica no giro). AS TRÊS CANTARAM E DANÇARAM AO VIVO, o refrão por cima da música
  *    (o Takeo baixou o som na hora certa) e a quadra parou. No passo final, a SN pisou e o palco tremeu, as lâmpadas
  *    piscaram ("efeito especial"). ELAS GANHARAM (troféu de plástico dourado). Apresentadora: Reina. Som: Takeo.
  *    ADMIRADORES SECRETOS: Mio ("Você errou dois passos e foi a coisa mais linda da feira"), Hana (três bilhetes, um
  *    "Canta de novo, por favor"), SN ("A do meio. Me ensina o giro?" de caneta rosa + "Você não errou nenhum passo.", a lápis,
  *    letra pequena e apertada — sem nome; ela guardou debaixo do travesseiro). Rota Victor: o dele (caneta azul) ficou no bolso.
- *    O Ren, na arquibancada, olhou só pra ela, desde o começo. O Blake aplaudiu olhando pra Mio.
+ *    O Ren olhou só pra SN, desde o começo (na sala, parou a página quando ELA cantou). O Blake aplaudiu olhando pra Mio.
  *  • A SERENA (a ex) inscreveu "Serena & Kaito — Stay With Me" (OST de Goblin; "era a música de vocês, no nono ano?").
  *    Intervalo, atrás da árvore: "Vira homem, Kaito." / "Se você subir nesse palco, é porque você não tem capacidade de tomar
  *    as próprias decisões." / "...não porque tem uma garotinha mandando no líder de uma gangue." / "...Eu sei decidir." /
