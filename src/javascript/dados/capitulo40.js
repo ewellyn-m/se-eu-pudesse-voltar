@@ -78,21 +78,21 @@ Roteiro.registrar("capitulo40", {
     o1_1c_3: { sprite: "victor", quem: "victor", texto: "...O Caramelo é da família.", proxima: "o1_1c_4" },
     o1_1c_4: { quem: "eu", texto: "Ninguém leva cachorro, Victor.", proxima: "c1_10" },
     c1_10: { cenario: "escadaria-escola", transicao: "tempo", tipo: "narracao", sprite: "serena", texto: "Antes do sinal, na escada, a Serena aparece do lado dela. Sozinha, com o sorriso perfeito no lugar, os chaveiros da mochila balançando.", proxima: "c1_11" },
-    c1_11: { quem: "serena", texto: "Festa na casa da Reina. Que legal. Eu vou. E sabe o que é melhor? Festa não tem garupa. Não tem capacete. Não tem cookie verde. Lá é cada uma por si.", proxima: "c1_12" },
+    c1_11: { quem: "serena", texto: "Festa na casa da Reina. Que legal. Eu vou. A última festa que ele foi, ele foi comigo. Ele dançou comigo no quintal, no fim do nono ano. Festa não tem garupa. Não tem cookie verde. Lá é cada uma por si.", proxima: "c1_12" },
     c1_12: { quem: "serena", texto: "Hoje à noite ele vai lembrar quem chegou primeiro.", proxima: "c1_esc1" },
 
     // ▶ ESCOLHA 1 — A provocação
     c1_esc1: { escolhas: [
-      { texto: "A. “Ele nao lembrou por 2 anos, e vai lembrar logo agora?”", proxima: "c1_1a_1", pontos: { kaito: 1 }, flags: ["Lembra_suco"] },
+      { texto: "A. Jogar sujo. “Ele lembra, Serena. Lembra da mensagem. No aniversário dele. Na festa junina. Quer que eu lembre ele de novo hoje?”", proxima: "c1_1a_1", pontos: { kaito: 1 }, flags: ["Lembra_suco"] },
       { texto: "B. “Boa sorte.” Com o sorriso mais tranquilo do mundo. E subir a escada.", proxima: "c1_1b_1", pontos: { kaito: 1 }, flags: ["Boa_sorte_Serena"] },
       { texto: "C. Não responder nada. Só olhar pra ela até ela desviar primeiro.", proxima: "c1_1c_1", pontos: { desvio: 1 }, flags: ["Encarou_Serena"] }
     ]},
-    c1_1a_1: { quem: "eu", texto: "Ele nao lembrou por 2 anos, e vai lembrar logo agora?", proxima: "c1_1a_2" },
-    c1_1a_2: { quem: "serena", texto: "Vamos ver", proxima: "c1_13" },
+    c1_1a_1: { quem: "eu", texto: "Ele lembra, Serena. Lembra da mensagem. No aniversário dele. Na festa junina. Onze quilômetros a pé. Quer que eu lembre ele de novo hoje?", proxima: "c1_1a_2" },
+    c1_1a_2: { quem: "serena", texto: "Ela fica branca. De verdade. O sorriso some por um segundo inteiro. Depois volta, mais duro. “Você não sabe de nada. Você não estava lá.” E vai embora rápido, com os chaveiros batendo.", proxima: "c1_13" },
     c1_1b_1: { quem: "eu", texto: "Boa sorte.", proxima: "c1_1b_2" },
     c1_1b_2: { tipo: "narracao", texto: "Ela sobe a escada com o sorriso tranquilo. Atrás dela, ela ouve a Serena bufar, e os chaveiros batendo com raiva.", proxima: "c1_13" },
     c1_1c_1: { tipo: "narracao", texto: "Ela não responde. Só olha. Sem piscar. A Serena aguenta três segundos. Depois desvia, ajeita o cabelo como se tivesse sido ideia dela, e vai embora.", proxima: "c1_13" },
-    c1_13: { tipo: "pensamento", texto: "Ela vai fazer alguma coisa hoje. Eu sei. Tudo bem. Eu também vou estar lá.", proxima: "c2_01" },
+    c1_13: { tipo: "pensamento", texto: "Ela vai fazer alguma coisa hoje. Eu sei. Tudo bem. Se ela jogar sujo, eu também sei jogar.", proxima: "c2_01" },
 
     /* =================== CENA 2 — SE ARRUMANDO =================== */
     c2_01: { roupa: "fora", tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Terça, 19h30 — Cena 2", sprite: null, texto: "Às sete e meia, a mãe sai para o plantão. Ela vê a filha na frente do espelho, se arrumando.", proxima: "c2_02" },
@@ -174,7 +174,7 @@ Roteiro.registrar("capitulo40", {
 
     /* =================== CENA 4 — O PONCHE (Serena) =================== */
     c4_01: { tipo: "narracao", transicao: "tempo", legenda: "21h30 — Cena 4", sprite: "serena", texto: "A Serena entra na sala como quem entra num palco. Com as duas amigas atrás, o cabelo comprido brilhando, o sorriso perfeito. Ela olha em volta uma vez só, acha o Kaito, e atravessa a sala direto, sem olhar para mais ninguém.", proxima: "c4_02" },
-    c4_02: { quem: "serena", texto: "Kaito! Eu sabia que você ia estar aqui. Você nunca vem em festa. Você veio por minha causa?", proxima: "c4_03" },
+    c4_02: { quem: "serena", texto: "Kaito! Lembra da festa do fim do nono ano? A gente dançou no quintal até a sua tia ligar. Você veio por minha causa?", proxima: "c4_03" },
     c4_03: { tipo: "narracao", texto: "Ela fala isso rindo, como piada, e encaixa o braço no braço dele, do lado oposto ao da SN, como se a SN não existisse. O Kaito olha para o braço dela no braço dele.", proxima: "c4_04" },
     c4_04: { quem: "kaito", sprite: "kaito", texto: "...Não.", proxima: "c4_05" },
     c4_05: { tipo: "narracao", texto: "Ele tira o braço. Devagar, sem grosseria, mas tira. A Serena fica com a mão no ar um segundo. O sorriso não cai. Ela é boa nisso. Ela vai embora para o outro lado da sala, com as amigas, rindo alto de alguma coisa.", proxima: "c4_06" },
@@ -186,7 +186,7 @@ Roteiro.registrar("capitulo40", {
     c4_11: { quem: "serena", texto: "AI! Ela jogou em mim! Ela jogou o ponche em mim! Eu vim fazer as pazes e ela jogou em mim!", proxima: "c4_12" },
     c4_12: { tipo: "narracao", sprite: null, texto: "A música continua, mas a sala inteira vira. E o que a sala vê é isso: a Serena encharcada de vermelho, com as mãos tremendo, e a SN parada na frente dela, perto, com a mão ainda meio levantada de quando não quis pegar o copo.", proxima: "c4_13" },
     c4_13: { tipo: "narracao", texto: "Ninguém viu. Ninguém viu o pulso dela virar para dentro. O Kaito estava de costas, na porta da cozinha, com o Blake. As amigas da Serena chegam correndo e abraçam ela. Uma delas grita que viu, que a SN jogou. Ela não viu nada. Ela estava do outro lado da sala.", proxima: "c4_14" },
-    c4_14: { quem: "serena", sprite: "serena", texto: "Eu só gosto dele. É crime gostar de alguém? Ela fica jogando na minha cara que ganhou, e eu ainda venho tentar ser legal, e ela faz isso comigo na frente de todo mundo...", proxima: "c4_15" },
+    c4_14: { quem: "serena", sprite: "serena", texto: "Eu só quero ele de volta. É crime? A gente namorou um ano e meio. Ela fica jogando na minha cara que tomou o meu lugar, e eu ainda venho tentar ser legal, e ela faz isso comigo na frente de todo mundo...", proxima: "c4_15" },
     c4_15: { tipo: "narracao", sprite: null, texto: "Ela chora. Lágrima de verdade, com o rímel borrando só o suficiente para parecer sincero. E a sala começa a cochichar. Ela ouve. “Foi a baixinha.” “A do cookie verde.” “Coitada da Serena.” Uma menina do segundo ano olha para a SN com nojo.", proxima: "c4_16" },
     c4_16: { tipo: "pensamento", texto: "Ela jogou nela mesma. Ela se molhou inteira de propósito pra parecer que fui eu. Ela é boa. Ela é muito boa nisso. Na outra vida eu conheci umas assim. Elas sempre ganham a primeira rodada, porque ninguém acredita que alguém faria isso consigo mesma.", proxima: "c4_17" },
     c4_17: { tipo: "narracao", sprite: "kaito", texto: "O Kaito chega correndo da porta da cozinha, com o Blake atrás. Olha para a Serena encharcada. Olha para a SN. Olha para a roda cochichando. Ele não viu. Ela vê na cara dele que ele não viu.", proxima: "c4_18" },
@@ -195,14 +195,18 @@ Roteiro.registrar("capitulo40", {
     // ▶ ESCOLHA 3 — O ponche
     c4_esc3: { escolhas: [
       { texto: "A. “Eu não joguei nada. Ela virou o copo nela mesma.” Calma. Pra sala inteira ouvir.", proxima: "c4_3a_1", pontos: { kaito: 1 }, flags: ["Negou_ponche"] },
-      { texto: "B. “Chora mais alto, Serena. Do fundo ainda não estão ouvindo.”", proxima: "c4_3b_1", pontos: { desvio: 1 }, flags: ["Chora_alto"] },
+      { texto: "B. Jogar sujo. Pegar outro copo de ponche da mesa. E virar na cabeça dela. Devagar. Se é pra levar a culpa, que seja de verdade.", proxima: "c4_3b_1", pontos: { desvio: 1 }, flags: ["Chora_alto"] },
       { texto: "C. Não falar nada pra ela. Olhar só pro Kaito.", proxima: "c4_3c_1", pontos: { kaito: 2 }, flags: ["Olhou_Kaito_ponche"] }
     ]},
     c4_3a_1: { quem: "eu", texto: "Eu não joguei nada. Ela virou o copo nela mesma.", proxima: "c4_3a_2" },
     c4_3a_2: { quem: "serena", sprite: "serena", texto: "Agora eu me molhei sozinha? Vocês ouviram isso? Ela joga em mim e ainda diz que eu que fiz. É sempre assim. Ela sempre sai de boazinha.", proxima: "c4_3a_3" },
     c4_3a_3: { tipo: "narracao", sprite: null, texto: "A roda acredita na Serena. Ela vê. Ninguém acredita que alguém se molharia inteira de propósito. É exatamente por isso que funciona.", proxima: "c4_19" },
-    c4_3b_1: { quem: "eu", texto: "Chora mais alto, Serena. Do fundo ainda não estão ouvindo.", proxima: "c4_3b_2" },
-    c4_3b_2: { tipo: "narracao", sprite: "serena", texto: "Foi a resposta errada. A Serena solta um soluço enorme e cobre o rosto com as mãos, e as amigas apertam ela, e alguém da roda fala “nossa, que grossa”. A Serena, por trás das mãos, está sorrindo. Só a SN vê.", proxima: "c4_19" },
+    c4_3b_1: { tipo: "narracao", texto: "Ela não fala nada. Ela vira, pega um copo cheio de ponche da mesa do lado, volta, e para na frente da Serena. A Serena para de chorar na hora. Ela entende um segundo antes de acontecer.", proxima: "c4_3b_2" },
+    c4_3b_2: { tipo: "narracao", efeito: "tremor", texto: "Ela vira o copo. Devagar. Em cima da cabeça da Serena. O ponche escorre pelo cabelo liso, perfeito, de propaganda, e pinga do queixo dela no chão da sala da avó da Reina.", proxima: "c4_3b_3" },
+    c4_3b_3: { quem: "eu", texto: "Pronto. O primeiro você jogou em você mesma. Esse fui eu. Agora pelo menos é verdade.", proxima: "c4_3b_4" },
+    c4_3b_4: { tipo: "narracao", sprite: "serena", texto: "A sala inteira para. A Serena grita de verdade agora, sem nenhuma lágrima bonita, com o rímel escorrendo preto. Alguém ri. Alguém grita “meu Deus”. Alguém filma. A Mio cobre a boca com as duas mãos, e ela vê que a Mio está rindo.", proxima: "c4_3b_5" },
+    c4_3b_5: { quem: "kaito", sprite: "kaito", texto: "SN!", proxima: "c4_3b_6" },
+    c4_3b_6: { tipo: "narracao", texto: "O Kaito segura o braço dela. Não forte. Olha para ela como se não conhecesse ela. Depois para a Serena, pingando, gritando. Depois para ela de novo. Ele não fala mais nada. Ele leva ela para fora da roda, pela escada, para o andar de cima. Atrás deles, a sala explode. Agora metade da festa tem certeza. E a outra metade acha que a Serena mereceu.", proxima: "c4_27" },
     c4_3c_1: { tipo: "narracao", texto: "Ela não fala nada para a Serena. Nem um segundo. Ela olha só para o Kaito, parado na frente dela, com o Blake atrás. Ela não se explica. Ela espera.", proxima: "c4_19" },
 
     // (todas as opções continuam aqui)
@@ -215,12 +219,19 @@ Roteiro.registrar("capitulo40", {
     c4_25: { quem: "kaito", sprite: "kaito", texto: "...Eu não vi.", proxima: "c4_26" },
     c4_26: { tipo: "narracao", sprite: null, texto: "Ele fala isso baixo, olhando para o chão, e não é defesa de ninguém. É só verdade. Depois pega a mão da SN, mais devagar do que costuma, e leva ela para fora da roda, pela escada, para o andar de cima. Atrás deles, a Serena chora mais alto, e a sala cochicha. Metade da festa vai passar a noite achando que a SN jogou ponche na Serena. E o Kaito não tem certeza. A Serena conseguiu isso.", proxima: "c4_27" },
     c4_27: { tipo: "narracao", sprite: "reina", texto: "No corredor de cima, a Reina vem encontrar os dois, com o celular na mão, porque a rede de fofoca chegou no andar de cima antes deles.", proxima: "c4_28" },
-    c4_28: { quem: "reina", texto: "Eu não vi. Ninguém viu. Mas eu conheço você. E eu conheço ela. Se ela fizer mais uma cena na minha casa, eu mando ela embora de táxi, com testemunha ou sem testemunha.", proxima: "c5_01" },
+    c4_28: { quem: "reina", texto: "Eu conheço você. E eu conheço ela. Se ela fizer mais uma cena na minha casa, eu mando ela embora de táxi, com testemunha ou sem testemunha.", proxima: "c5_01" },
 
     /* =================== CENA 5 — A VARANDA DE CIMA (Kaito) =================== */
     c5_01: { tipo: "narracao", cenario: "festa-reina", transicao: "tempo", legenda: "Cena 5", sprite: null, texto: "O Kaito aponta com o queixo para uma porta de vidro no fim do corredor de cima. Uma varanda. Longe da sala, longe dos cochichos.", proxima: "c5_02" },
     c5_02: { cenario: "jardim-reina", transicao: "tempo", tipo: "narracao", texto: "A varanda de cima é pequena, com duas cadeiras de ferro e um vaso de planta. Lá embaixo, o jardim inteiro, as luzinhas, a piscina azul, a festa. Aqui em cima, a música chega abafada. Eles sentam no chão da varanda, encostados na parede, um do lado do outro.", proxima: "c5_03" },
-    c5_03: { quem: "kaito", texto: "Ela estava chorando de verdade. Eu conheço a Serena faz dois anos. Eu nunca vi ela chorar.", proxima: "c5_04" },
+    c5_03: { caminhos: [
+      { flag: "Jogou_de_verdade", proxima: "c5_03j" }
+    ], proxima: "c5_03d" },
+    c5_03j: { quem: "kaito", texto: "Você virou um copo na cabeça dela. Na frente de todo mundo.", proxima: "c5_03j2" },
+    c5_03j2: { quem: "eu", texto: "Ela virou o primeiro nela mesma. Pra todo mundo achar que fui eu. Então eu fiz ser verdade. Eu não vou ficar parada levando a culpa e chorando no canto.", proxima: "c5_03j3" },
+    c5_03j3: { quem: "kaito", texto: "...O primeiro, eu não vi. O segundo, eu vi.", proxima: "c5_06j" },
+    c5_06j: { quem: "kaito", texto: "Eu acredito que o primeiro não foi você. Eu acho. Mas agora ninguém lá embaixo vai acreditar. Você deu pra ela o que ela queria.", proxima: "c5_esc_d" },
+    c5_03d: { quem: "kaito", texto: "Ela estava chorando de verdade. Eu namorei ela um ano e meio. Ela chorava fácil. Mas não assim.", proxima: "c5_04" },
     c5_04: { quem: "eu", texto: "Eu vi. Ontem. No vestiário. Depois de jogar suco de uva em mim.", proxima: "c5_05" },
     c5_05: { tipo: "narracao", texto: "Ele fica quieto. Olha para as mãos. Lá embaixo, a música da festa chega abafada.", proxima: "c5_06" },
     c5_06: { quem: "kaito", texto: "Eu acredito em você. Eu... eu acho que acredito. Mas eu não vi. E eu não entendo por que alguém ia se molhar inteira de propósito. Isso não faz sentido na minha cabeça.", proxima: "c5_esc_d" },
@@ -261,7 +272,7 @@ Roteiro.registrar("capitulo40", {
     rn_esc: { escolhas: [
       { texto: "A. “Obrigada, Ren. De verdade. Mas não precisa.”", proxima: "rn_a1", pontos: { desvio: 1 }, flags: ["Obrigada_Ren"] },
       { texto: "B. “Não quero nada seu. Quer me ajudar? Devolve a lojinha do tio do Kaito.”", proxima: "rn_b1", pontos: { desvio: 1 }, flags: ["Lojinha_Ren"] },
-      { texto: "C. “Você não vai falar nada. E você não vai fazer nada com ela. Nada.”", proxima: "rn_c1", pontos: { desvio: 1 }, flags: ["Nada_com_Serena"] }
+      { texto: "C. “Não precisa fazer nada com ela. Ela é minha. Eu resolvo do meu jeito.”", proxima: "rn_c1", pontos: { desvio: 1 }, flags: ["Nada_com_Serena"] }
     ]},
     rn_a1: { quem: "eu", texto: "Obrigada, Ren. De verdade. Mas não precisa. Se ele acreditar em mim, eu quero que seja porque ele me conhece. Não porque alguém viu.", proxima: "rn_a2" },
     rn_a2: { tipo: "narracao", texto: "Ele fica parado. Ele esperava outro “sai daqui”, e veio um obrigada. O rosto não muda, mas os ombros dele descem um pouco, como quem solta um peso que nem sabia que estava segurando.", proxima: "rn_a3" },
@@ -293,9 +304,9 @@ Roteiro.registrar("capitulo40", {
     rn_b1: { quem: "eu", texto: "Eu não quero nada seu. Nem ajuda, nem testemunha. Quer me ajudar? Devolve a lojinha do tio do Kaito. Vinte e três dias, Ren. O tio fica olhando a parede do aviso de noite.", proxima: "rn_b2" },
     rn_b2: { quem: "ren", texto: "O rei, não.", proxima: "rn_b3" },
     rn_b3: { quem: "eu", texto: "Então não tem conversa. Sai.", proxima: "rn_10" },
-    rn_c1: { quem: "eu", texto: "Você não vai falar nada. E você não vai fazer nada com ela. Nem com o pai dela, nem com a casa dela. Nada. Eu sei o que você faz com quem mexe comigo.", proxima: "rn_c2" },
+    rn_c1: { quem: "eu", texto: "Não precisa fazer nada com ela. Nem falar. Ela é minha. Se alguém vai acabar com a Serena, sou eu. Do meu jeito. Não do seu.", proxima: "rn_c2" },
     rn_c2: { quem: "ren", texto: "Ela mentiu sobre você. Na frente de todo mundo.", proxima: "rn_c3" },
-    rn_c3: { quem: "eu", texto: "E eu resolvo. Sozinha. Igual o suco.", proxima: "rn_10" },
+    rn_c3: { quem: "eu", texto: "Eu sei. E ela vai pagar. Por mim. Não por você.", proxima: "rn_10" },
 
     // (todas as opções continuam aqui)
     // --- Se ela foi grossa ---
@@ -337,16 +348,16 @@ Roteiro.registrar("capitulo40", {
     c7_04: { quem: "serena", sprite: "serena", texto: "Kaito. Verdade ou desafio?", proxima: "c7_05" },
     c7_05: { quem: "kaito", sprite: "kaito", texto: "...Verdade.", proxima: "c7_06" },
     c7_06: { tipo: "narracao", sprite: "serena", texto: "A Serena fica um tempo em silêncio. Olha para as próprias mãos. Quando fala, a voz sai baixa, quebrada, feita para a roda inteira ouvir e sentir pena.", proxima: "c7_07" },
-    c7_07: { quem: "serena", texto: "Se você tivesse percebido antes... no primeiro ano. Quando eu levei o bolo. Se você tivesse percebido antes de tudo isso... o que você faria?", proxima: "c7_08" },
-    c7_08: { tipo: "narracao", sprite: null, texto: "A roda inteira fica em silêncio. A Mio abaixa o microfone. Todo mundo olha para o Kaito. Depois para a SN, do lado dele. Depois para a Serena, com os olhos cheios. É uma pergunta feita para não ter resposta boa.", proxima: "c7_09" },
-    c7_09: { tipo: "pensamento", texto: "Se ele disser “nada”, ele é o cara cruel que humilhou a menina que levou bolo. Se ele disser qualquer outra coisa, ela ganha. Ela não fez uma pergunta. Ela armou uma armadilha.", proxima: "c7_10" },
+    c7_07: { quem: "serena", texto: "Se eu não tivesse ido embora... se eu tivesse ficado aqui, com você... você ainda estaria comigo?", proxima: "c7_08" },
+    c7_08: { tipo: "narracao", sprite: null, texto: "A roda inteira fica em silêncio. A Mio abaixa o microfone. Todo mundo olha para o Kaito. Depois para a SN, do lado dele. Depois para a Serena, com os olhos cheios. Metade da roda sabe que eles namoraram. A outra metade descobre agora, pela cara dele.", proxima: "c7_09" },
+    c7_09: { tipo: "pensamento", texto: "Se ele disser “não”, ele é o cara cruel que humilhou a ex chorando. Se ele disser “sim”, ela ganha, na minha frente. Ela não fez uma pergunta. Ela armou uma armadilha. E a pior parte: eu não sei a resposta.", proxima: "c7_10" },
     c7_10: { tipo: "narracao", sprite: "kaito", texto: "O Kaito não responde. Ele estica a mão até o meio da roda, pega um copo de plástico de ponche, cheio, e bebe. Inteiro. Sem parar. Sem tirar os olhos do copo. Ele não tinha bebido nada a noite inteira.", proxima: "c7_11" },
     c7_11: { tipo: "narracao", texto: "Ele coloca o copo vazio no tapete, de cabeça para baixo. Limpa a boca com as costas da mão. E não fala nada. A regra é clara: quem não responde, bebe. Ele bebeu.", proxima: "c7_12" },
     c7_12: { tipo: "narracao", sprite: "serena", texto: "A Serena olha para o copo virado no tapete. Depois para ele. E, devagar, ela sorri. Não o sorriso de mártir. Outro. Pequeno, satisfeito. Como quem esperava ouvir um não e não ouviu.", proxima: "c7_13" },
     c7_13: { quem: "serena", texto: "Tudo bem. Não precisa responder. Eu entendi.", proxima: "c7_14" },
     c7_14: { tipo: "narracao", sprite: null, texto: "E a roda entende do jeito dela. Uma menina cochicha “ele não disse não”. Outra faz “uuuuh” baixinho. Alguém olha para a SN, do lado dele, com pena. E a Serena ajeita o cabelo, com o queixo alto de novo, como quem ganhou alguma coisa.", proxima: "c7_14b" },
-    c7_14b: { tipo: "pensamento", texto: "Ele não respondeu. Por quê? Se a resposta fosse “nada”, era só falar. Ele falou “não” pra ela no começo da festa sem nem pensar. Por que agora ele bebeu?", proxima: "c7_14c" },
-    c7_14c: { tipo: "pensamento", texto: "Ele bebeu pra não magoar ela? Ou pra não me magoar? Se ele tivesse percebido antes... ele teria ficado com ela?", proxima: "c7_15" },
+    c7_14b: { tipo: "pensamento", texto: "Ele não respondeu. Por quê? Se a resposta fosse “não”, era só falar. Ele falou “não” pra ela no começo da festa sem nem pensar. Por que agora ele bebeu?", proxima: "c7_14c" },
+    c7_14c: { tipo: "pensamento", texto: "Ele bebeu pra não magoar ela? Ou pra não me magoar? Se ela não tivesse ido embora... ele ainda estaria com ela?", proxima: "c7_15" },
     c7_15: { quem: "serena", sprite: "serena", texto: "Eu vou indo. Eu já tive a resposta que eu queria.", proxima: "c7_16" },
     c7_16: { tipo: "narracao", texto: "Ela levanta, devagar, e as amigas levantam junto, e ela atravessa a sala sem pressa, com um sorriso pequeno que não sai do rosto. Na porta, ela passa do lado da SN. E, sem que ninguém mais ouça, ela fala baixinho.", proxima: "c7_17" },
     c7_17: { quem: "serena", texto: "Ele não disse não. Pensa nisso. Isso não acabou.", proxima: "c7_esc4" },
@@ -355,13 +366,13 @@ Roteiro.registrar("capitulo40", {
     c7_esc4: { escolhas: [
       { texto: "A. Baixo, só pra ela: “Ele bebeu porque a resposta não era sobre você.”", proxima: "c7_4a_1", pontos: { kaito: 2 }, flags: ["Resposta_nao_e_voce"] },
       { texto: "B. Não responder. Deixar ela ir. Não dar a ela a cena que ela quer.", proxima: "c7_4b_1", pontos: { kaito: 1 }, flags: ["Nao_deu_cena"] },
-      { texto: "C. “Tchau, Serena. Cuidado com o ponche no caminho.”", proxima: "c7_4c_1", pontos: { desvio: 1 }, flags: ["Cuidado_ponche"] }
+      { texto: "C. Jogar sujo. Alto, pra sala inteira: “Serena! Da próxima vez que for se molhar sozinha, avisa antes, que eu fico longe.”", proxima: "c7_4c_1", pontos: { desvio: 1 }, flags: ["Cuidado_ponche"] }
     ]},
     c7_4a_1: { quem: "eu", texto: "Ele bebeu porque a resposta não era sobre você.", proxima: "c7_4a_2" },
     c7_4a_2: { tipo: "narracao", sprite: "serena", texto: "A Serena trava. Um segundo. Depois o sorriso volta, maior, e ela fala uma palavra só: “Será?” E sai, sem pressa, como quem deixou a porta aberta de propósito.", proxima: "c7_18" },
     c7_4b_1: { tipo: "narracao", texto: "Ela não responde. Ela fica parada, de cara tranquila, olhando a Serena ir. A Serena espera, na porta, um segundo a mais, esperando a resposta, a briga, alguma coisa para contar depois. Não vem nada. Ela vai embora sem a cena.", proxima: "c7_18" },
-    c7_4c_1: { quem: "eu", texto: "Tchau, Serena. Cuidado com o ponche no caminho.", proxima: "c7_4c_2" },
-    c7_4c_2: { tipo: "narracao", sprite: "serena", texto: "A Serena ri, baixo, sem virar. “Cuidado você.” E sai, com os chaveiros balançando, mais leve do que entrou.", proxima: "c7_18" },
+    c7_4c_1: { quem: "eu", texto: "Serena! Da próxima vez que for se molhar sozinha, avisa antes, que eu fico longe.", proxima: "c7_4c_2" },
+    c7_4c_2: { tipo: "narracao", sprite: "serena", texto: "A sala fica em silêncio. Depois alguém ri. Um menino do terceiro ano olha para a Serena, depois para a blusa trocada dela, e franze a testa, como quem faz uma conta pela primeira vez. A Serena vê. O sorriso pequeno some do rosto dela, e ela sai rápido, sem olhar para trás.", proxima: "c7_18" },
 
     // (todas as opções continuam aqui)
     c7_18: { tipo: "narracao", sprite: null, texto: "A porta fecha. Os chaveiros somem pela rua. A roda fica num silêncio esquisito. A Mio acende o microfone rosa, olha para a SN, e desliga de novo sem falar nada, o que nunca aconteceu na história da rádio.", proxima: "c7_19" },
@@ -369,11 +380,11 @@ Roteiro.registrar("capitulo40", {
     c7_20: { tipo: "narracao", sprite: "kaito", texto: "O Kaito levanta da roda e para do lado dela, na parede da porta de vidro. Ele está com o rosto um pouco vermelho do ponche, que ele não está acostumado a beber.", proxima: "c7_21" },
     c7_21: { quem: "eu", texto: "Você bebeu.", proxima: "c7_22" },
     c7_22: { quem: "kaito", texto: "Eu não ia responder aquilo. Não na frente de todo mundo.", proxima: "c7_23" },
-    c7_23: { quem: "eu", texto: "Era só falar “nada”, Kaito.", proxima: "c7_24" },
+    c7_23: { quem: "eu", texto: "Era só falar “não”, Kaito.", proxima: "c7_24" },
     c7_24: { tipo: "narracao", texto: "Ele olha para ela. Abre a boca. Fecha. O rosto vermelho do ponche, e os olhos baixos.", proxima: "c7_25" },
     c7_25: { quem: "kaito", texto: "...Ela chorou duas vezes hoje. Eu não queria fazer ela chorar a terceira.", proxima: "c7_26" },
     c7_26: { tipo: "narracao", texto: "Ela não responde. Ele não explica mais. E ela fica sem saber se aquilo foi cuidado com a Serena, ou com ela, ou com ninguém.", proxima: "c7_27" },
-    c7_27: { tipo: "pensamento", texto: "Se ele tivesse percebido antes. No primeiro ano. Com o bolo. Será que hoje era ela do lado dele nessa parede, e não eu?", proxima: "c7_28" },
+    c7_27: { tipo: "pensamento", texto: "Se ela não tivesse ido embora. Se ela tivesse ficado. Será que hoje era ela do lado dele nessa parede, e não eu?", proxima: "c7_28" },
     c7_28: { tipo: "narracao", texto: "Ele fica do lado dela, encostado na mesma parede. Mas, pela primeira vez na noite, ela não pega a mão dele. E ele percebe.", proxima: "r_cam" },
 
     /* =================== ROTA — MADRUGADA =================== */
@@ -404,7 +415,7 @@ Roteiro.registrar("capitulo40", {
     rk_16: { quem: "kaito", texto: "Eu cutuquei ele. Ele disse “dourada de luz” e virou pro outro lado.", proxima: "rk_17" },
     rk_17: { tipo: "narracao", texto: "Ela ri. E ele para de rir antes dela. Ele fica olhando para ela, de perto, com as orelhas vermelhas e os olhos muito sérios, do jeito que ele olhou na frente do forno.", proxima: "rk_18" },
     rk_18: { quem: "kaito", texto: "Hoje, na sala, eu fiquei em dúvida. Um segundo. Eu falei “tá” em vez de “então não jogou”. Eu odeio isso. Eu fiquei a noite inteira odiando isso.", proxima: "rk_19" },
-    rk_19: { quem: "kaito", texto: "Mas a resposta da pergunta dela era “nada”. Porque eu já estava esperando outra pessoa. Eu estava esperando você. A dúvida não muda isso. Nada muda isso.", proxima: "rk_esc" },
+    rk_19: { quem: "kaito", texto: "Mas a resposta da pergunta dela era “não”. Porque eu já estava esperando outra pessoa. Eu estava esperando você. A dúvida não muda isso. Nada muda isso.", proxima: "rk_esc" },
     rk_esc: { escolhas: [
       { texto: "A. Chegar o último centímetro. Ela mesma.", proxima: "rk_a1", pontos: { kaito: 5 }, flags: ["Beijo_Kaito"] },
       { texto: "B. “Então pede, Kaito. Claro. Sem copo nenhum.”", proxima: "rk_b1", pontos: { kaito: 5 }, flags: ["Beijo_Kaito"] }
@@ -429,14 +440,14 @@ Roteiro.registrar("capitulo40", {
     rk_kiss11: { quem: "kaito", texto: "Eu esperei muito tempo pra isso.", proxima: "rk_kiss12" },
     rk_kiss12: { tipo: "pensamento", texto: "Muito tempo. Desde o hall? Desde o forno? Ou desde antes? Desde quando, Kaito?", proxima: "rk_kiss13" },
     rk_kiss13: { tipo: "narracao", texto: "Ela não pergunta. Hoje não. Ele senta na grama, encostado no tronco da árvore do jardim, e puxa ela pela mão, e ela senta do lado, e depois encosta nele, e ele passa o braço pelos ombros dela. E eles ficam assim, juntos, embaixo das luzinhas tortas, falando baixo de tudo e de nada.", proxima: "rk_kiss14" },
-    rk_kiss14: { tipo: "narracao", texto: "Ele conta que nunca beijou ninguém antes. Ela não conta que já. Ele pergunta se foi ruim. Ela responde beijando ele de novo. Ele ri contra a boca dela.", proxima: "rk_kiss15" },
+    rk_kiss14: { tipo: "narracao", texto: "Ele não fala nada sobre antes. Nem ela. Ele pergunta, baixinho, se foi ruim. Ela responde beijando ele de novo. Ele ri contra a boca dela.", proxima: "rk_kiss15" },
     rk_kiss15: { tipo: "narracao", texto: "Lá de longe, da espreguiçadeira, o Ryuji resmunga dormindo: “dourada de luz”. Os dois riem tanto que têm que tapar a boca um do outro.", proxima: "rk_kiss16" },
     rk_kiss16: { tipo: "narracao", texto: "Mais tarde, quando eles voltam para dentro de mão dada, ela vê, pela janela da varanda dos fundos, a Reina e o Takeo sentados lado a lado no banco, conversando baixo. A Reina sem o queixo alto. O Takeo com o gesso no colo, olhando para ela. Ela não ouve o que eles falam. E não precisa.", proxima: "f_01" },
 
     // ---------- Rota Takeo ----------
     rt_01: { tipo: "narracao", cenario: "jardim-reina", transicao: "tempo", legenda: "1h30 — Jardim", sprite: "takeo", texto: "Uma e meia. Ela sai para o jardim para respirar. O Takeo vem atrás, mancando, com o gesso no peito, e para do lado dela, embaixo das luzinhas que ele mesmo pendurou.", proxima: "rt_02" },
-    rt_02: { quem: "takeo", sprite: "takeo", texto: "O Kaito bebeu pra não responder a Serena. Metade da festa achou que foi um sim. Eu acho que ele só não teve coragem de falar nada. Eu entendo. Eu também nunca tenho.", proxima: "rt_03" },
-    rt_03: { quem: "takeo", sprite: "takeo", texto: "Eu sempre penso antes. Eu penso tanto que a coisa passa.", proxima: "rt_esc" },
+    rt_02: { quem: "takeo", sprite: "takeo", texto: "O Kaito bebeu pra não responder a ex dele. Metade da festa achou ele cruel. Eu achei que ele não sabia a resposta. Eu queria ter essa coragem. A de fazer sem pensar.", proxima: "rt_03" },
+    rt_03: { quem: "takeo", sprite: "takeo", texto: "Eu sempre penso antes. Eu penso tanto que a coisa passa. Ele não pensou. Ele só não sabia.", proxima: "rt_esc" },
     rt_esc: { escolhas: [
       { texto: "A. Falar no ouvido dele: “Eu voltei de muito longe por sua causa. Um dia eu te conto.”", proxima: "rt_a1", pontos: { takeo: 4 }, flags: ["Voltei_longe_Takeo"] },
       { texto: "B. Pegar a mão boa dele. “Dança uma comigo. Aqui. Sem música.”", proxima: "rt_b1", pontos: { takeo: 4 }, flags: ["Danca_sem_musica"] },
@@ -485,7 +496,7 @@ Roteiro.registrar("capitulo40", {
 
     // ---------- Rota Victor ----------
     rv_01: { tipo: "narracao", cenario: "jardim-reina", transicao: "tempo", legenda: "1h30 — Jardim", sprite: "victor", texto: "Uma e meia. No jardim, o Victor está sentado na grama com a roupa seca do Blake, que fica enorme nele. Sem pirulito. Sem gatinha.", proxima: "rv_02" },
-    rv_02: { quem: "victor", texto: "Eu caí na piscina sóbrio. A Serena se molhou de ponche sozinha e chorou. O líder bebeu pra não responder. Essa festa viu muita coisa hoje.", proxima: "rv_03" },
+    rv_02: { quem: "victor", texto: "Eu caí na piscina sóbrio. A Serena se molhou de ponche sozinha e chorou. O líder bebeu pra não responder a ex. Essa festa viu muita coisa hoje.", proxima: "rv_03" },
     rv_03: { quem: "victor", texto: "E eu fiquei pensando que eu também pularia. Por você. Mas eu já estava molhado, então não ia ter graça.", proxima: "rv_esc" },
     rv_esc: { escolhas: [
       { texto: "A. Sentar do lado dele na grama. “Você já pulou, Victor. Sóbrio. De olho fechado.”", proxima: "rv_a1", pontos: { victor: 4 }, flags: ["Ja_pulou_Victor"] },
