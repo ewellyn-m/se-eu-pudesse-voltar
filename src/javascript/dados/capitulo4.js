@@ -330,18 +330,12 @@ Roteiro.registrar("capitulo4", {
     // A pergunta da Mio depende do Capítulo 3
     // A fala da Mio muda conforme com quem a SN saiu no sábado (Escolha 3)
     c3_cam1: { caminhos: [
-      { flag: "Encontro_Blake", proxima: "c3_m_praca" },
       { flag: "Mio_magoada_Blake", proxima: "c3_m_magoada" },
-      { flag: "Encontro_Kaito", proxima: "c3_m_kaito" },
-      { flag: "Encontro_Takeo", proxima: "c3_m_takeo" },
-      { flag: "Encontro_Ryuji", proxima: "c3_m_ryuji" }
+      { flag: "Encontro_Blake", proxima: "c3_m_praca" }
     ], proxima: "c3_m_normal" },
-    c3_m_kaito: { quem: "mio", texto: "Ontem você foi treinar com o Kaito. O Ryuji já espalhou pro grupo inteiro. Mas não é isso que eu quero perguntar. Na sexta, no clube, você e o Blake... Você gosta dele?", proxima: "c3_10" },
-    c3_m_takeo: { quem: "mio", texto: "Ontem você passou a tarde na biblioteca com o Takeo. Eu vi ele saindo de lá sorrindo igual bobo. Mas não é isso que eu quero perguntar. Na sexta, no clube, você e o Blake... Você gosta dele?", proxima: "c3_10" },
-    c3_m_ryuji: { quem: "mio", texto: "Ontem você foi no balé da irmã do Ryuji. Do RYUJI. Depois a gente fala disso. Mas não é isso que eu quero perguntar. Na sexta, no clube, você e o Blake... Você gosta dele?", proxima: "c3_10" },
     c3_m_magoada: { quem: "mio", texto: "No karaokê, você disse que escolheria o Blake. Você gosta dele de verdade?", proxima: "c3_10" },
     c3_m_praca: { quem: "mio", texto: "Ontem você foi na praça com o Blake. O Theo me mandou mensagem pelo celular da mãe dele, com quinze emojis de coração. Você gosta dele?", proxima: "c3_10" },
-    c3_m_normal: { quem: "mio", texto: "Quando eu falei do menino sério, no karaokê... você sabia de quem eu estava falando, né? E na sexta você estudou com ele, no clube. Você gosta do Blake?", proxima: "c3_10" },
+    c3_m_normal: { quem: "mio", texto: "Quando eu falei do menino sério, no karaokê... você sabia de quem eu estava falando, né? E ontem você estudou com ele. Você gosta do Blake?", proxima: "c3_10" },
 
     c3_10: { tipo: "narracao", texto: "A Mio continua olhando para o teto. A voz dela está leve. Leve demais. As mãos estão apertando a colcha com força.", proxima: "c3_11" },
     c3_11: { quem: "mio", texto: "Porque se você gostar, tudo bem. Sério. Eu juro. Você é mais importante. Eu tiro da cabeça. Eu sou boa em tirar coisas da cabeça.", proxima: "c3_12" },
