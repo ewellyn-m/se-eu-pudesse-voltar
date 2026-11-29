@@ -209,7 +209,7 @@ Roteiro.registrar("capitulo38", {
     c4_13: { quem: "ryuji", sprite: "ryuji", texto: "Ele não quebra o dente. Ele é macio. Ele é macio por dentro. SN. O que aconteceu? Você foi pra um retiro espiritual de cookie?", proxima: "c4_14" },
     c4_14: { quem: "blake", sprite: "blake", texto: "A terceira está melhor que a segunda.", proxima: "c4_15" },
     c4_15: { tipo: "narracao", sprite: null, texto: "O Blake fala isso sério, comendo o segundo, e o time inteiro ri, e ela ri, e ele olha para ela com a cara que parece muito com carinho, e depois desvia para a tela.", proxima: "c4_16" },
-    c4_16: { quem: "desconhecido", rotulo: "Dono da lan house", texto: "Time do fundo! Vocês são os próximos! Contra o time do Lucas do terceiro ano! Escolham os personagens!", proxima: "c4_17" },
+    c4_16: { quem: "dono_lan", texto: "Time do fundo! Vocês são os próximos! Contra o time do Lucas do terceiro ano! Escolham os personagens!", proxima: "c4_17" },
     c4_17: { tipo: "narracao", texto: "A SN coloca o fone. Abre o jogo. Loga na conta dela. E, na mesma hora, alguma coisa muda nos ombros dela. Na postura. No olhar. O Kaito, do lado, percebe. Ele já viu isso uma vez, na lan, semanas atrás. Ele chega a cadeira um pouco para longe, por precaução.", proxima: "c4_18" },
     c4_18: { quem: "eu", texto: "Tá. Escuta todo mundo. Ryuji, você vai de lutador, no topo, e se você morrer antes do minuto cinco eu desligo o seu computador da tomada. Victor, suporte. Você fica do meu lado e cura. Só cura. Não pensa. Cura.", proxima: "c4_19" },
     c4_19: { sprite: "victor", quem: "victor", texto: "Sim, senhora.", proxima: "c4_20" },
@@ -239,7 +239,7 @@ Roteiro.registrar("capitulo38", {
     c5_3b_3: { quem: "kaito", sprite: "kaito", texto: "É pior quando ela para de falar.", proxima: "c5_07" },
     c5_3c_1: { quem: "eu", texto: "LUCAS. LUCAS DO TERCEIRO ANO. EU VOU TE MANDAR DE VOLTA PRO PRIMEIRO.", proxima: "c5_3c_2" },
     c5_3c_2: { tipo: "narracao", texto: "A lan house inteira vira para ela. Uma menina de um metro e sessenta, com farinha ainda no cabelo, de fone, em pé na cadeira, apontando para a outra ponta da sala. Do outro lado, um menino magro de óculos fica pálido. É o Lucas.", proxima: "c5_3c_3" },
-    c5_3c_3: { quem: "desconhecido", rotulo: "Dono da lan house", texto: "Ninguém em pé na cadeira!", proxima: "c5_07" },
+    c5_3c_3: { quem: "dono_lan", texto: "Ninguém em pé na cadeira!", proxima: "c5_07" },
 
     // (todas as opções continuam aqui)
     c5_07: { tipo: "narracao", sprite: null, transicao: "tempo", legenda: "Minuto oito", texto: "Minuto oito. Ela sai da base. E o jogo muda.", proxima: "c5_08" },

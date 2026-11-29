@@ -49,7 +49,7 @@ Roteiro.registrar("capitulo21", {
     c1_05: { tipo: "pensamento", texto: "Na outra vida, dos vinte aos vinte e oito, eu passava as noites num lugar igualzinho a esse. Depois do trabalho. Até de madrugada.", proxima: "c1_06" },
     c1_06: { tipo: "pensamento", texto: "Arena dos Reinos. Era o único lugar do mundo onde eu era forte sem precisar esconder. Ninguém via o meu rosto. Ninguém sabia o meu nome. Eu só ganhava.", proxima: "c1_07" },
     c1_07: { tipo: "pensamento", texto: "E aqui o jogo acabou de sair. Faz o quê, um ano? Ninguém sabe jogar direito ainda. Eu sei tudo que vai ser descoberto nos próximos dez anos.", proxima: "c1_08" },
-    c1_08: { quem: "desconhecido", rotulo: "Dono da lan house", texto: "Duas horas? Máquina doze. A cadeira da doze range, mas é a que tem o melhor mouse. Não derrama refrigerante no teclado.", proxima: "c1_09" },
+    c1_08: { quem: "dono_lan", texto: "Duas horas? Máquina doze. A cadeira da doze range, mas é a que tem o melhor mouse. Não derrama refrigerante no teclado.", proxima: "c1_09" },
     c1_09: { tipo: "narracao", texto: "Ela senta. A cadeira range. O jogo abre com a musiquinha de trombeta que ela ouviu mil vezes. Criar conta. Escolha o seu nome de invocador.", proxima: "c1_esc1" },
 
     // ▶ ESCOLHA 1 — O nome no jogo
@@ -90,7 +90,7 @@ Roteiro.registrar("capitulo21", {
     c2_08: { quem: "eu", texto: "Dá. Ninguém descobriu ainda.", proxima: "c2_09" },
     c2_09: { tipo: "narracao", texto: "Vinte minutos depois, tem seis pessoas em pé atrás da cadeira dela. O dono da lan saiu do balcão com o pano de prato no ombro. A partida termina. Vitória. Vinte e um abates. Uma morte, porque ela se distraiu olhando o relógio. Quatro e meia ainda está longe.", proxima: "c2_10" },
     c2_10: { quem: "mensagem", rotulo: "Chat — Inimigo", texto: "vc é smurf ne. confessa. vc é profissional", proxima: "c2_11" },
-    c2_11: { quem: "desconhecido", rotulo: "Dono da lan house", texto: "Doze anos de lan house e eu nunca vi ninguém jogar de Raposa de Cinzas e ganhar. Ela é a pior do jogo.", proxima: "c2_12" },
+    c2_11: { quem: "dono_lan", texto: "Doze anos de lan house e eu nunca vi ninguém jogar de Raposa de Cinzas e ganhar. Ela é a pior do jogo.", proxima: "c2_12" },
     c2_12: { quem: "eu", texto: "Ela não é a pior. Todo mundo só joga ela errado.", proxima: "c2_13" },
     c2_13: { tipo: "narracao", texto: "A porta de vidro abre. O sininho toca. E, bem nessa hora, a SN dá um tapa na mesa.", proxima: "c2_13a" },
     c2_13a: { quem: "eu", texto: "É ISSO! CHORA! CHORA NO CHAT QUE EU TÔ OUVINDO DAQUI!", proxima: "c2_13b" },
@@ -245,7 +245,7 @@ Roteiro.registrar("capitulo21", {
     c5_09: { tipo: "narracao", sprite: null, efeito: "tremor", texto: "VITÓRIA. A palavra enorme na tela. A lan inteira grita. O garoto da treze pula em cima da cadeira. O dono bate o pano de prato no balcão.", proxima: "c5_10" },
     c5_10: { quem: "mensagem", rotulo: "Chat — Inimigo", texto: "como vcs viraram isso. quem é essa raposa. adiciona eu", proxima: "c5_10a" },
     c5_10a: { quem: "mensagem", rotulo: "Chat — SN", texto: "não. treina mais. volta daqui a um ano. com um cérebro", proxima: "c5_10b" },
-    c5_10b: { quem: "desconhecido", rotulo: "Dono da lan house", texto: "Moça. Eu preciso que você saiba que eu nunca vi ninguém humilhar alguém com tanto carinho.", proxima: "c5_11" },
+    c5_10b: { quem: "dono_lan", texto: "Moça. Eu preciso que você saiba que eu nunca vi ninguém humilhar alguém com tanto carinho.", proxima: "c5_11" },
     c5_11: { tipo: "narracao", texto: "O Kaito levanta a mão. Aberta. Para ela. Ela bate. Do outro lado, o Blake levanta a dele também. Para o Kaito. O Kaito bate. Depois o Blake olha para a SN. Hesita. E levanta a mão de novo, mais baixo. Ela bate também.", proxima: "c6_01" },
 
     /* =================== CENA 6 — COXINHA NA CALÇADA =================== */

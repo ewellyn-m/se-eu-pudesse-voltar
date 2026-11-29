@@ -56,7 +56,7 @@ Roteiro.registrar("capitulo48", {
 
     /* =================== CENA 2 — A LAN =================== */
     c2_01: { roupa: "fora", tipo: "narracao", cenario: "lan-house", transicao: "tempo", legenda: "Lan house, 14h — Cena 2", sprite: null, texto: "Às duas da tarde, a lan house está cheia de criança. O dono, sem cobertor dessa vez, aponta para a fileira do fundo, onde três moleques de uns dez anos estão sentados, balançando as pernas, com cara de quem está esperando uma celebridade.", proxima: "c2_02" },
-    c2_02: { quem: "desconhecido", rotulo: "Dono da lan house", texto: "Pipoca, Dentinho e Juninho. Os piores jogadores do bairro. Eles morrem pra parede. Literalmente. Eles andam pra parede e morrem.", proxima: "c2_03" },
+    c2_02: { quem: "dono_lan", texto: "Pipoca, Dentinho e Juninho. Os piores jogadores do bairro. Eles morrem pra parede. Literalmente. Eles andam pra parede e morrem.", proxima: "c2_03" },
     c2_03: { quem: "desconhecido", rotulo: "Pipoca", texto: "Você é a menina que quebrou o mouse?", proxima: "c2_04" },
     c2_04: { quem: "eu", texto: "...Quem te contou isso?", proxima: "c2_05" },
     c2_05: { quem: "desconhecido", rotulo: "Dentinho", texto: "O tio. Ele contou pra todo mundo. Ele disse que você é a pessoa mais brava que ele já viu jogar. A gente quer ser bravo igual.", proxima: "c2_06" },
@@ -93,7 +93,7 @@ Roteiro.registrar("capitulo48", {
     c3_1a_1: { quem: "eu", texto: "Vocês são três idiotas.", proxima: "c3_1a_2" },
     c3_1a_2: { tipo: "narracao", texto: "Ela fala sem gritar. Os três ficam parados como cachorro que comeu o sofá. Ela vira para o balcão.", proxima: "c3_1a_3" },
     c3_1a_3: { quem: "eu", texto: "Moço, o senhor tem caixa de primeiros socorros?", proxima: "c3_1a_4" },
-    c3_1a_4: { quem: "desconhecido", rotulo: "Dono da lan house", texto: "Tenho. Do lado da caixa de mouse reserva. Que eu comprei por sua causa.", proxima: "c3_18" },
+    c3_1a_4: { quem: "dono_lan", texto: "Tenho. Do lado da caixa de mouse reserva. Que eu comprei por sua causa.", proxima: "c3_18" },
     c3_1b_1: { quem: "eu", texto: "Quantos eram? Tinha faca?", proxima: "c3_1b_2" },
     c3_1b_2: { tipo: "narracao", texto: "O Victor abre a boca para fazer piada. Ela olha para ele. Ele fecha. O Blake responde, sério, pela primeira vez sem o queixo levantado.", proxima: "c3_1b_3" },
     c3_1b_3: { quem: "blake", texto: "Seis. Um tinha um canivete. Não chegou a abrir. Eu segurei o pulso dele antes.", proxima: "c3_1b_4" },
@@ -162,7 +162,7 @@ Roteiro.registrar("capitulo48", {
     c4_25: { quem: "desconhecido", rotulo: "Pipoca", texto: "Ah. O meu primo também. Ele está decidindo faz três anos. A minha tia diz que ele é lerdo.", proxima: "c4_26" },
     c4_26: { tipo: "narracao", texto: "O Victor cai da cadeira de rir. O Ryuji ri tanto que o curativo de dinossauro solta. O Blake vira de costas para ninguém ver ele rindo. E o Kaito... o Kaito fica vermelho até a orelha, olhando para o curativo na mão dele, sem rir, sem falar nada.", proxima: "c4_27" },
     c4_27: { tipo: "narracao", texto: "Ela volta a ensinar o Juninho a não andar para a parede. Na última partida da tarde, os três moleques ganham. Pela primeira vez na vida. A lan inteira aplaude. Até o Kaito, de longe, encostado no balcão.", proxima: "c4_28" },
-    c4_28: { quem: "desconhecido", rotulo: "Dono da lan house", texto: "Ganharam! Estamos quites, menina do torneio. E pode voltar sábado que vem. Eles vão morrer de saudade.", proxima: "c5_01" },
+    c4_28: { quem: "dono_lan", texto: "Ganharam! Estamos quites, menina do torneio. E pode voltar sábado que vem. Eles vão morrer de saudade.", proxima: "c5_01" },
 
     /* =================== CENA 5 — A LOJA DE LÁMEN =================== */
     c5_01: { tipo: "narracao", cenario: "beco-mercado", transicao: "tempo", legenda: "Sábado, 17h30 — Cena 5", sprite: null, texto: "No fim da tarde, ela volta para casa sozinha. Não foi de propósito. Os meninos ficaram na lan. O Kaito foi embora antes, sem falar com ninguém. Ela escolheu o caminho mais longo. O que passa pela rua da loja de lámen.", proxima: "c5_02" },

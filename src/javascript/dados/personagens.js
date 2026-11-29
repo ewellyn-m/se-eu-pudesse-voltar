@@ -158,6 +158,11 @@ const Personagens = {
     papel: "Dono da lojinha de lámen",
     retrato: IMG + "Tio-Kaito.png", corpo: IMG + "Tio-Kaito.png", sprite: IMG + "Tio-Kaito.png"
   },
+  dono_lan: {
+    nome: "Dono da lan house", grupo: "outros", cor: "#5a4a3a",
+    papel: "Dono da lan house do bairro",
+    retrato: IMG + "tio-lanhouse.png", corpo: IMG + "tio-lanhouse-sem-fundo.png", sprite: IMG + "tio-lanhouse-sem-fundo.png"
+  },
 
   momo: {
     nome: "Momo", grupo: "outros", cor: "#e27a8f",

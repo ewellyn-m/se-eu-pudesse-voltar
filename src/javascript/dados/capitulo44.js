@@ -54,7 +54,7 @@ Roteiro.registrar("capitulo44", {
     /* =================== CENA 2 — A LAN =================== */
     c2_01: { tipo: "narracao", cenario: "lan-house", transicao: "tempo", legenda: "Lan house, 4h25 — Cena 2", sprite: null, texto: "A rua está vazia e azul, aquele azul de antes do sol. A lan house do bairro fica aberta a noite inteira, com a porta de vidro meio embaçada e a luz verde do letreiro piscando o “N” que já queimou faz meses.", proxima: "c2_02" },
     c2_02: { tipo: "narracao", texto: "Lá dentro, só três pessoas. Dois meninos mais velhos jogando de fone, quietos como estátua. E o dono, atrás do balcão, enrolado num cobertor, com um copo de café do tamanho de um balde.", proxima: "c2_03" },
-    c2_03: { quem: "desconhecido", rotulo: "Dono da lan house", texto: "Ué. A menina do torneio. Às quatro e meia da manhã. Terça-feira. Eu não vou perguntar. Máquina do fundo?", proxima: "c2_04" },
+    c2_03: { quem: "dono_lan", texto: "Ué. A menina do torneio. Às quatro e meia da manhã. Terça-feira. Eu não vou perguntar. Máquina do fundo?", proxima: "c2_04" },
     c2_04: { quem: "eu", texto: "Máquina do fundo. Até as sete.", proxima: "c2_05" },
     c2_05: { tipo: "narracao", texto: "Ela senta na cadeira do fundo, a mesma do torneio, onde o time inteiro estava pulando no bolo de abraço. Coloca o fone. Abre Arena dos Reinos. Loga.", proxima: "c2_06" },
     c2_06: { tipo: "narracao", texto: "E, na mesma hora, igual no torneio, alguma coisa muda nos ombros dela. Só que dessa vez ninguém do lado chega a cadeira para longe. Não tem ninguém do lado.", proxima: "c2_07" },
@@ -64,10 +64,10 @@ Roteiro.registrar("capitulo44", {
     c2_10: { tipo: "narracao", texto: "Quinta partida. Final apertado. Os dois times empatados, a base deles piscando vermelho. Ela segura o mouse para o último clique, o clique que decide tudo.", proxima: "c2_11" },
     c2_11: { tipo: "narracao", efeito: "tremor", texto: "O mouse estala na mão dela. A carcaça de plástico abre no meio, como uma noz. O clique sai. A tela fica dourada: “VITÓRIA”. E ela fica olhando para os pedaços de mouse na palma da mão.", proxima: "c2_12" },
     c2_12: { tipo: "narracao", texto: "Um dos meninos de fone olha para ela por cima do monitor. Ela esconde a mão embaixo da mesa. Ele volta para o jogo.", proxima: "c2_13" },
-    c2_13: { quem: "desconhecido", rotulo: "Dono da lan house", texto: "Tudo bem aí no fundo?", proxima: "c2_14" },
+    c2_13: { quem: "dono_lan", texto: "Tudo bem aí no fundo?", proxima: "c2_14" },
     c2_14: { quem: "eu", texto: "O mouse... quebrou. Sozinho. Eu pago.", proxima: "c2_15" },
     c2_15: { tipo: "narracao", texto: "O dono traz outro mouse, sem levantar do cobertor direito, arrastando os pés. Olha para o mouse quebrado. Olha para ela. Faz uma anotação num caderninho.", proxima: "c2_16" },
-    c2_16: { quem: "desconhecido", rotulo: "Dono da lan house", texto: "Vai pra sua conta. Do jeito que você joga, eu devia era cobrar dos outros.", proxima: "c2_17" },
+    c2_16: { quem: "dono_lan", texto: "Vai pra sua conta. Do jeito que você joga, eu devia era cobrar dos outros.", proxima: "c2_17" },
     c2_17: { tipo: "narracao", texto: "Sexta partida. Sétima. Oitava. O céu do lado de fora vai ficando cinza, depois branco, depois amarelo. Ela não percebe. Na nona, ela perde, por um erro bobo dela, e aperta o fone dos dois lados da cabeça com raiva.", proxima: "c2_18" },
     c2_18: { tipo: "narracao", texto: "O arco do fone partiu em dois. As duas metades ficam penduradas nos ouvidos dela, uma de cada lado, ligadas só pelo fio.", proxima: "c2_19" },
     c2_19: { tipo: "pensamento", texto: "Dois. Dois em duas horas. E eu nem estou com tanta raiva assim. Estou? Eu achei que não estava.", proxima: "c2_20" },
@@ -82,11 +82,11 @@ Roteiro.registrar("capitulo44", {
       { texto: "C. Ficar olhando o caderninho em silêncio, sem conseguir falar nada.", proxima: "c2_1c_1", pontos: {}, flags: ["Silencio_lan"] }
     ]},
     c2_1a_1: { quem: "eu", texto: "Eu pago metade agora. O resto eu volto e pago. Eu sempre volto.", proxima: "c2_1a_2" },
-    c2_1a_2: { quem: "desconhecido", rotulo: "Dono da lan house", texto: "Eu sei que volta. Ninguém joga assim e não volta.", proxima: "c2_23" },
+    c2_1a_2: { quem: "dono_lan", texto: "Eu sei que volta. Ninguém joga assim e não volta.", proxima: "c2_23" },
     c2_1b_1: { quem: "eu", texto: "Posso pagar jogando? Eu treino alguém. Qualquer um. O seu sobrinho. Os meninos de fone.", proxima: "c2_1b_2" },
-    c2_1b_2: { quem: "desconhecido", rotulo: "Dono da lan house", texto: "Sábado. Duas horas. Eu tenho três moleques que não sabem nem andar no mapa. Se eles ganharem uma, a gente fica quite.", proxima: "c2_23" },
+    c2_1b_2: { quem: "dono_lan", texto: "Sábado. Duas horas. Eu tenho três moleques que não sabem nem andar no mapa. Se eles ganharem uma, a gente fica quite.", proxima: "c2_23" },
     c2_1c_1: { tipo: "narracao", texto: "Ela fica olhando o caderninho. As letras tortas. “Mouse”. “Fone”. Não consegue falar nada. O dono olha para a cara dela por um tempo, depois fecha o caderno.", proxima: "c2_1c_2" },
-    c2_1c_2: { quem: "desconhecido", rotulo: "Dono da lan house", texto: "Depois a gente vê isso. Vai pra escola. E come alguma coisa no caminho, que você está com cara de quem não comeu.", proxima: "c2_23" },
+    c2_1c_2: { quem: "dono_lan", texto: "Depois a gente vê isso. Vai pra escola. E come alguma coisa no caminho, que você está com cara de quem não comeu.", proxima: "c2_23" },
 
     // (todas as opções continuam aqui)
     c2_23: { cenario: "rua", transicao: "tempo", tipo: "narracao", texto: "Ela sai da lan com o sol na cara, a mochila nas costas, os olhos ardendo de tela. E vai direto para a escola, a pé, sem passar em casa, sem olhar para a rua do prédio quando passa pela esquina.", proxima: "c2_24" },
