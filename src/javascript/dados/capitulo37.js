@@ -44,7 +44,7 @@ Roteiro.registrar("capitulo37", {
     // Cenário: cozinha da SN, madrugada (usa "apartamento"). Música: suspense de filme de terror, depois cômica.
     c1_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Sexta, 4h30 — Cena 1", sprite: null, texto: "Quatro e meia da manhã. O despertador toca baixinho, embaixo do travesseiro, para não acordar ninguém, mesmo que não tenha ninguém em casa, porque a mãe está no plantão até as sete.", proxima: "c1_02" },
     c1_02: { tipo: "narracao", texto: "Ela abre os olhos. Fica olhando para o teto escuro. E lembra da decisão que tomou à meia-noite, deitada, lendo pela décima vez a mensagem “Cortei cebolinha. Você vem?”.", proxima: "c1_03" },
-    c1_03: { tipo: "pensamento", texto: "A Serena acordou às cinco pra fazer yakisoba. Três vezes. Eu acordo às quatro e meia.", proxima: "c1_04" },
+    c1_03: { tipo: "pensamento", texto: "A ex dele acordou às cinco pra fazer o yakisoba do nono ano. Três vezes. Eu acordo às quatro e meia.", proxima: "c1_04" },
     c1_04: { tipo: "pensamento", texto: "Eu não estou competindo. Eu só vou fazer um agradecimento. Pelas cebolinhas. Pelo pão de queijo. Pela fita preta. Um agradecimento normal de amiga normal às quatro e meia da manhã.", proxima: "c1_05" },
     c1_05: { tipo: "pensamento", texto: "Cookies. Com gota de chocolate. Todo mundo gosta. Não tem cenoura. É impossível dar errado.", proxima: "c1_06" },
     c1_06: { tipo: "pensamento", texto: "Eu tenho vinte e oito anos por dentro e nunca fiz um cookie na vida. Mas eu vi um vídeo ontem. Duas vezes.", proxima: "c1_07" },
@@ -125,7 +125,7 @@ Roteiro.registrar("capitulo37", {
     c2_08: { tipo: "narracao", texto: "Ele estica a mão e tira, com a ponta do dedo, um pouco de farinha de trás da orelha dela. Devagar. O dedo dele encosta na pele. Ela para de respirar. O pote atrás das costas quase cai.", proxima: "c2_09" },
     c2_09: { quem: "kaito", texto: "Você estava cozinhando?", proxima: "c2_10" },
     c2_10: { tipo: "pensamento", texto: "Entrega. Entrega agora. Tira o pote de trás das costas e fala “fiz pra você”. Três palavras. Você enfrentou doze da Midorata.", proxima: "c2_11" },
-    c2_11: { tipo: "pensamento", texto: "Ele vai abrir. Ele vai ver o cookie em formato de mapa do Brasil. Ele vai provar. E se estiver ruim? E se ele fizer cara? E se ele disser “valeu” igual disse pra Serena dois anos seguidos?", proxima: "c2_esc2" },
+    c2_11: { tipo: "pensamento", texto: "Ele vai abrir. Ele vai ver o cookie em formato de mapa do Brasil. Ele vai provar. E se estiver ruim? E se ele fizer cara? E se ele comparar com o yakisoba do nono ano? Com um ano e meio de comida dela?", proxima: "c2_esc2" },
 
     // ▶ ESCOLHA 2 — No hall
     c2_esc2: { escolhas: [
@@ -149,7 +149,7 @@ Roteiro.registrar("capitulo37", {
     c2_13: { quem: "kaito", texto: "Por que você está segurando a mochila assim?", proxima: "c2_14" },
     c2_14: { quem: "eu", texto: "Tem um trabalho de geografia dentro. Dez páginas. Com mapa. É frágil.", proxima: "c2_15" },
     c2_15: { tipo: "pensamento", texto: "Não é mentira. O trabalho também está dentro. Do lado de sete cookies em formato de desastre.", proxima: "c2_16" },
-    c2_16: { tipo: "narracao", texto: "Na frente da escola, no meio-fio do portão, a Serena está no muro. Hoje com uma caixinha de papelão rosa na mão, amarrada com fita. Ela acena para o Kaito. Ele acena de volta, porque agora ele sabe o nome dela.", proxima: "c2_17" },
+    c2_16: { tipo: "narracao", texto: "Na frente da escola, no meio-fio do portão, a Serena está no muro. Hoje com uma caixinha de papelão rosa na mão, amarrada com fita. Ela acena para o Kaito. Ele não acena de volta. Ele só faz que sim, sério, do jeito de quem não sabe o que fazer com a própria mão perto dela.", proxima: "c2_17" },
     c2_17: { tipo: "pensamento", texto: "Uma caixa rosa. Com fita. Ela tem caixa. Eu tenho um pote de plástico com tampa azul que era da marmita da minha mãe.", proxima: "c2_18" },
     c2_18: { tipo: "pensamento", texto: "Eu não estou competindo.", proxima: "c3_01" },
 
@@ -244,7 +244,7 @@ Roteiro.registrar("capitulo37", {
     c4_46: { tipo: "narracao", texto: "Ele não está falando com ela. Ele está falando com os quatro. Olhando para o Victor, que comeu um. Para o Ryuji. Para o Takeo. Para o Blake.", proxima: "c4_47" },
     c4_47: { quem: "kaito", texto: "Da próxima vez que ela fizer cookie, ninguém come. São meus.", proxima: "c4_48" },
     c4_48: { tipo: "narracao", sprite: null, texto: "Silêncio. O Victor ergue as duas mãos, rendido. O Ryuji, do chão, faz continência. O Takeo olha para baixo. O Blake só olha para o Kaito, muito tempo, e depois para a SN, e não fala nada.", proxima: "c4_49" },
-    c4_49: { tipo: "narracao", texto: "Do outro lado do pátio, a Serena abaixa a caixinha rosa. Fica parada mais um segundo. Depois vira, joga o cabelo por cima do ombro, e vai embora com as amigas, sem olhar para trás.", proxima: "c4_50" },
+    c4_49: { tipo: "narracao", texto: "Do outro lado do pátio, a Serena abaixa a caixinha rosa. Fica parada mais um segundo. Os olhos dela brilham, molhados. Dessa vez não parece ensaiado. Depois vira, joga o cabelo por cima do ombro, e vai embora com as amigas, sem olhar para trás.", proxima: "c4_50" },
     c4_50: { tipo: "pensamento", texto: "Ele comeu. Os três. O verde também. Eles estavam horríveis. Ele sabe que estavam horríveis. O Ryuji quase perdeu um dente.", proxima: "c4_51" },
     c4_51: { tipo: "pensamento", texto: "E ele disse “são meus”.", proxima: "c4_esc4" },
 
