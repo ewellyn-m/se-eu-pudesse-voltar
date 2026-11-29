@@ -476,7 +476,7 @@ Roteiro.registrar("capitulo3", {
     /* =================== CENA 7 — JIN =================== */
     // Cenário: o mesmo beco. Música: para tudo. Só o zumbido da lâmpada.
     c7_01: { tipo: "narracao", transicao: "tempo", legenda: "Cena 7 — Jin", sprite: null, texto: "O Shinji congela com o canivete no ar. Os dois garotos de cinza dão um passo para trás, como se o chão tivesse ficado quente.", proxima: "c7_02" },
-    c7_02: { tipo: "narracao", sprite: "jin", texto: "Na entrada do beco, contra a luz do poste, está um homem. Não um garoto. Um homem. Uns vinte e poucos anos. Casaco preto longo. Cabelo loiro. Um anel prateado no dedo mindinho.", proxima: "c7_03" },
+    c7_02: { tipo: "narracao", sprite: "jin", texto: "Na entrada do beco, contra a luz do poste, está um homem. Não um garoto. Um homem. Uns vinte e poucos anos. Casaco preto longo. Cabelo preto penteado para trás. Um anel prateado no dedo mindinho.", proxima: "c7_03" },
     c7_03: { tipo: "narracao", texto: "Atrás dele, estacionado na rua com o motor ligado e o farol apagado, um carro preto.", proxima: "c7_04" },
     c7_04: { tipo: "pensamento", texto: "O carro da frente da minha casa.", proxima: "c7_05" },
     c7_05: { tipo: "pensamento", texto: "O homem da foto.", proxima: "c7_06" },
@@ -504,7 +504,7 @@ Roteiro.registrar("capitulo3", {
       { texto: "C. Ficar em silêncio. Só observar ele. Cada detalhe.", proxima: "c7_9c_1", pontos: { desvio: 1 }, flags: ["Observou_Jin"] }
     ]},
     c7_9a_1: { tipo: "narracao", texto: "O Jin fica em silêncio. Depois ri. Baixo, quase encantado.", proxima: "c7_9a_2" },
-    c7_9a_2: { quem: "jin", texto: "Então é verdade. O Shinji não estava inventando. A Fantasma que arranca portão.", proxima: "c7_9a_3" },
+    c7_9a_2: { quem: "jin", texto: "Então é verdade. O Shinji não estava inventando. A menina que ele não conseguiu nem encostar.", proxima: "c7_9a_3" },
     c7_9a_3: { quem: "jin", texto: "Você acabou de me contar uma coisa que eu não sabia, SN. Obrigado.", proxima: "c7_9a_4" },
     c7_9a_4: { tipo: "pensamento", texto: "Droga. Eu dei pra ele exatamente o que ele queria. Um segredo.", proxima: "c7_21" },
 
