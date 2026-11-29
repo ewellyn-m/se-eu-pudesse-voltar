@@ -392,7 +392,7 @@ const Capitulos = [
     subtitulo: "",
     pagina: "src/html/capitulo41.html",
     capa: "src/imagens/cenarios/portao-escola.png",
-    descricao: "Um pedido de desculpas com plateia, sete caixas no caminho e uma foto com um braço de jaqueta preta."
+    descricao: "Um pedido de desculpas com plateia, doze caixas, uma placa pintada de azul e uma foto que ninguém explica."
   },
   {
     id: "capitulo42",
