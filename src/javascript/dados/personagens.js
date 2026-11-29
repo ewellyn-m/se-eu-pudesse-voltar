@@ -37,7 +37,7 @@ const Personagens = {
     nome: "Reina", grupo: "amigos", cor: "#e590b5",
     papel: "A garota mais popular do colégio",
     retrato: IMG + "Reina-Retrato.png", corpo: IMG + "reina.png", sprite: IMG + "reina.png",
-    roupas: { festa: IMG + "Reina-festa-sem-fundo.png", karaoke: IMG + "reina-fora-karaoke.png", festival: IMG + "Reina-festival.png", pijama: IMG + "reina-pijama-sem-fundo.png", fora: IMG + "reina-fora-da-escola-sem-fundo.png" },
+    roupas: { festa: IMG + "Reina-festa-sem-fundo.png", Reina_karaoke: IMG + "reina-fora-karaoke.png", festival: IMG + "Reina-festival.png", pijama: IMG + "reina-pijama-sem-fundo.png", fora: IMG + "reina-fora-da-escola-sem-fundo.png" },
     descricao: "Reina é uma garota confiante, inteligente e independente, conhecida por sua beleza e popularidade na escola. Apesar de parecer apenas uma aluna elegante e tranquila, esconde um grande segredo: é a líder de uma das gangues mais poderosas da cidade a Lirio negro. Forte, estratégica e respeitada por seus membros, Reina mantém sua vida como líder completamente separada da escola. Ela é apaixonada por Takeo e vê SN como sua principal rival romântica. Competitiva e provocadora, costuma implicar com SN, mas não é cruel e, com o tempo, passa a respeitá-la.",
     ficha: { "Altura": "1,60 cm", "Peso": "47 kg", "Aniversário": "18 de Dezembro", "Futuro:": "Desconhecido" }
   },
@@ -250,7 +250,6 @@ const Cenarios = {
   "beco-noite":      { img: CEN + "rua.png", tom: "noite" },
   galpao:            { img: CEN + "galpao.png" },
   "sala-de-karaoke": { img: CEN + "sala-de-karaoke.png" },
-  "frente-karaoke":  { img: CEN + "frente-karaoke.png" },             // calçada na frente do karaokê, à noite
   "loja-lamen":      { img: CEN + "loja-lamen.png" },
   parquinho:         { img: CEN + "parquinho.png" },
   ponte:             { img: CEN + "Ponte-Enferrujada.png" },
@@ -282,7 +281,8 @@ const Cenarios = {
   "livraria-shopping": { img: CEN + "livraria-shopping.png" },      // livraria do terceiro andar, onde o Blake trabalha
   "cabine-fotos":    { img: CEN + "cabine-de-fotos.png" },
   "galpao-noite":    { img: CEN + "galpao.png", tom: "noite" },      // a visão da briga na fábrica de cimento (capítulo 16)
-
+   mioruachuva: { img: CEN + "rua-mio-chuva.png"},
+   
   // provisórios (sem imagem própria ainda)
   apartamento:       { img: CEN + "sala-de-estar.jpg", tom: "noite", clima: "chuva" }, // prólogo, aos 28
   "patio-fundos":    { img: CEN + "patio-gangue.png" },                                       // território da gangue
