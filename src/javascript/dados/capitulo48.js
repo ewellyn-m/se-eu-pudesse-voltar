@@ -1,40 +1,40 @@
 /*
  * =====================================================================
- *  CAPÍTULO 48 — Arranhões
- *  Sábado, logo depois do Capítulo 47.
+ *  CAPÍTULO 48 — Vapor
+ *  Terça-feira, logo depois do Capítulo 47.
  * =====================================================================
  *
  *  ROTAS: usa a flag do Cap. 27 (Rota_Kaito · Rota_Takeo · Rota_Blake · Rota_Ryuji · Rota_Victor).
  *    Cenas com todos os meninos em todas as rotas. Bloco de rota à noite.
  *
  *  CONTEXTO (Cap. 47)
- *    • Ultimato: "Só fala comigo quando você se decidir. E eu não vou esperar muito." O Kaito: "Quase."
- *    • O Ren: "Os meus param. A partir de hoje. O resto... eu tento." (a loja de lámen do tio do Kaito)
+ *    • O Kaito está "mostrando": chega antes, pergunta "Posso?", escreveu uma lista. Nada de namoro (por enquanto).
+ *    • A Serena de óculos escuros, a coitada da escola. "Parabéns."
+ *    • O Ren: "Se eu faltar essa semana, não é nada."
+ *    • Eles já se beijaram (rota Kaito, festa da Reina) e os lábios já se encostaram no tropeço da escada (todas as rotas).
  *
  *  O QUE ACONTECE
- *    • Sábado, sem escola (assunto de gangue pode aparecer, fora da escola).
- *    • A SN vai na lan à tarde (o dono pediu pra ela ajudar três moleques que não sabem jogar).
- *    • Blake, Ryuji e Victor chegam na lan arranhados. Ontem à noite: briga da gangue do Kaito contra a do Taijo. A do Kaito ganhou.
- *      O BLAKE e o VICTOR se gabam de como derrotaram a gangue do Taijo. O Ryuji tem um curativo no nariz.
- *    • O Takeo não foi (braço recém-saído do gesso), ficou bravo de não ter sido chamado.
- *    • A gangue do KAITO ganhou. O KAITO estava na briga, derrubou o próprio Taijo e saiu SEM NENHUM ARRANHÃO ("ele nunca tem").
- *      O Ryuji: "ele brigou com raiva". Chega na lan depois. Respeita o ultimato: não fala com ela.
- *    • A SN não acha bonito: briga é briga. Ela faz curativo neles e chama de idiotas.
- *    • No fim da tarde, a loja de lámen sem ninguém na porta pela primeira vez. O REN do outro lado da rua, com a boca cortada.
- *    • Bloco de rota à noite.
+ *    • A SN para de ser durona. Ela provoca. Ela toma a iniciativa: "Hoje depois da aula, me leva na loja do seu tio?"
+ *    • Manhã de moto: a mão dela na cintura dele. "Você pode parar de perguntar." O clima esquenta.
+ *    • Escola: a carteira do Ren vazia. A Reina conta o que a avó soube: o Kaito não gritou. Quem gritou foi a Serena.
+ *    • Intervalo: no banco, o joelho dela encostado no dele. Os meninos percebem.
+ *    • Tarde: a loja de lámen. O tio sai pra comprar alho. Os dois sozinhos na cozinha pequena, com vapor e caldo.
+ *      Quase-beijo. O tio volta.
+ *    • Bloco de rota à noite (rota Kaito: o beijo).
+ *    • Ainda NADA DE NAMORO oficial.
  *
  *  REGRAS
- *    • Sem xadrez no Ren. O Ren não manda mensagem. Fala pouco. Sem narrar roupa. Sem flashback.
- *    • A Serena não explica plano (aparece só por story).
- *    • Nada de inventar ligação entre o Taijo e o Ren.
+ *    • Sala da SN: Takeo, Mio, Hana, Reina, Ren, Akane. Kaito, Blake, Ryuji, Victor e Serena são de outras salas.
+ *    • Sem xadrez no Ren. O Ren não manda mensagem. Sem narrar roupa. Sem flashback.
+ *    • A Serena não explica plano.
+ *    • Sem repetir as muletas dos capítulos anteriores (hall, fita preta, piada da escola).
  *
  *  PERSONAGENS
- *    Kaito, Takeo, Victor, Blake, Ryuji, Ren, Mio, Serena (story).
- *    Sem sprite / rótulo: Victor, Ren, Dono da lan house, Tio do Kaito, Moleques da lan (Pipoca, Dentinho, Juninho).
- *    Mencionado: Taijo (líder de outra gangue, não aparece).
+ *    Mio, Hana, Reina, Kaito, Takeo, Victor, Blake, Ryuji, Serena, Tio do Kaito.
+ *    Sem sprite / rótulo: Victor, Tio do Kaito.
  *
  *  CENÁRIOS
- *    quarto-sn · beco-mercado (rua, lan house e loja de lámen, como nos capítulos anteriores) · apartamento (hall)
+ *    apartamento (entrada do prédio) · saida-colegio · sala-de-aula · patio-fundos · beco-mercado (loja de lámen) · quarto-sn
  *
  *  Crie a entrada "capitulo48" em dados/capitulos.js.
  */
@@ -42,192 +42,200 @@ Roteiro.registrar("capitulo48", {
   inicio: "c1_01",
   cenas: {
 
-    /* =================== CENA 1 — SÁBADO =================== */
-    c1_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn", transicao: "tempo", legenda: "Sábado, 9h — Cena 1", sprite: null, texto: "Sábado. Sem despertador. Sem hall. Sem sete horas. Ela acorda às nove com o sol batendo na cara e fica um tempo deitada, olhando o teto, sem pensar em nada. Depois pensa em tudo de uma vez.", proxima: "c1_02" },
-    c1_02: { tipo: "narracao", texto: "O celular rachado. Ela pega. Nenhuma mensagem do Kaito. Ela sabia que não ia ter. Ela confere mesmo assim. Fica brava consigo mesma. Coloca o celular de volta, virado para baixo.", proxima: "c1_03" },
-    c1_03: { tipo: "narracao", texto: "No grupo, a Mio mandou um story da Serena, sem comentário. Uma foto do pôr do sol, com a legenda “às vezes a gente espera porque sabe que vale a pena 🤍”. Ela fecha o grupo sem responder.", proxima: "c1_04" },
-    c1_04: { tipo: "pensamento", texto: "Não vou pensar nela. Não vou pensar nele. Hoje eu tenho três moleques que não sabem andar no mapa.", proxima: "c1_05" },
-    c1_05: { caminhos: [
-      { flag: "Treinar_lan", proxima: "c1_05a" }
-    ], proxima: "c1_05b" },
-    c1_05a: { tipo: "pensamento", texto: "Eu combinei com o dono. Sábado, duas horas. Se eles ganharem uma, a gente fica quite. Mesmo o Kaito tendo pagado o mouse. Combinado é combinado.", proxima: "c1_06" },
-    c1_05b: { tipo: "pensamento", texto: "O Kaito pagou o mouse e o fone. Mas o dono mandou mensagem ontem: “os três moleques do sábado estão perguntando da menina do torneio”. Eu falei que ia. Eu não sei falar não pra moleque.", proxima: "c1_06" },
-    c1_06: { tipo: "narracao", texto: "Ela levanta. Toma café. A xícara sobrevive. Ela considera isso um bom sinal para o dia.", proxima: "c2_01" },
+    /* =================== CENA 1 — TERÇA DE MANHÃ =================== */
+    c1_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn", transicao: "tempo", legenda: "Terça, 6h35 — Cena 1", sprite: null, texto: "Terça-feira. Ela acorda antes do despertador e, dessa vez, não fica olhando o teto. Fica olhando o celular. A lista dele. “6. Não subir em palco nenhum.” Ela ri sozinha no escuro.", proxima: "c1_02" },
+    c1_02: { tipo: "pensamento", texto: "Chega de cara fechada. Ele decidiu. Ele foi na porta da casa dela, ele escreveu uma lista, ele pergunta “posso?” como se eu fosse de vidro. Eu não sou de vidro.", proxima: "c1_03" },
+    c1_03: { tipo: "pensamento", texto: "Nada de namoro ainda. Mas também nada de fingir que eu não estou com vontade de ver ele.", proxima: "c1_04" },
+    c1_04: { caminhos: [
+      { flag: "Terca_Takeo", proxima: "c1_t01" }
+    ], proxima: "c1_k01" },
 
-    /* =================== CENA 2 — A LAN =================== */
-    c2_01: { roupa: "fora", tipo: "narracao", cenario: "lan-house", transicao: "tempo", legenda: "Lan house, 14h — Cena 2", sprite: null, texto: "Às duas da tarde, a lan house está cheia de criança. O dono, sem cobertor dessa vez, aponta para a fileira do fundo, onde três moleques de uns dez anos estão sentados, balançando as pernas, com cara de quem está esperando uma celebridade.", proxima: "c2_02" },
-    c2_02: { quem: "dono_lan", texto: "Pipoca, Dentinho e Juninho. Os piores jogadores do bairro. Eles morrem pra parede. Literalmente. Eles andam pra parede e morrem.", proxima: "c2_03" },
-    c2_03: { quem: "desconhecido", rotulo: "Pipoca", texto: "Você é a menina que quebrou o mouse?", proxima: "c2_04" },
-    c2_04: { quem: "eu", texto: "...Quem te contou isso?", proxima: "c2_05" },
-    c2_05: { quem: "desconhecido", rotulo: "Dentinho", texto: "O tio. Ele contou pra todo mundo. Ele disse que você é a pessoa mais brava que ele já viu jogar. A gente quer ser bravo igual.", proxima: "c2_06" },
-    c2_06: { tipo: "narracao", texto: "Ela olha para o dono. O dono finge que está contando moeda.", proxima: "c2_07" },
-    c2_07: { tipo: "narracao", texto: "Ela senta com eles. Uma hora inteira. Ensina onde fica a base, onde ficam os inimigos, por que não se anda para a parede. O Juninho morre para a parede duas vezes. Na terceira, ele desvia da parede e grita como se tivesse ganhado a copa do mundo.", proxima: "c2_08" },
-    c2_08: { tipo: "narracao", texto: "É bom. É simples. Criança erra e tenta de novo. Ninguém fica parado do outro lado da rua sem saber o que quer. Ela ri de verdade duas vezes. O Pipoca anota as risadas dela numa folha, porque acha que é estratégia.", proxima: "c2_09" },
-    c2_09: { tipo: "narracao", texto: "Às três e pouco, a porta de vidro da lan abre com tudo. E entram três meninos que ela conhece muito bem, falando alto, rindo, empurrando um ao outro.", proxima: "c3_01" },
+    // ----- A pé com o Takeo (se combinou) -----
+    c1_t01: { roupa: "escolar", tipo: "narracao", cenario: "frente-casa-sn", transicao: "tempo", legenda: "Terça, 6h40", sprite: "takeo:escolar", texto: "Seis e quarenta. O Takeo na calçada, com o braço novo levantado. E, do lado dele, encostado na moto, o Kaito, com dois capacetes no braço. O vermelho e um preto, velho, emprestado.", proxima: "c1_t02" },
+    c1_t02: { quem: "takeo", sprite: "takeo:escolar", texto: "Ele chegou antes de mim. Ele trouxe capacete pra mim também. Ele disse que dá pra ir os três. Eu disse que não cabe. Ele disse que cabe se eu for a pé do lado. Eu não entendi a lógica.", proxima: "c1_t03" },
+    c1_t03: { quem: "kaito", sprite: "kaito", texto: "A lógica é que eu vou devagar. Do lado de vocês. Em primeira. O caminho inteiro.", proxima: "c1_t04" },
+    c1_t04: { cenario: "rua", tipo: "narracao", sprite: null, texto: "E é isso que acontece. Ela e o Takeo a pé, na calçada. O Kaito na rua, do lado, em primeira, a moto roncando baixinho. O Takeo conta da avó. O Kaito ri das partes certas. No meio do caminho, sem combinar, os três estão conversando como se fosse normal. E é.", proxima: "c1_t05" },
+    c1_t05: { cenario: "saida-colegio", sprite: "kaito", tipo: "narracao", texto: "Na esquina da escola, o Takeo entra na frente. O Kaito desliga a moto. Ela fica. Ele olha para ela, de cima da moto.", proxima: "c1_t06" },
+    c1_t06: { quem: "kaito", sprite: "kaito", texto: "Amanhã eu levo vocês dois. Eu arrumo um sidecar. Eu não sei onde se compra sidecar. Mas eu arrumo.", proxima: "c1_10" },
 
-    /* =================== CENA 3 — OS ARRANHÕES =================== */
-    c3_01: { tipo: "narracao", transicao: "tempo", legenda: "Cena 3", sprite: "blake", texto: "O Blake primeiro. Com um arranhão comprido na bochecha, do olho até o queixo, e os nós dos dedos da mão direita enrolados numa faixa meio suja. Andando tranquilo, como sempre, mas com o peito um pouco mais estufado que o normal.", proxima: "c3_02" },
-    c3_02: { tipo: "narracao", sprite: "victor", texto: "Atrás dele, o Victor, com o pirulito na boca, um corte pequeno em cima da sobrancelha e o cotovelo ralado, vermelho, sem curativo nenhum, como quem quer que todo mundo veja.", proxima: "c3_03" },
-    c3_03: { tipo: "narracao", sprite: "ryuji", texto: "E, por último, o Ryuji, com um curativo enorme atravessado no nariz, daqueles de criança, com desenho de dinossauro, e um galo na testa do tamanho de uma ameixa.", proxima: "c3_04" },
-    c3_04: { sprite: "victor", quem: "victor", texto: "...e aí eu falei “Taijo, meu querido, essa rua tem dono”, e ele veio pra cima, e eu fiz assim, ó, eu abaixei, e ele passou direto e bateu na grade do posto! A grade fez “blém”! Igual sino de igreja!", proxima: "c3_05" },
-    c3_05: { quem: "blake", sprite: "blake", texto: "Você abaixou porque escorregou no óleo do posto.", proxima: "c3_06" },
-    c3_06: { quem: "victor", texto: "Eu escorreguei com estilo! É técnica! Escorregar com estilo é uma técnica milenar!", proxima: "c3_07" },
-    c3_07: { quem: "blake", texto: "Eu derrubei três. O grandão do Taijo, aquele que fica sempre na frente. Um soco só. Ele sentou no chão e ficou sentado. Depois levantou e foi embora sozinho. Não chamou ninguém.", proxima: "c3_08" },
-    c3_08: { tipo: "narracao", texto: "O Blake fala isso com a voz tranquila de sempre, mas ela percebe. Ele está se gabando. O Blake. O Blake que fala três palavras por dia está contando história de briga com detalhe, com movimento de mão, com o queixo levantado.", proxima: "c3_09" },
-    c3_09: { quem: "victor", texto: "Seis contra quatro! E a gente ganhou! A gangue do Taijo saiu correndo pela avenida igual barata quando acende a luz! Eu nunca vi o Taijo correr! Ele corre feio! Ele corre igual pato!", proxima: "c3_10" },
-    c3_10: { tipo: "narracao", texto: "E o Victor imita o Taijo correndo. Com os braços para trás, o pescoço esticado, pelo corredor da lan inteira. Os três moleques morrem de rir. O dono da lan grita “ninguém correndo no corredor”.", proxima: "c3_11" },
-    c3_11: { quem: "ryuji", sprite: "ryuji", texto: "Eu também ajudei! Eu segurei a porta do banheiro! E aí a porta bateu no meu nariz! E aí eu caí! E aí eu fiquei no chão e ninguém me bateu porque acharam que eu já tinha apanhado! Foi uma estratégia! Sem querer!", proxima: "c3_12" },
-    c3_12: { tipo: "narracao", sprite: null, texto: "E aí os três olham para o fundo da lan. E veem ela. Sentada no meio de três moleques de dez anos, com o fone no pescoço, olhando para eles.", proxima: "c3_13" },
-    c3_13: { tipo: "narracao", texto: "O Victor para no meio da imitação do pato. O Ryuji coloca a mão no curativo de dinossauro, como se pudesse esconder. O Blake abaixa a mão enfaixada, devagar, para trás do corpo.", proxima: "c3_14" },
-    c3_14: { quem: "victor", texto: "...Oi. A gente não sabia que você estava aqui. A gente... a gente veio jogar. Só jogar. Normal.", proxima: "c3_15" },
-    c3_15: { tipo: "narracao", texto: "Ela levanta. Vai até eles. Devagar. Para na frente dos três. Olha o arranhão do Blake. O corte do Victor. O galo do Ryuji.", proxima: "c3_16" },
-    c3_16: { tipo: "pensamento", texto: "Eu tenho vinte e oito anos por dentro. Eu sei o que uma briga de rua é. Eu sei o que vem depois de uma briga de rua. Vem outra. Sempre vem outra.", proxima: "c3_17" },
-    c3_17: { tipo: "pensamento", texto: "E eles estão rindo. Contando como se fosse jogo. Como se ninguém pudesse ter levado uma faca.", proxima: "c3_esc1" },
+    // ----- O Kaito vem buscar -----
+    c1_k01: { roupa: "escolar", tipo: "narracao", cenario: "frente-casa-sn", transicao: "tempo", legenda: "Terça, 6h50", sprite: "kaito", texto: "Quando ela sai do prédio, ele está encostado na moto, do outro lado da calçada, com o capacete vermelho no braço. Ele desencosta quando vê ela. E ela vê. Ele está com o cabelo arrumado. O Kaito, com o cabelo arrumado.", proxima: "c1_k02" },
+    c1_k02: { quem: "eu", texto: "Você penteou o cabelo.", proxima: "c1_k03" },
+    c1_k03: { quem: "kaito", texto: "...Não.", proxima: "c1_k04" },
+    c1_k04: { quem: "eu", texto: "Penteou. Tem até o risquinho do pente.", proxima: "c1_k05" },
+    c1_k05: { tipo: "narracao", texto: "Ele passa a mão no cabelo, rápido, para desmanchar. Fica pior. Fica metade arrumado e metade em pé. Ela ri alto, na calçada, às seis e cinquenta da manhã.", proxima: "c1_k06" },
+    c1_k06: { quem: "kaito", texto: "Pronto. Estragou. Feliz?", proxima: "c1_k07" },
+    c1_k07: { quem: "eu", texto: "Muito.", proxima: "c1_k08" },
+    c1_k08: { tipo: "narracao", texto: "Ele estende o capacete. Ela pega. Coloca. E, quando ele abre a boca para perguntar, ela levanta a mão.", proxima: "c1_esc1" },
 
-    // ▶ ESCOLHA 1 — Os arranhões
-    c3_esc1: { escolhas: [
-      { texto: "A. “Vocês são três idiotas.” E pedir pro dono da lan a caixa de primeiros socorros.", proxima: "c3_1a_1", pontos: { blake: 1, victor: 1, ryuji: 1 }, flags: ["Tres_idiotas"] },
-      { texto: "B. “Quantos eram? Tinha faca?” Séria. Sem sorrir.", proxima: "c3_1b_1", pontos: { blake: 2 }, flags: ["Tinha_faca"] },
-      { texto: "C. Segurar o queixo do Ryuji e olhar o galo. “Isso aqui você não ganhou de estratégia.”", proxima: "c3_1c_1", pontos: { ryuji: 2 }, flags: ["Galo_Ryuji"] }
+    // ▶ ESCOLHA 1 — A fivela
+    c1_esc1: { escolhas: [
+      { texto: "A. “Você pode parar de perguntar, Kaito. Fecha.”", proxima: "c1_1a_1", pontos: { kaito: 3 }, flags: ["Para_de_perguntar"] },
+      { texto: "B. Segurar a mão dele e colocar ela na fivela, sem falar nada.", proxima: "c1_1b_1", pontos: { kaito: 3 }, flags: ["Mao_na_fivela"] },
+      { texto: "C. “Hoje quem fecha a sua sou eu.” E pegar o capacete dele.", proxima: "c1_1c_1", pontos: { kaito: 3 }, flags: ["Fechou_a_dele"] }
     ]},
-    c3_1a_1: { quem: "eu", texto: "Vocês são três idiotas.", proxima: "c3_1a_2" },
-    c3_1a_2: { tipo: "narracao", texto: "Ela fala sem gritar. Os três ficam parados como cachorro que comeu o sofá. Ela vira para o balcão.", proxima: "c3_1a_3" },
-    c3_1a_3: { quem: "eu", texto: "Moço, o senhor tem caixa de primeiros socorros?", proxima: "c3_1a_4" },
-    c3_1a_4: { quem: "dono_lan", texto: "Tenho. Do lado da caixa de mouse reserva. Que eu comprei por sua causa.", proxima: "c3_18" },
-    c3_1b_1: { quem: "eu", texto: "Quantos eram? Tinha faca?", proxima: "c3_1b_2" },
-    c3_1b_2: { tipo: "narracao", texto: "O Victor abre a boca para fazer piada. Ela olha para ele. Ele fecha. O Blake responde, sério, pela primeira vez sem o queixo levantado.", proxima: "c3_1b_3" },
-    c3_1b_3: { quem: "blake", texto: "Seis. Um tinha um canivete. Não chegou a abrir. Eu segurei o pulso dele antes.", proxima: "c3_1b_4" },
-    c3_1b_4: { quem: "eu", texto: "Antes. E se não desse tempo de segurar antes, Blake?", proxima: "c3_1b_5" },
-    c3_1b_5: { tipo: "narracao", texto: "O Blake não responde. Os três ficam quietos. Os três moleques da lan também, porque percebem que a brincadeira acabou.", proxima: "c3_18" },
-    c3_1c_1: { tipo: "narracao", texto: "Ela segura o queixo do Ryuji com dois dedos, com muito cuidado, e vira a cabeça dele para a luz. O galo está roxo. Ele faz “ai” baixinho.", proxima: "c3_1c_2" },
-    c3_1c_2: { quem: "eu", texto: "Isso aqui você não ganhou de estratégia, Ryuji.", proxima: "c3_1c_3" },
-    c3_1c_3: { quem: "ryuji", texto: "...Não. Foi a porta. Mas a porta era minha. Então eu me derrotei sozinho. Ainda conta como vitória do time.", proxima: "c3_18" },
+    c1_1a_1: { quem: "eu", texto: "Você pode parar de perguntar, Kaito. Fecha.", proxima: "c1_1a_2" },
+    c1_1a_2: { tipo: "narracao", texto: "Ele fica parado um segundo. Depois fecha. Clique. Mas os dedos dele demoram embaixo do queixo dela. Um segundo a mais. Dois. Ela não fala nada. Ele tira a mão devagar, olhando para a boca dela, e depois para o chão, rápido.", proxima: "c1_k09" },
+    c1_1b_1: { tipo: "narracao", texto: "Ela segura a mão dele. Ele congela. Ela coloca a mão dele na fivela, embaixo do queixo dela, e solta. Não fala nada. Ele fecha. Clique. E a mão dele fica ali, parada, com o polegar encostado no pescoço dela, sentindo o pulso. Ela sabe que ele sente. Está rápido.", proxima: "c1_k09" },
+    c1_1c_1: { quem: "eu", texto: "Hoje quem fecha a sua sou eu.", proxima: "c1_1c_2" },
+    c1_1c_2: { tipo: "narracao", texto: "Ela tira o capacete preto do guidão e coloca na cabeça dele. Ele abaixa para ela alcançar. Ela fecha a fivela embaixo do queixo dele, devagar, do jeito que ele faz. Clique. Ele fica parado, com o queixo levantado, sem respirar, olhando para ela por baixo da viseira aberta.", proxima: "c1_1c_3" },
+    c1_1c_3: { quem: "kaito", texto: "...Agora eu entendi por que você ficava quieta.", proxima: "c1_k09" },
+
+    c1_k09: { tipo: "narracao", cenario: "rua", transicao: "tempo", texto: "Na garupa, ela não segura na camisa. Ela passa os dois braços em volta da cintura dele. Os dois. E encosta o capacete nas costas dele. Ele fica duro como tábua na primeira esquina. Na segunda, ele relaxa. Na terceira, ele coloca a mão em cima das mãos dela, no sinal vermelho, e deixa lá até o verde.", proxima: "c1_k10" },
+    c1_k10: { cenario: "saida-colegio", tipo: "narracao", texto: "Na frente da escola, ela desce. Tira o capacete. Devolve. Ele pega o capacete, mas não pega a mão dela. Ela segura a mão dele em cima do capacete, um segundo.", proxima: "c1_k11" },
+    c1_k11: { quem: "eu", texto: "Hoje depois da aula. Me leva na loja do seu tio?", proxima: "c1_k12" },
+    c1_k12: { tipo: "narracao", texto: "Ele pisca. Duas vezes. Como quem não acredita que ouviu direito.", proxima: "c1_k13" },
+    c1_k13: { quem: "kaito", texto: "Você está me convidando?", proxima: "c1_k14" },
+    c1_k14: { quem: "eu", texto: "Eu estou pedindo carona. Pra comer lámen. Não inventa.", proxima: "c1_k15" },
+    c1_k15: { tipo: "narracao", texto: "Ela vira e entra no portão antes de ver a cara dele. Mas ouve, atrás dela, uma risada curta, que ele não conseguiu segurar.", proxima: "c1_10" },
+
+    // (os dois caminhos continuam aqui)
+    c1_10: { caminhos: [
+      { flag: "Terca_Takeo", proxima: "c1_10t" }
+    ], proxima: "c2_01" },
+    c1_10t: { quem: "eu", texto: "Kaito. Hoje depois da aula. Me leva na loja do seu tio? Pra comer lámen. Não inventa.", proxima: "c1_10t2" },
+    c1_10t2: { tipo: "narracao", texto: "Ele pisca duas vezes, de cima da moto. Ela entra no portão antes de ver a cara dele. Mas ouve a risada.", proxima: "c2_01" },
+
+    /* =================== CENA 2 — A SALA =================== */
+    c2_01: { tipo: "narracao", cenario: "sala-de-aula", transicao: "tempo", legenda: "Primeira aula — Cena 2", sprite: null, texto: "Na sala, ela olha para a carteira perto da porta antes de olhar para qualquer outra coisa. Vazia. O Ren não veio.", proxima: "c2_02" },
+    c2_02: { tipo: "pensamento", texto: "“Se eu faltar essa semana, não é nada.” Não é nada. Ele disse que não é nada.", proxima: "c2_03" },
+    c2_03: { tipo: "narracao", texto: "Ela tira o livro dele da mochila. O do homem do farol. Coloca em cima da carteira. Página doze. Ela leu até a página doze ontem à noite. Não vai pular.", proxima: "c2_04" },
+    c2_04: { tipo: "narracao", sprite: "reina", texto: "A Reina chega atrasada, o que nunca acontece, e senta na carteira da frente já virada para trás, com a cara de quem traz uma notícia urgente de guerra.", proxima: "c2_05" },
+    c2_05: { quem: "reina", texto: "A minha avó. Ontem à noite. Ela foi tomar café na casa da vizinha da Serena. Ela fez um bolo de propósito pra ter desculpa.", proxima: "c2_06" },
+    c2_06: { quem: "mio", sprite: "mio", texto: "Eu amo essa mulher.", proxima: "c2_07" },
+    c2_07: { quem: "reina", sprite: "reina", texto: "A vizinha ouviu tudo. Pela janela. O Kaito falou alto, sim. Mas não gritou. Ele falou devagar, repetiu, e foi embora. Quem gritou foi a Serena. Depois que ele foi embora. Com a mãe dela. Gritou que a culpa era da mãe, que a mãe não ajudava, que ninguém ajudava.", proxima: "c2_08" },
+    c2_08: { quem: "reina", texto: "E a mãe dela foi na casa da vizinha depois, pedir desculpa pelo barulho. Da Serena. Não do Kaito.", proxima: "c2_09" },
+    c2_09: { tipo: "narracao", sprite: null, texto: "Silêncio. A Mio olha para a Hana. A Hana fica pensando, com os olhos semicerrados, do jeito dela.", proxima: "c2_10" },
+    c2_10: { quem: "hana", sprite: "hana", texto: "Então a versão da escola está invertida. Ele é o calmo. Ela é a que gritou.", proxima: "c2_11" },
+    c2_11: { quem: "mio", sprite: "mio", texto: "Eu vou espalhar. Eu vou espalhar com cuidado. Eu vou espalhar como quem não quer nada. A metade do fingindo vai virar a metade inteira.", proxima: "c2_esc2" },
+
+    // ▶ ESCOLHA 2 — A verdade da avó
+    c2_esc2: { escolhas: [
+      { texto: "A. “Espalha, Mio. Com cuidado. Mas espalha.”", proxima: "c2_2a_1", pontos: {}, flags: ["Espalha_Mio"] },
+      { texto: "B. “Não precisa. Quem tem que saber já sabe.”", proxima: "c2_2b_1", pontos: { kaito: 1 }, flags: ["Ja_sabe"] },
+      { texto: "C. “Deixa. Uma hora a máscara dela cai sozinha.”", proxima: "c2_2c_1", pontos: {}, flags: ["Mascara_cai"] }
+    ]},
+    c2_2a_1: { quem: "eu", texto: "Espalha, Mio. Com cuidado. Mas espalha. Ele não merece ser o monstro.", proxima: "c2_2a_2" },
+    c2_2a_2: { tipo: "narracao", texto: "A Mio pega o celular com a seriedade de uma general. No intervalo, metade da escola já sabe que “a mãe da Serena pediu desculpa pra vizinha”. Ninguém sabe de onde veio. A Mio é muito boa.", proxima: "c2_12" },
+    c2_2b_1: { quem: "eu", texto: "Não precisa. Quem tem que saber já sabe. Eu sei. Ele sabe.", proxima: "c2_2b_2" },
+    c2_2b_2: { tipo: "narracao", texto: "A Mio guarda o celular, contrariada. Mas a Reina sorri. E ela sabe que a Reina vai contar para alguém mesmo assim. A Reina sempre conta para alguém.", proxima: "c2_12" },
+    c2_2c_1: { quem: "eu", texto: "Deixa. Uma hora a máscara dela cai sozinha. Não precisa ser a gente que tira.", proxima: "c2_2c_2" },
+    c2_2c_2: { quem: "mio", texto: "Eu odeio quando você fala como uma senhora de setenta anos. Você tem razão. Eu odeio mesmo assim.", proxima: "c2_12" },
 
     // (todas as opções continuam aqui)
-    c3_18: { tipo: "narracao", texto: "Ela senta os três nas cadeiras do fundo, um do lado do outro, como paciente de pronto-socorro. Os três moleques assistem, fascinados. Ela abre a caixa de primeiros socorros do dono da lan.", proxima: "c3_19" },
-    c3_19: { tipo: "narracao", texto: "Pega o frasco de antisséptico. Aperta para sair um pouco no algodão. O frasco amassa inteiro na mão dela e o antisséptico espirra para cima, num jato fino, e acerta o Victor bem no meio da testa.", proxima: "c3_20" },
-    c3_20: { quem: "victor", texto: "AI! Arde! Mas eu mereço! Eu mereço! Pode jogar mais!", proxima: "c3_21" },
-    c3_21: { quem: "desconhecido", rotulo: "Juninho", texto: "Ela é brava mesmo...", proxima: "c3_22" },
-    c3_22: { tipo: "narracao", texto: "Ela limpa o corte do Victor, que faz careta e fala sem parar sobre o Taijo correndo igual pato. Coloca um curativo. O curativo fica torto. Ele não deixa ela arrumar. Diz que torto é mais bonito.", proxima: "c3_23" },
-    c3_23: { tipo: "narracao", texto: "Depois o Ryuji. Ela troca o curativo de dinossauro por um normal. Ele pede para ficar com o de dinossauro. Ela coloca os dois, um em cima do outro. Ele fica feliz.", proxima: "c3_24" },
-    c3_24: { tipo: "narracao", sprite: "blake", texto: "Depois o Blake. Ela desenrola a faixa suja da mão dele. Os nós dos dedos estão abertos, vermelhos, inchados. Ela limpa devagar. Ele não faz careta nenhuma. Ele fica olhando para ela enquanto ela limpa.", proxima: "c3_25" },
-    c3_25: { quem: "blake", texto: "Foi a primeira vez que a gente ganhou do Taijo. Em dois anos. Por isso que a gente estava... assim.", proxima: "c3_26" },
-    c3_26: { quem: "eu", texto: "Eu sei. Eu vi. O Victor imitou um pato pela lan inteira.", proxima: "c3_27" },
-    c3_27: { quem: "blake", texto: "Ele vai imitar o pato por um ano.", proxima: "c3_28" },
-    c3_28: { tipo: "narracao", texto: "Ela enrola uma faixa nova na mão dele. Bem apertada, mas não demais. Com muito cuidado. É a mão que segurou o pulso do canivete antes de dar tempo de abrir.", proxima: "c3_29" },
-    c3_29: { quem: "eu", texto: "E o Kaito?", proxima: "c3_30" },
-    c3_30: { tipo: "narracao", texto: "Ela pergunta sem pensar. Os três se olham. O Victor tira o pirulito da boca, e os olhos dele brilham.", proxima: "c3_31" },
-    c3_31: { quem: "victor", texto: "O líder? O líder acabou com o Taijo. O Taijo em pessoa. O Taijo não conseguiu acertar um soco nele. Nenhum. Ele desviava e desviava, e aí, pá. Um só. O Taijo foi pro chão e não levantou mais pra brigar, só pra correr.", proxima: "c3_32" },
-    c3_32: { quem: "blake", texto: "Ele não tem um arranhão. Ele nunca tem.", proxima: "c3_33" },
-    c3_33: { quem: "ryuji", texto: "Mas ele brigou com uma cara esquisita. Com raiva. O Kaito nunca briga com raiva. Ele briga com cara de tédio. Ontem ele estava com cara de quem estava batendo em outra coisa.", proxima: "c3_34" },
-    c3_34: { tipo: "narracao", sprite: null, texto: "Ninguém fala mais nada. Os três olham para ela. Ela olha para a faixa na mão do Blake.", proxima: "c3_35" },
-    c3_35: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "Eles foram ontem sem me chamar. Por causa do braço. O Kaito decidiu. Eu estou bravo. Eu sei que ele está certo. Eu estou bravo mesmo assim. Fala pra eles que eu estou bravo.", proxima: "c3_36" },
-    c3_36: { quem: "eu", texto: "O Takeo mandou dizer que está bravo.", proxima: "c3_37" },
-    c3_37: { quem: "blake", sprite: "blake", texto: "Ele tirou o gesso quarta. Ele queria ir. O Kaito falou que não. Se ele fosse e o braço quebrasse de novo, a avó dele ia matar o Kaito. A gente tem mais medo da avó do Takeo que do Taijo.", proxima: "c4_01" },
+    c2_12: { tipo: "narracao", sprite: "takeo:escolar", texto: "Atrás dela, o Takeo bate no ombro. Ela vira. Ele está olhando para a carteira vazia do Ren.", proxima: "c2_13" },
+    c2_13: { quem: "takeo", sprite: "takeo:escolar", texto: "Ele não faltou nenhum dia esse ano. Nem quando estava gripado. Ele veio com febre de trinta e nove em abril. A professora mandou ele pra casa e ele ficou no corredor.", proxima: "c2_14" },
+    c2_14: { tipo: "pensamento", texto: "O Takeo percebeu também. Não sou só eu.", proxima: "c2_15" },
+    c2_15: { quem: "takeo", sprite: "takeo:escolar", texto: "Não é da minha conta. Eu só percebi. Eu sou bom em perceber cadeira vazia. Eu fiquei muito tempo vendo a minha vazia, quando eu sumi.", proxima: "c2_16" },
+    c2_16: { tipo: "narracao", sprite: null, texto: "Ela vira de volta para frente. Abre o livro do Ren. Página doze. O homem do farol subindo a escada em espiral, à noite, sozinho, para acender uma luz. Ela lê a mesma frase três vezes sem entender. Fecha o livro.", proxima: "c3_01" },
 
-    /* =================== CENA 4 — O KAITO =================== */
-    c4_01: { tipo: "narracao", transicao: "tempo", legenda: "Cena 4", sprite: null, texto: "A porta de vidro abre de novo. Devagar, dessa vez. Ninguém empurrando ninguém.", proxima: "c4_02" },
-    c4_02: { tipo: "narracao", sprite: "kaito", texto: "O Kaito. Sem um arranhão. Sem um roxo. Sem nada. Como se a briga de ontem tivesse acontecido com outra pessoa. Só os nós dos dedos da mão direita um pouco vermelhos, e a cara de quem não dormiu.", proxima: "c4_03" },
-    c4_03: { tipo: "narracao", texto: "Ele para na porta. Vê os três sentados nas cadeiras do fundo, com curativo. Vê ela, de pé, com a caixa de primeiros socorros aberta na mão. Vê o curativo torto do Victor. A faixa nova do Blake. Os dois curativos do Ryuji.", proxima: "c4_04" },
-    c4_04: { tipo: "narracao", texto: "Ele fica parado na porta, como quem entrou na sala errada.", proxima: "c4_05" },
-    c4_05: { quem: "kaito", texto: "Eu falei pra vocês passarem na farmácia ontem.", proxima: "c4_06" },
-    c4_06: { quem: "blake", sprite: "blake", texto: "A gente não passou. Ela fez.", proxima: "c4_07" },
-    c4_07: { quem: "victor", sprite: "victor", texto: "Líder! Eu estava contando do Taijo! Da parte que você desviou três vezes e ele bateu a mão no poste! Conta você, você conta melhor! Não, você conta pior, você não conta nada, deixa que eu conto!", proxima: "c4_08" },
-    c4_08: { quem: "kaito", sprite: "kaito", texto: "Para de contar, Victor.", proxima: "c4_09" },
-    c4_09: { tipo: "narracao", texto: "Ele fala baixo. O Victor para. O Kaito olha para ela, e ela vê na cara dele que ele não queria que ela soubesse. Que ele não queria que ela visse os arranhões dos amigos, nem ouvisse a parte do poste.", proxima: "c4_10" },
-    c4_10: { tipo: "pensamento", texto: "Ele brigou ontem com o Taijo. Ganhou. Sem um arranhão. Com raiva, disse o Ryuji. Batendo em outra coisa.", proxima: "c4_11" },
-    c4_11: { tipo: "pensamento", texto: "E hoje ele entra aqui inteiro, e os amigos dele estão cheios de curativo. E eu não sei se a raiva era do Taijo. Ou era de mim. Ou era dele mesmo.", proxima: "c4_12" },
-    c4_12: { tipo: "narracao", texto: "Ele abre a boca, olhando para ela. Ela vê ele quase falar com ela.", proxima: "c4_13" },
-    c4_13: { tipo: "narracao", texto: "E ele fecha. Ele não fala. Ele só faz que sim para ela, pequeno, uma vez, e desvia os olhos.", proxima: "c4_14" },
-    c4_14: { tipo: "pensamento", texto: "Ele não falou comigo. “Só fala comigo quando você se decidir.” Ele está obedecendo. Ele ainda não decidiu.", proxima: "c4_15" },
-    c4_15: { tipo: "pensamento", texto: "Ele sabe brigar com seis caras no posto sem levar um arranhão. Mas não sabe falar uma frase comigo.", proxima: "c4_esc2" },
+    /* =================== CENA 3 — O INTERVALO =================== */
+    c3_01: { tipo: "narracao", cenario: "patio-fundos", transicao: "tempo", legenda: "Intervalo — Cena 3", sprite: null, texto: "No intervalo, o banco da árvore torta. O Blake numa ponta, com dois sanduíches, como prometido. O Ryuji no chão. O Victor no braço do banco, com um potinho de bolinho de chuva no colo. E o Kaito no meio, com espaço sobrando do lado.", proxima: "c3_02" },
+    c3_02: { tipo: "narracao", texto: "Ela senta no espaço do lado dele. Não do lado do Blake. Do lado dele. E o banco é estreito, e o joelho dela encosta no dele. Ela não tira. Ele não tira. Ninguém tira.", proxima: "c3_03" },
+    c3_03: { quem: "ryuji", sprite: "ryuji", texto: "...", proxima: "c3_04" },
+    c3_04: { tipo: "narracao", sprite: null, texto: "O Ryuji está olhando para os dois joelhos. Encostados. Ele abre a boca. O Blake estica o pé sem olhar e encosta o tênis na canela do Ryuji. O Ryuji fecha a boca.", proxima: "c3_05" },
+    c3_05: { sprite: "victor", quem: "victor", texto: "Bolinho de chuva! Da minha mãe! Ela mandou pra padroeira! Mas eu estou distribuindo pra todo mundo porque eu sou generoso e porque ela fez trinta!", proxima: "c3_06" },
+    c3_06: { tipo: "narracao", texto: "Ele estica o potinho. Ela pega um. O Kaito pega um. O Blake pega dois, sem pedir. O Ryuji pega quatro e coloca dois no bolso.", proxima: "c3_07" },
+    c3_07: { quem: "victor", texto: "Líder. Você está com o cabelo esquisito hoje. Metade arrumado, metade não. É tendência?", proxima: "c3_08" },
+    c3_08: { quem: "kaito", sprite: "kaito", texto: "...Fica quieto, Victor.", proxima: "c3_09" },
+    c3_09: { quem: "eu", texto: "Ele penteou. Aí eu falei. Aí ele estragou.", proxima: "c3_10" },
+    c3_10: { tipo: "narracao", sprite: null, texto: "O Victor olha para ela. Para o Kaito. Para os dois joelhos. E começa a rir. O Blake vira de costas para rir. O Ryuji não aguenta e explode.", proxima: "c3_11" },
+    c3_11: { quem: "ryuji", sprite: "ryuji", texto: "ELE PENTEOU! O KAITO PENTEOU! PARA ELA! EU VOU CONTAR PRO MUNDO!", proxima: "c3_12" },
+    c3_12: { tipo: "narracao", sprite: null, texto: "O Kaito fica vermelho até a orelha. Ela ri tanto que encosta a cabeça no ombro dele, sem pensar. E fica. Ele para de respirar um segundo. Depois respira. E não se mexe, para ela não sair.", proxima: "c3_13" },
+    c3_13: { tipo: "narracao", sprite: "serena", texto: "Do outro lado do pátio, na grade, a Serena. Sem óculos escuros hoje. As amigas em volta dela estão menos coladas. Duas delas estão olhando para o celular, cochichando. A Mio trabalhou rápido.", proxima: "c3_14" },
+    c3_14: { tipo: "narracao", texto: "A Serena está olhando para o banco. Para a cabeça da SN no ombro do Kaito. Ela não chora. Ela não faz cara de coitada. Pela primeira vez, a SN vê a cara dela sem nenhuma máscara. Fria. Parada. Como uma pessoa fazendo conta.", proxima: "c3_15" },
+    c3_15: { tipo: "pensamento", texto: "Aí está você. A de verdade.", proxima: "c3_16" },
+    c3_16: { tipo: "narracao", sprite: null, texto: "Ela não levanta a cabeça do ombro dele. Ela olha de volta para a Serena, sem pressa. E depois fecha os olhos. Como quem diz: “eu não tenho medo de você”.", proxima: "c3_17" },
+    c3_17: { quem: "kaito", sprite: "kaito", texto: "Ela está olhando, né?", proxima: "c3_18" },
+    c3_18: { quem: "eu", texto: "Está.", proxima: "c3_19" },
+    c3_19: { quem: "kaito", texto: "Você quer que eu...", proxima: "c3_20" },
+    c3_20: { quem: "eu", texto: "Eu quero que você fique parado. Você é um ótimo ombro quando fica parado.", proxima: "c3_21" },
+    c3_21: { tipo: "narracao", sprite: null, texto: "Ele fica parado. Até o sinal. E, quando o sinal toca, ele demora meio minuto para levantar, como quem não quer que acabe.", proxima: "c3_22" },
+    c3_22: { tipo: "narracao", sprite: "blake", texto: "O Blake, levantando, entrega o segundo sanduíche para ela, sem falar nada. Depois fala, baixo, só para ela, passando.", proxima: "c3_23" },
+    c3_23: { quem: "blake", texto: "É bom ver você rindo de novo.", proxima: "c3_24" },
+    c3_24: { tipo: "narracao", sprite: null, texto: "E vai, com a mão enfaixada no bolso, antes que ela responda.", proxima: "c4_01" },
 
-    // ▶ ESCOLHA 2 — O Kaito na lan
-    c4_esc2: { escolhas: [
-      { texto: "A. Não falar com ele. Voltar a enrolar a faixa do Blake. Ele que venha quando decidir.", proxima: "c4_2a_1", pontos: { blake: 1 }, flags: ["Ignorou_lan"] },
-      { texto: "B. Falar com ele, mas sobre os amigos, não sobre ela: “Você sabe ganhar do Taijo. Então sabe decidir. Decide antes da próxima briga.”", proxima: "c4_2b_1", pontos: { kaito: 2 }, flags: ["Pensa_rapido"] },
-      { texto: "C. Entregar a caixa de primeiros socorros na mão dele. “Termina você. Eles são seus.”", proxima: "c4_2c_1", pontos: { kaito: 2 }, flags: ["Termina_voce"] }
+    /* =================== CENA 4 — A LOJA DE LÁMEN =================== */
+    c4_01: { tipo: "narracao", cenario: "saida-colegio", transicao: "tempo", legenda: "Terça, 13h30 — Cena 4", sprite: "kaito", texto: "Na saída, ela vai direto para a moto. Não espera ele chamar. Coloca o capacete sozinha, mas deixa a fivela aberta, e olha para ele. Ele fecha sem perguntar. Clique. Ele aprendeu.", proxima: "c4_02" },
+    c4_02: { cenario: "loja-lamen", transicao: "tempo", tipo: "narracao", texto: "A loja de lámen. A cortininha de pano balançando na porta. A calçada vazia, ainda. O sino toca quando eles entram. O cheiro de caldo é tão forte que ela sente no estômago.", proxima: "c4_03" },
+    c4_03: { sprite: "tio_kaito", quem: "tio_kaito", texto: "A cliente pequenininha! E o meu sobrinho junto! No mesmo dia! Eu vou ter um infarto de alegria! Senta, senta!", proxima: "c4_04" },
+    c4_04: { tipo: "narracao", texto: "O tio serve duas tigelas enormes antes de eles pedirem. Senta do outro lado do balcão. Fica olhando os dois comendo, com o queixo na mão, sorrindo, como quem assiste novela.", proxima: "c4_05" },
+    c4_05: { quem: "tio_kaito", texto: "Ele nunca trouxe ninguém aqui. Nunca. Nem o Blake. O Blake vem sozinho.", proxima: "c4_06" },
+    c4_06: { quem: "kaito", sprite: "kaito", texto: "Tio.", proxima: "c4_07" },
+    c4_07: { sprite: "tio_kaito", quem: "tio_kaito", texto: "Que foi? É verdade! Ele ficou duas semanas sem comer direito. Agora está comendo a segunda tigela. Olha a velocidade.", proxima: "c4_08" },
+    c4_08: { tipo: "narracao", texto: "O Kaito para de comer, com o hashi no ar. Ela olha para a tigela dele. Segunda. Ela nem viu ele terminar a primeira.", proxima: "c4_09" },
+    c4_09: { tipo: "narracao", texto: "O tio olha para o relógio na parede. Levanta, de repente, batendo na testa.", proxima: "c4_10" },
+    c4_10: { quem: "tio_kaito", texto: "O alho! Acabou o alho! O caldo da noite não sai sem alho! Kaito, cuida do caldo grande. Mexe a cada cinco minutos. Não deixa grudar. Vinte minutos. Eu volto.", proxima: "c4_11" },
+    c4_11: { sprite: null, tipo: "narracao", texto: "E sai. Vira a plaquinha da porta para “FECHADO”. O sino toca. E eles ficam sozinhos na loja.", proxima: "c4_12" },
+    c4_12: { tipo: "pensamento", texto: "Ele fez isso de propósito. O tio. Não acabou alho nenhum. Eu vi uma réstia inteira pendurada atrás do balcão.", proxima: "c4_13" },
+    c4_13: { sprite: "kaito", tipo: "narracao", texto: "O Kaito também viu. Ela vê ele olhando para a réstia de alho pendurada. Depois para ela. Depois para o caldo. A orelha dele ficando vermelha.", proxima: "c4_14" },
+    c4_14: { quem: "kaito", texto: "...Eu tenho que mexer o caldo.", proxima: "c4_15" },
+    c4_15: { quem: "eu", texto: "Eu ajudo.", proxima: "c4_16" },
+    c4_16: { tipo: "narracao", texto: "A cozinha atrás do balcão é pequena. Muito pequena. Um fogão de quatro bocas, uma bancada de inox, uma panela enorme borbulhando e um corredor entre a bancada e o fogão onde cabe exatamente uma pessoa e meia.", proxima: "c4_17" },
+    c4_17: { tipo: "narracao", texto: "Eles são duas pessoas. Inteiras.", proxima: "c4_18" },
+    c4_18: { tipo: "narracao", texto: "Ele pega a colher de pau gigante e mexe o caldo. Ela fica do lado, encostada na bancada. O vapor sobe da panela, quente, com cheiro de osso e cebolinha, e embaça tudo. A janelinha. Os azulejos. O ar.", proxima: "c4_19" },
+    c4_19: { quem: "eu", texto: "Deixa eu mexer.", proxima: "c4_20" },
+    c4_20: { quem: "kaito", texto: "Você quebrou um mouse. Fez um palco tremer. Eu tenho medo pela colher.", proxima: "c4_21" },
+    c4_21: { quem: "eu", texto: "Hoje eu não quebrei nada. Nem ontem.", proxima: "c4_22" },
+    c4_22: { tipo: "narracao", texto: "Ele olha para ela. Para as mãos dela. E entrega a colher.", proxima: "c4_23" },
+    c4_23: { tipo: "narracao", texto: "Ela mexe. O caldo é pesado, grosso. Ela mexe devagar, com cuidado. Ele fica atrás dela, porque não tem outro lugar para ficar no corredor de uma pessoa e meia. Atrás dela. Perto. Ela sente o calor dele nas costas, diferente do calor do vapor.", proxima: "c4_24" },
+    c4_24: { quem: "kaito", texto: "Mais devagar. Por baixo. Assim.", proxima: "c4_25" },
+    c4_25: { tipo: "narracao", texto: "Ele coloca a mão em cima da mão dela, na colher. Por trás. O braço dele passando do lado do braço dela. E mexe junto. Devagar. Por baixo. O queixo dele quase encostando no ombro dela. Ela sente a respiração dele no pescoço.", proxima: "c4_26" },
+    c4_26: { tipo: "pensamento", texto: "Eu não vou quebrar essa colher. Eu não vou quebrar essa colher. Eu não vou...", proxima: "c4_27" },
+    c4_27: { tipo: "narracao", texto: "A colher aguenta. Ela percebe que não é raiva que está subindo no braço dela agora. É outra coisa. E a força não sobe junto. A força fica quieta, dentro, como um gato dormindo.", proxima: "c4_28" },
+    c4_28: { quem: "kaito", texto: "...Você está tremendo.", proxima: "c4_29" },
+    c4_29: { quem: "eu", texto: "É o vapor.", proxima: "c4_30" },
+    c4_30: { quem: "kaito", texto: "O vapor é quente.", proxima: "c4_31" },
+    c4_31: { quem: "eu", texto: "Então não é o vapor.", proxima: "c4_32" },
+    c4_32: { tipo: "narracao", texto: "Ele para de mexer. A mão dele continua em cima da dela, na colher, parada. O caldo borbulha sozinho. Ela solta a colher. Ela vira.", proxima: "c4_33" },
+    c4_33: { tipo: "narracao", texto: "E agora ela está de frente para ele. No corredor de uma pessoa e meia. Com a bancada nas costas e ele na frente. Tão perto que ela vê o vapor grudado nos cílios dele. A gotinha de suor na testa. O cabelo metade arrumado, metade em pé.", proxima: "c4_34" },
+    c4_34: { tipo: "narracao", texto: "Ele não se mexe. Ela não se mexe. Ele olha para os olhos dela. Depois para a boca. Depois para os olhos de novo, como quem pede licença.", proxima: "c4_35" },
+    c4_35: { caminhos: [
+      { flag: "Rota_Kaito", proxima: "c4_35k" }
+    ], proxima: "c4_35d" },
+    c4_35k: { tipo: "pensamento", texto: "O jardim da Reina. A música lá dentro. A primeira vez. Eu lembro de tudo. Eu lembro do gosto. Eu quero lembrar de novo.", proxima: "c4_36" },
+    c4_35d: { tipo: "pensamento", texto: "Um segundo, naquele tropeço da escada. A boca dele na minha, sem querer. Eu passei semanas pensando nesse segundo. Agora não seria sem querer.", proxima: "c4_36" },
+    c4_36: { quem: "kaito", texto: "Eu não vou pedir. Eu prometi que não ia pedir nada.", proxima: "c4_37" },
+    c4_37: { tipo: "narracao", texto: "A voz dele sai baixa. Rouca. Quase sem som, misturada com o borbulhar do caldo.", proxima: "c4_esc3" },
+
+    // ▶ ESCOLHA 3 — Na cozinha
+    c4_esc3: { escolhas: [
+      { texto: "A. “Então não pede.” E chegar mais perto. Um centímetro.", proxima: "c4_3a_1", pontos: { kaito: 4 }, flags: ["Nao_pede"] },
+      { texto: "B. Segurar a frente da camisa dele com as duas mãos. Puxar devagar.", proxima: "c4_3b_1", pontos: { kaito: 4 }, flags: ["Puxou_jaqueta"] },
+      { texto: "C. Encostar a testa na dele. Só a testa. E ficar.", proxima: "c4_3c_1", pontos: { kaito: 3 }, flags: ["Testa_na_testa"] }
     ]},
-    c4_2a_1: { tipo: "narracao", texto: "Ela não fala com ele. Volta para a faixa do Blake, que já estava pronta, e dá mais uma volta só para ter o que fazer com as mãos. O Kaito fica parado na porta um tempo. Depois vai até o balcão e paga as horas dos três, sem falar nada.", proxima: "c4_21" },
-    c4_2b_1: { quem: "eu", texto: "Você sabe ganhar do Taijo, Kaito. Então você sabe decidir. Decide antes da próxima briga. Briga com raiva é briga que alguém sai machucado.", proxima: "c4_2b_2" },
-    c4_2b_2: { tipo: "narracao", texto: "Ele levanta os olhos. A frase acerta. Ela vê. Ele faz que sim, devagar, sem responder, porque responder seria falar com ela. E ele ainda não pode.", proxima: "c4_21" },
-    c4_2c_1: { quem: "eu", texto: "Termina você. Eles são seus.", proxima: "c4_2c_2" },
-    c4_2c_2: { tipo: "narracao", texto: "Ela coloca a caixa de primeiros socorros na mão dele. Ele segura. Os dedos não se encostam. Ele vai até o Ryuji e começa a arrumar o curativo do nariz, que estava ótimo, só para ter o que fazer. O Ryuji deixa. O Ryuji entende.", proxima: "c4_21" },
+    c4_3a_1: { quem: "eu", texto: "Então não pede.", proxima: "c4_3a_2" },
+    c4_3a_2: { tipo: "narracao", texto: "Ela chega mais perto. Um centímetro. O nariz dela quase encosta no dele. Ela sente ele prender a respiração. Ele levanta a mão, devagar, e encosta os dedos no rosto dela, do lado, perto da orelha, como quem tira tinta azul de uma bochecha. Só que não tem tinta nenhuma.", proxima: "c4_38" },
+    c4_3b_1: { tipo: "narracao", texto: "Ela segura a frente da camisa dele com as duas mãos. Com cuidado. Com muito cuidado. E puxa, devagar. Ele vem. Sem resistir. Até ficar tão perto que o vapor da panela passa entre os dois e some, porque não tem mais espaço para passar.", proxima: "c4_38" },
+    c4_3c_1: { tipo: "narracao", texto: "Ela encosta a testa na dele. Só a testa. Ele fecha os olhos. Ela fecha também. Os dois ficam assim, no meio do vapor, testa com testa, respirando o mesmo ar quente. Ela sente a mão dele subir, devagar, até a nuca dela, e ficar ali, aberta.", proxima: "c4_38" },
 
     // (todas as opções continuam aqui)
-    c4_21: { tipo: "narracao", texto: "Ela volta para os três moleques. O Pipoca está com a folha das risadas dela na mão.", proxima: "c4_22" },
-    c4_22: { quem: "desconhecido", rotulo: "Pipoca", texto: "Ele é o seu namorado?", proxima: "c4_23" },
-    c4_23: { tipo: "narracao", texto: "A lan inteira fica em silêncio. O Victor engasga com o pirulito. O Ryuji para de respirar. O Blake olha para o teto. O Kaito, do lado do Ryuji, fica com o curativo parado na mão.", proxima: "c4_24" },
-    c4_24: { quem: "eu", texto: "Não, Pipoca. Ele ainda está decidindo o que ele é.", proxima: "c4_25" },
-    c4_25: { quem: "desconhecido", rotulo: "Pipoca", texto: "Ah. O meu primo também. Ele está decidindo faz três anos. A minha tia diz que ele é lerdo.", proxima: "c4_26" },
-    c4_26: { tipo: "narracao", texto: "O Victor cai da cadeira de rir. O Ryuji ri tanto que o curativo de dinossauro solta. O Blake vira de costas para ninguém ver ele rindo. E o Kaito... o Kaito fica vermelho até a orelha, olhando para o curativo na mão dele, sem rir, sem falar nada.", proxima: "c4_27" },
-    c4_27: { tipo: "narracao", texto: "Ela volta a ensinar o Juninho a não andar para a parede. Na última partida da tarde, os três moleques ganham. Pela primeira vez na vida. A lan inteira aplaude. Até o Kaito, de longe, encostado no balcão.", proxima: "c4_28" },
-    c4_28: { quem: "dono_lan", texto: "Ganharam! Estamos quites, menina do torneio. E pode voltar sábado que vem. Eles vão morrer de saudade.", proxima: "c5_01" },
+    c4_38: { tipo: "narracao", texto: "Ele abaixa a cabeça. Devagar. Ela levanta a dela. A boca dele chega tão perto que ela sente o calor antes de sentir o toque. Um milímetro. Menos.", proxima: "c4_39" },
+    c4_39: { tipo: "narracao", efeito: "tremor", texto: "O sino da porta toca.", proxima: "c4_40" },
+    c4_40: { quem: "tio_kaito", texto: "VOLTEI! Achei alho! Era muito longe o mercado! Tinha uma fila! Muita fila! Eu demorei? Eu acho que eu demorei pouco! Vou fazer barulho na porta pra avisar que eu cheguei! BARULHO!", proxima: "c4_41" },
+    c4_41: { tipo: "narracao", texto: "Ele grita tudo isso da porta, sem entrar na cozinha. Alto. Muito alto. Batendo a sacola na parede. Como quem dá tempo.", proxima: "c4_42" },
+    c4_42: { tipo: "narracao", texto: "Os dois se separam de uma vez. Ela bate as costas na bancada. Ele bate o cotovelo na panela, solta um palavrão baixo e pega a colher de pau como se a vida dependesse dela. Mexe o caldo com uma concentração absurda. Ela fica parada, com as duas mãos na boca, tentando não rir. Não consegue.", proxima: "c4_43" },
+    c4_43: { sprite: "tio_kaito", tipo: "narracao", texto: "O tio aparece na porta da cozinha com uma cabeça de alho na mão. Uma. Ele olha para o Kaito mexendo o caldo vermelho até o pescoço. Olha para ela rindo com as mãos na boca. Olha para o vapor.", proxima: "c4_44" },
+    c4_44: { quem: "tio_kaito", texto: "...O caldo está ótimo. Muito bem mexido. Muito. Eu vou ali na frente contar o troco. Vai demorar. O troco é muito difícil hoje.", proxima: "c4_45" },
+    c4_45: { tipo: "narracao", texto: "E volta para o balcão, cantarolando. Muito mal.", proxima: "c4_46" },
+    c4_46: { quem: "kaito", sprite: "kaito", texto: "...Eu vou matar ele.", proxima: "c4_47" },
+    c4_47: { quem: "eu", texto: "Ele trouxe uma cabeça de alho. Uma. Com tudo aquilo pendurado ali.", proxima: "c4_48" },
+    c4_48: { quem: "kaito", texto: "Eu vou matar ele com carinho.", proxima: "c4_49" },
+    c4_49: { tipo: "narracao", texto: "Ela ri. Ele ri. Os dois na cozinha pequena, com o vapor, rindo baixo para o tio não ouvir. Mas o tio ouve. Lá da frente, ele canta mais alto.", proxima: "c4_50" },
+    c4_50: { tipo: "pensamento", texto: "Quase. De novo. A gente é especialista em quase.", proxima: "c4_51" },
+    c4_51: { tipo: "pensamento", texto: "Mas não é mais o quase de antes. Não é o quase de quem tem medo. É o quase de quem sabe que vai acontecer. Só não sabe quando.", proxima: "c5_01" },
 
-    /* =================== CENA 5 — A LOJA DE LÁMEN =================== */
-    c5_01: { tipo: "narracao", cenario: "beco-mercado", transicao: "tempo", legenda: "Sábado, 17h30 — Cena 5", sprite: null, texto: "No fim da tarde, ela volta para casa sozinha. Não foi de propósito. Os meninos ficaram na lan. O Kaito foi embora antes, sem falar com ninguém. Ela escolheu o caminho mais longo. O que passa pela rua da loja de lámen.", proxima: "c5_02" },
-    c5_02: { tipo: "pensamento", texto: "Só pra ver. Só pra ver se o Ren falou sério.", proxima: "c5_03" },
-    c5_03: { tipo: "narracao", texto: "A loja de lámen está aberta. A cortininha de pano na porta, balançando com o vento. O cheiro de caldo saindo pela janela. E, na calçada da frente, onde nas últimas semanas sempre tinha dois ou três meninos sentados no meio-fio, encostados no poste, olhando quem entrava... não tem ninguém.", proxima: "c5_04" },
-    c5_04: { tipo: "narracao", texto: "Ninguém. A calçada vazia. Só uma senhora com sacola de feira entrando na loja, sem olhar para trás, sem medo.", proxima: "c5_05" },
-    c5_05: { tipo: "narracao", texto: "Pela janela, ela vê o tio do Kaito atrás do balcão. Ele está servindo a senhora. E está sorrindo. Ela nunca viu ele sorrir assim, solto, com o rosto inteiro.", proxima: "c5_06" },
-    c5_06: { tipo: "narracao", texto: "Ele levanta os olhos. Vê ela na calçada. E acena, com a concha na mão, chamando ela para entrar.", proxima: "c5_07" },
-    c5_07: { cenario: "loja-lamen", sprite: "tio_kaito", tipo: "narracao", texto: "Ela entra. O sino da porta toca. O tio já está colocando um onigiri no balcão para ela antes de ela pedir.", proxima: "c5_08" },
-    c5_08: { quem: "tio_kaito", texto: "A cliente pequenininha. Senta, senta. Hoje é por conta da casa. Hoje é dia bom.", proxima: "c5_09" },
-    c5_09: { quem: "eu", texto: "Dia bom?", proxima: "c5_10" },
-    c5_10: { quem: "tio_kaito", texto: "Os meninos da porta. Os que ficavam ali sentados, olhando feio pros clientes. Hoje não vieram. Ontem também não. Ninguém sabe por quê. Eu não pergunto. Eu só fiz caldo dobrado.", proxima: "c5_11" },
-    c5_11: { quem: "tio_kaito", texto: "Tive mais cliente hoje do que no mês inteiro. A senhora do três já voltou duas vezes. Disse que estava com medo de vir.", proxima: "c5_12" },
-    c5_12: { tipo: "pensamento", texto: "“Os meus param. A partir de hoje.” Ele falou sério.", proxima: "c5_13" },
-    c5_13: { tipo: "narracao", texto: "Ela come o onigiri devagar. O tio fala do caldo, do preço do alho, do sobrinho que anda esquisito e não come direito. Ela não fala nada do sobrinho. Só ouve. Na saída, o tio coloca mais dois onigiri num saquinho para ela levar.", proxima: "c5_14" },
-    c5_14: { quem: "tio_kaito", texto: "Um pra você. Um pra quem você quiser. Você sempre tem cara de quem conhece alguém que não comeu.", proxima: "c5_15" },
-    c5_15: { cenario: "beco-mercado", tipo: "narracao", sprite: null, texto: "Ela sai. O sino toca. E, do outro lado da rua, sentado no muro baixo de uma casa abandonada, de costas para o sol, com as mãos nos bolsos, ela vê.", proxima: "c5_16" },
-    c5_16: { sprite: "ren", tipo: "narracao", texto: "O Ren. Olhando para a loja. Para a calçada vazia. Para ela saindo com o saquinho de onigiri.", proxima: "c5_17" },
-    c5_17: { tipo: "narracao", texto: "Ela atravessa a rua. Ele não levanta do muro. Quando ela chega perto, ela vê. O canto da boca dele está cortado, inchado, com uma crosta escura. E tem uma marca vermelha na bochecha, do lado esquerdo, do formato de uma mão aberta.", proxima: "c5_18" },
-    c5_18: { quem: "eu", texto: "O que aconteceu com a sua boca?", proxima: "c5_19" },
-    c5_19: { quem: "ren", texto: "Nada.", proxima: "c5_20" },
-    c5_20: { quem: "eu", texto: "Isso não é nada, Ren. Isso é uma mão.", proxima: "c5_21" },
-    c5_21: { tipo: "narracao", texto: "Ele olha para a loja. A cortininha balançando. O tio lá dentro, sorrindo para mais um cliente que entra.", proxima: "c5_22" },
-    c5_22: { quem: "ren", texto: "Custou um pouco.", proxima: "c5_23" },
-    c5_23: { tipo: "narracao", texto: "Ele não fala de quem é a mão. Ele não precisa. Ela lembra do “o rei, não”. Ela lembra de “a ordem não é minha”. E fica com o estômago gelado.", proxima: "c5_24" },
-    c5_24: { quem: "ren", texto: "Valeu. Olha.", proxima: "c5_25" },
-    c5_25: { tipo: "narracao", texto: "Ele faz um gesto pequeno com o queixo, na direção da loja. Da calçada vazia. Do tio sorrindo. Da senhora do três saindo com uma sacola de marmita.", proxima: "c5_26" },
-    c5_26: { quem: "ren", texto: "Ele sorri desse jeito? Eu nunca tinha visto.", proxima: "c5_27" },
-    c5_27: { quem: "eu", texto: "Eu também não.", proxima: "c5_esc3" },
+    /* =================== CENA 5 — A VOLTA =================== */
+    c5_01: { tipo: "narracao", cenario: "rua", transicao: "tempo", legenda: "Terça, 17h — Cena 5", sprite: null, texto: "Na volta, ela abraça a cintura dele com os dois braços desde o primeiro metro. Ele não fica duro dessa vez. Ele coloca a mão em cima das dela em todos os sinais vermelhos. Em todos. Até em um que estava verde e ele parou de propósito.", proxima: "c5_02" },
+    c5_02: { tipo: "narracao", cenario: "frente-casa-sn-tarde", transicao: "tempo", texto: "Na frente do prédio, ela desce. Tira o capacete. Mas não devolve. Fica segurando. Ele espera.", proxima: "c5_03" },
+    c5_03: { quem: "eu", texto: "Isso não é namoro.", proxima: "c5_04" },
+    c5_04: { quem: "kaito", sprite: "kaito", texto: "Eu sei.", proxima: "c5_05" },
+    c5_05: { quem: "eu", texto: "Mas também não é nada.", proxima: "c5_06" },
+    c5_06: { tipo: "narracao", texto: "Ele olha para ela. O sorriso começa no canto da boca e vai devagar, devagar, até ocupar o rosto inteiro.", proxima: "c5_07" },
+    c5_07: { quem: "kaito", texto: "Eu também sei.", proxima: "c5_08" },
+    c5_08: { tipo: "narracao", texto: "Ela devolve o capacete. Os dedos se encostam. Ninguém tira.", proxima: "r_cam" },
 
-    // ▶ ESCOLHA 3 — O Ren no muro
-    c5_esc3: { escolhas: [
-      { texto: "A. Abrir o saquinho e dar um dos onigiris pra ele. “O tio disse que é pra quem não comeu.”", proxima: "c5_3a_1", pontos: {}, flags: ["Onigiri_Ren"] },
-      { texto: "B. Sentar no muro do lado dele. Sem falar nada.", proxima: "c5_3b_1", pontos: {}, flags: ["Sentou_muro_Ren"] },
-      { texto: "C. “Quem fez isso com você, Ren?”", proxima: "c5_3c_1", pontos: {}, flags: ["Quem_fez_Ren"] }
-    ]},
-    c5_3a_1: { tipo: "narracao", texto: "Ela abre o saquinho. Tira um onigiri. Estende para ele.", proxima: "c5_3a_2" },
-    c5_3a_2: { quem: "eu", texto: "O tio disse que é pra quem não comeu. Você tem cara de quem não comeu.", proxima: "c5_3a_3" },
-    c5_3a_3: { tipo: "narracao", texto: "Ele olha para o onigiri. Para a loja. Para ela. Ele não pega na hora. Ela continua com a mão estendida. Ele pega. Segura com as duas mãos, como quem segura uma coisa que pode quebrar.", proxima: "c5_3a_4" },
-    c5_3a_4: { quem: "ren", texto: "...Do tio dele.", proxima: "c5_3a_5" },
-    c5_3a_5: { quem: "eu", texto: "Do tio dele. Por causa de você. Come.", proxima: "c5_3a_6" },
-    c5_3a_6: { tipo: "narracao", texto: "Ele dá uma mordida. Do lado da boca que não está cortado. Mastiga devagar. E fica olhando para a loja enquanto come, sem falar nada, com uma cara que ela não sabe nomear.", proxima: "c5_28" },
-    c5_3b_1: { tipo: "narracao", texto: "Ela senta no muro baixo, do lado dele. A um braço de distância. Ele não se mexe. Os dois ficam olhando a loja, a cortininha, a calçada vazia, o sol baixando por trás das casas.", proxima: "c5_3b_2" },
-    c5_3b_2: { tipo: "narracao", texto: "Ninguém fala. Dez minutos. O tio aparece na janela uma vez, olha para o muro, vê os dois sentados. Não reconhece o menino. Acena para ela. Ela acena de volta. O Ren não acena. Mas abaixa a cabeça, pequeno, como quem cumprimenta.", proxima: "c5_28" },
-    c5_3c_1: { quem: "eu", texto: "Quem fez isso com você, Ren?", proxima: "c5_3c_2" },
-    c5_3c_2: { tipo: "narracao", texto: "Ele não responde. Ele tira a mão do bolso, devagar, e passa o polegar no canto da boca, em cima do corte, como quem confere se ainda está lá.", proxima: "c5_3c_3" },
-    c5_3c_3: { quem: "ren", texto: "Você pediu uma coisa. Eu escolhi fazer. Isso aqui é a parte da escolha que vem junto.", proxima: "c5_3c_4" },
-    c5_3c_4: { quem: "ren", texto: "Não pergunta mais. Por favor.", proxima: "c5_3c_5" },
-    c5_3c_5: { tipo: "narracao", texto: "“Por favor.” O Ren falando “por favor”. Ela fecha a boca. Não pergunta mais.", proxima: "c5_28" },
-
-    // (todas as opções continuam aqui)
-    c5_28: { tipo: "pensamento", texto: "Ele levou uma mão na cara por causa de uma loja de lámen que nem é dele. Do tio de um menino que ele odeia. Porque eu pedi.", proxima: "c5_29" },
-    c5_29: { tipo: "pensamento", texto: "E o Kaito ganhou do Taijo sem um arranhão. E ainda não sabe me dizer uma frase.", proxima: "c5_30" },
-    c5_30: { tipo: "pensamento", texto: "Não. Não compara. Eu falei que não ia comparar.", proxima: "c5_31" },
-    c5_31: { tipo: "narracao", texto: "O Ren levanta do muro. Bate a poeira. Olha para ela uma última vez.", proxima: "c5_32" },
-    c5_32: { quem: "ren", texto: "Não conta pra ele. Que fui eu.", proxima: "c5_33" },
-    c5_33: { quem: "eu", texto: "Por quê?", proxima: "c5_34" },
-    c5_34: { quem: "ren", texto: "Porque ele vai achar que eu quero alguma coisa em troca.", proxima: "c5_35" },
-    c5_35: { quem: "eu", texto: "E você quer?", proxima: "c5_36" },
-    c5_36: { tipo: "narracao", texto: "Ele fica parado. O sol está atrás dele, e ela não consegue ver direito a cara dele. Só o contorno.", proxima: "c5_37" },
-    c5_37: { quem: "ren", texto: "Eu queria que você.. Quer dizer, que aquele senhor sorrisse. Ele sorriu. Já tenho o que eu queria.", proxima: "c5_38" },
-    c5_38: { tipo: "narracao", texto: "E vai embora pela rua, com as mãos nos bolsos, sem olhar para trás. Ela fica parada na calçada, com o saquinho de onigiri na mão, olhando ele ir até virar a esquina.", proxima: "c5_39" },
-    c5_39: { tipo: "pensamento", texto: "Eu não sei se ele mentiu. Eu não sei se é só isso que ele quer. Mas o tio sorriu. Isso é verdade. Isso eu vi.", proxima: "r_cam" },
-
-    /* =================== ROTA — SÁBADO À NOITE =================== */
+    /* =================== ROTA — TERÇA À NOITE =================== */
     r_cam: { caminhos: [
       { flag: "Rota_Kaito", proxima: "rk_01" },
       { flag: "Rota_Takeo", proxima: "rt_01" },
@@ -236,92 +244,107 @@ Roteiro.registrar("capitulo48", {
       { flag: "Rota_Victor", proxima: "rv_01" }
     ], proxima: "rk_01" },
 
-    // ---------- Rota Kaito ----------
-    rk_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Sábado, 22h", sprite: null, texto: "Dez da noite. O celular vibra. Ela olha. O nome dele. Depois de dois dias sem nada.", proxima: "rk_02" },
-    rk_02: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Eu sei que você falou pra eu só falar quando decidir. Isso não é falar. Isso é avisar.", proxima: "rk_03" },
-    rk_03: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Hoje eu vi você fazendo curativo neles e eu entendi que não dá mais pra ficar parado sem saber o que fazer.", proxima: "rk_04" },
-    rk_04: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Amanhã. Domingo. Sete da noite. No hall. Eu vou com a resposta inteira. Se você não descer, eu entendo.", proxima: "rk_esc" },
+    // ---------- Rota Kaito: o beijo ----------
+    rk_01: { tipo: "narracao", cenario: "frente-casa-sn-tarde", transicao: "tempo", legenda: "Terça, 17h02", sprite: "kaito", texto: "Ela vira para entrar no prédio. Dá dois passos. E para. Fica de costas para ele, com a mão na porta.", proxima: "rk_02" },
+    rk_02: { tipo: "pensamento", texto: "A gente é especialista em quase. Um sino. Um timer de forno. O Ryuji. Um tio com uma cabeça de alho.", proxima: "rk_03" },
+    rk_03: { tipo: "pensamento", texto: "Agora não tem sino nenhum.", proxima: "rk_esc" },
     rk_esc: { escolhas: [
-      { texto: "A. Responder: “Eu desço.”", proxima: "rk_a1", pontos: { kaito: 3 }, flags: ["Desce_domingo"] },
-      { texto: "B. Responder: “Traz a resposta. Eu decido se desço.”", proxima: "rk_b1", pontos: { kaito: 2 }, flags: ["Decide_se_desce"] },
-      { texto: "C. Não responder. Ele disse que é aviso. Aviso não precisa de resposta.", proxima: "rk_c1", pontos: { kaito: 1 }, flags: ["Aviso_sem_resposta"] }
+      { texto: "A. Voltar. Os dois passos. E beijar ele.", proxima: "rk_a1", pontos: { kaito: 5 }, flags: ["Beijo_terca"] },
+      { texto: "B. Chamar ele: “Kaito.” E esperar ele vir.", proxima: "rk_b1", pontos: { kaito: 5 }, flags: ["Chamou_Kaito"] },
+      { texto: "C. Entrar. Hoje foi o suficiente. O quase é bom também.", proxima: "rk_c1", pontos: { kaito: 2 }, flags: ["Guardou_quase"] }
     ]},
-    rk_a1: { quem: "mensagem", rotulo: "Mensagem — SN", texto: "Eu desço.", proxima: "rk_a2" },
-    rk_a2: { tipo: "narracao", texto: "Lido na hora. Ele não responde. Mas ela vê o “digitando” aparecer e sumir cinco vezes, como quem escreve uma coisa enorme e apaga tudo para não estragar.", proxima: "r_fim" },
-    rk_b1: { quem: "mensagem", rotulo: "Mensagem — SN", texto: "Traz a resposta. Eu decido se desço.", proxima: "rk_b2" },
-    rk_b2: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Justo.", proxima: "r_fim" },
-    rk_c1: { tipo: "narracao", texto: "Ela não responde. Deixa lido. Aviso não precisa de resposta. Mas ela fica olhando para a palavra “domingo” até a tela apagar sozinha.", proxima: "r_fim" },
+    rk_a1: { tipo: "narracao", texto: "Ela volta. Os dois passos. Ele ainda está em pé do lado da moto, com o capacete na mão, olhando para ela. Ela não fala nada. Ela segura a gola da camisa dele, fica na ponta do pé, e beija ele.", proxima: "rk_k1" },
+    rk_b1: { quem: "eu", texto: "Kaito.", proxima: "rk_b2" },
+    rk_b2: { tipo: "narracao", texto: "Ela não vira. Ela ouve o capacete sendo colocado em cima do banco da moto. Os passos dele. Três. Ele para atrás dela. Ela vira. E ele já está ali, perto, com a mesma cara da cozinha. Ele não pede. Ela não espera ele pedir.", proxima: "rk_k1" },
+    rk_k1: { tipo: "narracao", texto: "Não é como no jardim da Reina. No jardim, foi um susto bom, com a música lá dentro e o coração na boca. Esse não tem susto. Esse é devagar. É de quem esperou duas semanas inteiras, com parede vazia, chuva e capacete na cabeça errada, e agora não tem pressa nenhuma.", proxima: "rk_k2" },
+    rk_k2: { tipo: "narracao", texto: "A mão dele vem para o rosto dela. Os dedos atrás da orelha, o polegar na bochecha. A outra mão na cintura, segurando de leve, como quem segura uma coisa que pode sair voando. Ela sobe as mãos da gola para a nuca dele, para o cabelo metade arrumado, e bagunça a outra metade.", proxima: "rk_k3" },
+    rk_k3: { tipo: "narracao", texto: "Ele tem gosto de caldo e cebolinha. Ela ri dentro do beijo. Ele sente ela rir e sorri também, e os dois ficam se beijando e sorrindo ao mesmo tempo, o que não dá muito certo, e ninguém se importa.", proxima: "rk_k4" },
+    rk_k4: { tipo: "narracao", texto: "A força não sobe. Nenhuma. As mãos dela estão no cabelo dele e não apertam, não quebram, não machucam. Só ficam. Ela percebe isso no meio do beijo e quase chora.", proxima: "rk_k5" },
+    rk_k5: { tipo: "narracao", texto: "Quando eles se separam, ninguém se separa muito. A testa dele fica encostada na dela. Os dois respirando rápido. A moto atrás dele. A porta do prédio atrás dela. O porteiro, pelo vidro da portaria, lendo o jornal de cabeça para baixo.", proxima: "rk_k6" },
+    rk_k6: { quem: "kaito", texto: "...Isso não é namoro.", proxima: "rk_k7" },
+    rk_k7: { tipo: "narracao", texto: "Ele fala com a voz rouca, sem abrir os olhos, ainda com a testa na dela. Como quem repete uma regra para não esquecer.", proxima: "rk_k8" },
+    rk_k8: { quem: "eu", texto: "Não é.", proxima: "rk_k9" },
+    rk_k9: { quem: "kaito", texto: "Eu vou escrever na lista. Item oito. Beijar a SN na frente do prédio não é namoro.", proxima: "rk_k10" },
+    rk_k10: { tipo: "narracao", texto: "Ela ri. Alto. Ele abre os olhos e fica olhando ela rir, de muito perto, como quem olha a melhor coisa que já viu.", proxima: "rk_k11" },
+    rk_k11: { quem: "eu", texto: "Item nove. Não falar isso pro Ryuji.", proxima: "rk_k12" },
+    rk_k12: { quem: "kaito", texto: "O Ryuji vai saber. O Ryuji sempre sabe. Ele vai saber pela minha cara amanhã.", proxima: "rk_k13" },
+    rk_k13: { tipo: "narracao", texto: "Ela entra no prédio. Sobe a escada. No primeiro andar, ela para na janela do corredor e olha para baixo. Ele ainda está lá, do lado da moto, sem capacete, com a mão na boca, olhando para a porta, parado. Ele fica ali cinco minutos. Ela fica olhando os cinco minutos.", proxima: "r_fim" },
+    rk_c1: { tipo: "narracao", texto: "Ela entra. Sobe a escada sorrindo. No primeiro andar, ela olha pela janela do corredor. Ele está do lado da moto, olhando para a porta, com a mão no peito. Ela guarda o quase. Ele também guarda. Os dois sabem que não vai ser quase por muito tempo.", proxima: "r_fim" },
 
     // ---------- Rota Takeo ----------
-    rt_01: { tipo: "narracao", cenario: "casa-takeo", transicao: "tempo", legenda: "Sábado, 18h30", sprite: "takeo", texto: "Às seis e meia, ela passa no quintal do Takeo. O caquizeiro, o galho, a corda nova enrolada no chão. A avó dele na janela, fingindo que não está olhando. O Takeo esperando com a ponta da corda na mão.", proxima: "rt_02" },
-    rt_02: { quem: "takeo", texto: "Eu ainda estou bravo com o Blake. Mas eu fico menos bravo se a gente fizer o nó agora. Segura aqui.", proxima: "rt_esc" },
+    rt_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Terça, 20h", sprite: null, texto: "Às oito, o Takeo liga. Ela atende.", proxima: "rt_02" },
+    rt_02: { quem: "takeo", texto: "O Ryuji mandou no grupo que viu você e o Kaito na loja do tio. Pela janela. Ele estava passando. Por acaso. Ele disse que tinha muito vapor.", proxima: "rt_03" },
+    rt_03: { quem: "takeo", texto: "Eu não liguei pra perguntar. Eu liguei pra dizer que a cadeira do Ren continua vazia e eu fiquei pensando nisso a tarde inteira. E que eu não sei com quem falar disso. Só com você.", proxima: "rt_esc" },
     rt_esc: { escolhas: [
-      { texto: "A. Segurar a corda com cuidado enquanto ele faz o nó com o braço novo.", proxima: "rt_a1", pontos: { takeo: 4 }, flags: ["No_feito"] },
-      { texto: "B. “Takeo. Promete que não vai brigar com o Taijo quando o braço sarar.”", proxima: "rt_b1", pontos: { takeo: 3 }, flags: ["Promete_nao_brigar"] },
-      { texto: "C. Sentar no balanço primeiro, quando o nó ficar pronto.", proxima: "rt_c1", pontos: { takeo: 3 }, flags: ["Primeira_balanco"] }
+      { texto: "A. “Eu também fiquei pensando, Takeo.”", proxima: "rt_a1", pontos: { takeo: 4 }, flags: ["Pensou_Ren_Takeo"] },
+      { texto: "B. “Por que você se importa com o Ren?”", proxima: "rt_b1", pontos: { takeo: 3 }, flags: ["Importa_Ren"] },
+      { texto: "C. “Amanhã, se ele não vier, a gente pergunta pra professora. Juntos.”", proxima: "rt_c1", pontos: { takeo: 3 }, flags: ["Pergunta_juntos"] }
     ]},
-    rt_a1: { tipo: "narracao", texto: "Ela segura a corda. Ele dá o nó com o braço de frango, devagar, com a língua para fora de concentração. Fica reto. Ele puxa duas vezes. Aguenta. Ele olha para ela como quem acabou de construir uma ponte.", proxima: "rt_a2" },
-    rt_a2: { quem: "takeo", texto: "Reto. Viu? Com você segurando, fica reto.", proxima: "r_fim" },
-    rt_b1: { quem: "eu", texto: "Takeo. Promete que não vai brigar com o Taijo quando o braço sarar.", proxima: "rt_b2" },
-    rt_b2: { tipo: "narracao", texto: "Ele para com a corda na mão. Fica quieto. Olha para a janela, onde a avó finge que não está olhando.", proxima: "rt_b3" },
-    rt_b3: { quem: "takeo", texto: "Eu prometo tentar. É a promessa mais honesta que eu sei fazer. Eu sou da gangue. Mas eu sou neto dela primeiro.", proxima: "r_fim" },
-    rt_c1: { tipo: "narracao", texto: "Quando o nó fica pronto, ela senta no balanço primeiro. O galho range. Aguenta. O Takeo empurra devagar, com o braço bom. A avó, na janela, para de fingir e aplaude.", proxima: "r_fim" },
+    rt_a1: { quem: "eu", texto: "Eu também fiquei pensando, Takeo.", proxima: "rt_a2" },
+    rt_a2: { quem: "takeo", texto: "Então a gente pensa junto. É menos pesado pensando junto.", proxima: "r_fim" },
+    rt_b1: { quem: "eu", texto: "Por que você se importa com o Ren?", proxima: "rt_b2" },
+    rt_b2: { quem: "takeo", texto: "Eu não sei se eu me importo. Eu só sei como é ter uma cadeira vazia e ninguém perguntar. Ninguém perguntou por mim quando eu sumi. Só você, depois.", proxima: "r_fim" },
+    rt_c1: { quem: "eu", texto: "Amanhã, se ele não vier, a gente pergunta pra professora. Juntos.", proxima: "rt_c2" },
+    rt_c2: { quem: "takeo", texto: "Juntos. Seis e quarenta. Eu passo aí. Mesmo se tiver sidecar.", proxima: "r_fim" },
 
     // ---------- Rota Blake ----------
-    rb_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Sábado, 21h", sprite: null, texto: "Às nove, uma mensagem do Blake. Uma foto da mão dele, com a faixa que ela enrolou. Ainda inteira.", proxima: "rb_02" },
-    rb_02: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "Eu não vou tirar até amanhã. A minha mãe quis trocar. Eu não deixei.", proxima: "rb_03" },
-    rb_03: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "Hoje eu me gabei. Na lan. Eu nunca me gabo. Eu acho que eu queria que você ouvisse. Isso é ridículo. Eu sei.", proxima: "rb_esc" },
+    rb_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Terça, 21h", sprite: null, texto: "Às nove, uma mensagem do Blake.", proxima: "rb_02" },
+    rb_02: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "Eu passei na loja do tio às seis. Ele estava cantando. Ele me deu lámen de graça e disse “hoje é dia de festa”. Eu não perguntei por quê. Eu acho que eu sei.", proxima: "rb_03" },
+    rb_03: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "Eu falei hoje que era bom ver você rindo. Eu queria falar mais coisa. Eu não sei falar mais coisa.", proxima: "rb_esc" },
     rb_esc: { escolhas: [
-      { texto: "A. “Não é ridículo. Mas eu preferia você sem arranhão.”", proxima: "rb_a1", pontos: { blake: 4 }, flags: ["Sem_arranhao_Blake"] },
-      { texto: "B. “Eu ouvi. O grandão sentou no chão.”", proxima: "rb_b1", pontos: { blake: 3 }, flags: ["Grandao_sentou"] },
-      { texto: "C. “Blake. O canivete. Me promete que da próxima vez você não segura o pulso. Você corre.”", proxima: "rb_c1", pontos: { blake: 3 }, flags: ["Corre_Blake"] }
+      { texto: "A. “Você não precisa falar mais nada, Blake.”", proxima: "rb_a1", pontos: { blake: 3 }, flags: ["Nao_precisa_Blake"] },
+      { texto: "B. “Tenta. Eu escuto.”", proxima: "rb_b1", pontos: { blake: 4 }, flags: ["Tenta_Blake"] },
+      { texto: "C. “O sanduíche de hoje estava melhor que o de ontem.”", proxima: "rb_c1", pontos: { blake: 2 }, flags: ["Sanduiche_melhor"] }
     ]},
-    rb_a1: { quem: "mensagem", rotulo: "Mensagem — SN", texto: "Não é ridículo. Mas eu preferia você sem arranhão.", proxima: "rb_a2" },
-    rb_a2: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "Eu também preferia. Mas aí você não ia ter enrolado a faixa.", proxima: "r_fim" },
-    rb_b1: { quem: "mensagem", rotulo: "Mensagem — SN", texto: "Eu ouvi. O grandão sentou no chão.", proxima: "rb_b2" },
-    rb_b2: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "E ficou sentado. Eu vou lembrar disso por muito tempo. Mais do que da faixa. Não. Menos do que da faixa.", proxima: "r_fim" },
-    rb_c1: { quem: "mensagem", rotulo: "Mensagem — SN", texto: "Blake. O canivete. Me promete que da próxima vez você não segura o pulso. Você corre.", proxima: "rb_c2" },
-    rb_c2: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "Eu não sei correr deixando eles pra trás. Mas eu prometo olhar antes. Se for faca de verdade, eu olho antes.", proxima: "r_fim" },
+    rb_a1: { quem: "mensagem", rotulo: "Mensagem — SN", texto: "Você não precisa falar mais nada, Blake.", proxima: "rb_a2" },
+    rb_a2: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "Tá. Então eu vou continuar trazendo sanduíche. É o que eu sei falar.", proxima: "r_fim" },
+    rb_b1: { quem: "mensagem", rotulo: "Mensagem — SN", texto: "Tenta. Eu escuto.", proxima: "rb_b2" },
+    rb_b2: { tipo: "narracao", texto: "Digitando. Para. Digitando. Para. Dez minutos.", proxima: "rb_b3" },
+    rb_b3: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "Quando você ri, o pátio fica mais leve. Pronto. Foi isso. Eu vou dormir.", proxima: "r_fim" },
+    rb_c1: { quem: "mensagem", rotulo: "Mensagem — SN", texto: "O sanduíche de hoje estava melhor que o de ontem.", proxima: "rb_c2" },
+    rb_c2: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "Eu coloquei queijo. É o segredo. Não conta pro Ryuji.", proxima: "r_fim" },
 
     // ---------- Rota Ryuji ----------
-    rr_01: { tipo: "narracao", cenario: "frente-casa-sn-noite", transicao: "tempo", legenda: "Sábado, 20h", sprite: "ryuji", texto: "Às oito, a Relâmpago buzina lá embaixo. Ela desce. O Ryuji está no degrau do hall, em cima da fita preta, com o curativo de dinossauro de volta no nariz, por cima do normal.", proxima: "rr_02" },
-    rr_02: { quem: "ryuji", texto: "Eu vim mostrar que o galo diminuiu! Olha! Era uma ameixa, agora é uma uva! Amanhã é uma ervilha! É ciência!", proxima: "rr_esc" },
+    rr_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Terça, 20h30", sprite: null, texto: "Às oito e meia, o Ryuji manda uma mensagem. Só uma. Sem exclamação nenhuma.", proxima: "rr_02" },
+    rr_02: { quem: "mensagem", rotulo: "Mensagem — Ryuji", texto: "Eu passei na frente da loja do tio hoje. Tinha muito vapor na janela. Eu fui embora antes de ver o que tinha atrás do vapor.", proxima: "rr_03" },
+    rr_03: { quem: "mensagem", rotulo: "Mensagem — Ryuji", texto: "O esquisito. Eu descobri o que é. É que eu fico feliz por você e triste por mim ao mesmo tempo. Pronto. Falei. Eu não ia falar hoje, mas falei. Desculpa.", proxima: "rr_esc" },
     rr_esc: { escolhas: [
-      { texto: "A. Sentar do lado dele e conferir o galo de verdade, com cuidado.", proxima: "rr_a1", pontos: { ryuji: 3 }, flags: ["Conferiu_galo"] },
-      { texto: "B. “Ryuji. Você ficou com medo ontem?”", proxima: "rr_b1", pontos: { ryuji: 4 }, flags: ["Medo_Ryuji"] },
-      { texto: "C. Dar o último onigiri do tio pra ele.", proxima: "rr_c1", pontos: { ryuji: 3 }, flags: ["Onigiri_Ryuji"] }
+      { texto: "A. “Ryuji. Obrigada por falar.”", proxima: "rr_a1", pontos: { ryuji: 4 }, flags: ["Obrigada_falar_Ryuji"] },
+      { texto: "B. Ligar pra ele.", proxima: "rr_b1", pontos: { ryuji: 4 }, flags: ["Ligou_Ryuji_51"] },
+      { texto: "C. “Não pede desculpa por sentir coisa, Ryuji.”", proxima: "rr_c1", pontos: { ryuji: 3 }, flags: ["Sem_desculpa_Ryuji"] }
     ]},
-    rr_a1: { tipo: "narracao", texto: "Ela senta do lado dele e segura o rosto dele com as duas mãos, devagar, virando para a luz do hall. O galo está menor. Ele fica parado, sem falar nada, com os olhos arregalados, o rosto entre as mãos dela. O Ryuji sem falar nada pela terceira vez na semana.", proxima: "r_fim" },
-    rr_b1: { quem: "eu", texto: "Ryuji. Você ficou com medo ontem?", proxima: "rr_b2" },
-    rr_b2: { tipo: "narracao", texto: "Ele para de sorrir. Olha para o chão do hall. Mexe no curativo.", proxima: "rr_b3" },
-    rr_b3: { quem: "ryuji", texto: "Muito. Eu fiquei no chão porque eu tive medo de levantar. Não foi estratégia. Eu menti na lan. Desculpa. Você é a primeira pessoa que eu conto.", proxima: "r_fim" },
-    rr_c1: { tipo: "narracao", texto: "Ela tira o último onigiri do saquinho do tio e dá para ele. Ele come em três mordidas, de olho fechado, como quem come o melhor prato do mundo, e depois fala, de boca cheia: “isso é do tio do Kaito, eu conheço esse arroz”. Ela não fala mais nada.", proxima: "r_fim" },
+    rr_a1: { quem: "mensagem", rotulo: "Mensagem — SN", texto: "Ryuji. Obrigada por falar.", proxima: "rr_a2" },
+    rr_a2: { quem: "mensagem", rotulo: "Mensagem — Ryuji", texto: "De nada!! Eu voltei a usar exclamação! Isso quer dizer que eu estou bem! Eu vou ficar bem! Boa noite!!", proxima: "r_fim" },
+    rr_b1: { tipo: "narracao", texto: "Ela liga. Ele atende no primeiro toque. Não fala nada. Ela também não. Os dois ficam um minuto inteiro em silêncio no telefone. Depois ele fala, baixinho: “Eu vou ficar bem. Só me deixa ficar esquisito uns dias.” Ela deixa.", proxima: "r_fim" },
+    rr_c1: { quem: "mensagem", rotulo: "Mensagem — SN", texto: "Não pede desculpa por sentir coisa, Ryuji.", proxima: "rr_c2" },
+    rr_c2: { quem: "mensagem", rotulo: "Mensagem — Ryuji", texto: "Tá. Eu não peço. Eu só sinto. Amanhã eu levo coxinha. Coxinha cura tudo. Até isso.", proxima: "r_fim" },
 
     // ---------- Rota Victor ----------
-    rv_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Sábado, 21h", sprite: null, texto: "Às nove, o Victor liga. Ela atende. Ele não fala do pato.", proxima: "rv_02" },
-    rv_02: { quem: "victor", texto: "O corte na sobrancelha. Eu não ganhei escorregando. Um deles ia acertar o Ryuji por trás, com um cano. Eu entrei na frente. Eu não contei na lan porque ia parecer que eu estava me exibindo. Eu estava me exibindo com o pato pra não ter que contar isso.", proxima: "rv_esc" },
+    rv_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Terça, 21h", sprite: null, texto: "Às nove, o Victor manda um áudio. Quarenta segundos. Ela aperta o play. É ele cantando. Muito mal. Uma música inventada sobre um homem que penteia metade do cabelo.", proxima: "rv_02" },
+    rv_02: { quem: "mensagem", rotulo: "Mensagem — Victor", texto: "É uma homenagem ao líder. Eu vou cantar amanhã no pátio. Ou não. Depende de quanto você me paga pra não cantar.", proxima: "rv_03" },
+    rv_03: { quem: "mensagem", rotulo: "Mensagem — Victor", texto: "Hoje você encostou a cabeça no ombro dele no banco. Eu estava do lado. Foi bonito. Eu achei bonito de verdade. Eu estou falando sério. Eu sou capaz de falar sério duas vezes por semana.", proxima: "rv_esc" },
     rv_esc: { escolhas: [
-      { texto: "A. “Você entrou na frente de um cano, Victor?”", proxima: "rv_a1", pontos: { victor: 3 }, flags: ["Cano_Victor"] },
-      { texto: "B. “Você é bem mais corajoso do que finge ser.”", proxima: "rv_b1", pontos: { victor: 4 }, flags: ["Corajoso_Victor"] },
-      { texto: "C. “Amanhã eu vou ver sua mãe. Ela vai brigar com você por causa da sobrancelha.”", proxima: "rv_c1", pontos: { victor: 3 }, flags: ["Domingo_mae_Victor"] }
+      { texto: "A. “Obrigada, Victor. Por achar bonito.”", proxima: "rv_a1", pontos: { victor: 3 }, flags: ["Achou_bonito"] },
+      { texto: "B. “E você? Está bem?”", proxima: "rv_b1", pontos: { victor: 4 }, flags: ["Esta_bem_Victor"] },
+      { texto: "C. “Eu pago dois bolinhos pra você não cantar.”", proxima: "rv_c1", pontos: { victor: 3 }, flags: ["Dois_bolinhos"] }
     ]},
-    rv_a1: { quem: "eu", texto: "Você entrou na frente de um cano, Victor?", proxima: "rv_a2" },
-    rv_a2: { quem: "victor", texto: "Pegou de raspão. O Ryuji nem viu. Não conta pra ele. Ele ia chorar e me abraçar e eu não sei lidar com abraço do Ryuji, ele aperta demais.", proxima: "r_fim" },
-    rv_b1: { quem: "eu", texto: "Você é bem mais corajoso do que finge ser.", proxima: "rv_b2" },
-    rv_b2: { tipo: "narracao", texto: "Silêncio do outro lado. Muito silêncio. Depois uma risada pequena, sem graça.", proxima: "rv_b3" },
-    rv_b3: { quem: "victor", texto: "Não espalha. Eu tenho uma reputação de bobo pra manter.", proxima: "r_fim" },
-    rv_c1: { quem: "eu", texto: "Amanhã eu vou ver sua mãe. Ela vai brigar com você por causa da sobrancelha.", proxima: "rv_c2" },
-    rv_c2: { quem: "victor", texto: "Ela já brigou. Duas vezes. Depois fez sopa. Ela sempre briga e depois faz sopa. Amanhã ela vai brigar de novo, só pra você ver. Ela gosta de plateia.", proxima: "r_fim" },
+    rv_a1: { quem: "mensagem", rotulo: "Mensagem — SN", texto: "Obrigada, Victor. Por achar bonito.", proxima: "rv_a2" },
+    rv_a2: { quem: "mensagem", rotulo: "Mensagem — Victor", texto: "De nada. Agora eu vou voltar a ser bobo. Ser sério cansa. Boa noite, padroeira.", proxima: "r_fim" },
+    rv_b1: { quem: "mensagem", rotulo: "Mensagem — SN", texto: "E você? Está bem?", proxima: "rv_b2" },
+    rv_b2: { tipo: "narracao", texto: "Digitando. Para. Digitando. Para. Cinco minutos.", proxima: "rv_b3" },
+    rv_b3: { quem: "mensagem", rotulo: "Mensagem — Victor", texto: "Eu estou. Do jeito que o Caramelo fica quando alguém pega a bolinha dele e joga pra outro cachorro. Mas abanando o rabo. Sempre abanando.", proxima: "r_fim" },
+    rv_c1: { quem: "mensagem", rotulo: "Mensagem — SN", texto: "Eu pago dois bolinhos pra você não cantar.", proxima: "rv_c2" },
+    rv_c2: { quem: "mensagem", rotulo: "Mensagem — Victor", texto: "Fechado. Mas os bolinhos são da minha mãe. Então você me paga com os bolinhos que ela fez pra você. É o crime perfeito.", proxima: "r_fim" },
 
     /* =================== FIM =================== */
     // (todas as rotas continuam aqui)
-    r_fim: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Sábado, 23h30", sprite: null, texto: "Onze e meia. Ela está deitada. Na mesinha, o livro do Ren, ainda inteiro. O saquinho vazio do tio do Kaito.", proxima: "f_02" },
-    f_02: { tipo: "pensamento", texto: "Hoje três meninos chegaram arranhados, rindo de uma briga que podia ter tido faca. E o líder deles chegou inteiro, sem um arranhão, sem uma palavra pra mim.", proxima: "f_03" },
-    f_03: { tipo: "pensamento", texto: "E um outro menino, um que eu odiava, levou uma mão na cara pra uma calçada ficar vazia. E pediu pra eu não contar.", proxima: "f_04" },
-    f_04: { tipo: "pensamento", texto: "O tio sorriu com o rosto inteiro. A senhora do três voltou duas vezes. O Juninho desviou da parede.", proxima: "f_05" },
-    f_05: { tipo: "pensamento", texto: "Hoje não quebrei quase nada. Um frasco de antisséptico. Na testa do Victor. Ele pediu mais.", proxima: "f_06" },
-    f_06: { tipo: "narracao", texto: "Ela vira de lado. Olha a mão aberta no travesseiro. E pensa na marca vermelha na bochecha do Ren, do formato de outra mão, maior que a dela.", proxima: "f_07" },
-    f_07: { tipo: "pensamento", texto: "“Custou um pouco.” Eu não sei quanto é um pouco, pra ele. Eu tenho medo de que um pouco, pra ele, seja muito.", proxima: "ep_fim" },
+    r_fim: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Terça, 23h", sprite: null, texto: "Onze da noite. Ela está deitada com o livro do Ren aberto em cima do peito. Página vinte. Ela não está lendo.", proxima: "f_02" },
+    f_02: { tipo: "pensamento", texto: "Hoje eu não fui durona. Eu ri, eu encostei a cabeça no ombro dele, eu segurei a camisa dele na cozinha. E nada quebrou.", proxima: "f_03" },
+    f_03: { tipo: "pensamento", texto: "Não é namoro. Mas também não é nada. Ele sabe. Eu sei.", proxima: "f_04" },
+    f_04: { tipo: "pensamento", texto: "E a Serena olhou pra mim sem máscara hoje. Fria. Fazendo conta. Ela não vai chorar mais. Ela vai fazer outra coisa.", proxima: "f_05" },
+    f_05: { tipo: "pensamento", texto: "E a carteira do Ren ficou vazia o dia inteiro.", proxima: "f_06" },
+    f_06: { tipo: "narracao", texto: "Ela vira a página. Vinte e um. O homem do farol, numa noite de tempestade, acende a luz e espera. Nenhum barco aparece. Ele deixa a luz acesa mesmo assim, até de manhã.", proxima: "f_07" },
+    f_07: { tipo: "pensamento", texto: "Amanhã ele volta. Ele tem que voltar. Eu ainda não cheguei na página cinquenta.", proxima: "ep_fim" },
 
     // Fim do Capítulo 48 (crie a entrada "capitulo48" em dados/capitulos.js).
     ep_fim: { fim: "capitulo48" }
@@ -330,30 +353,30 @@ Roteiro.registrar("capitulo48", {
 
 /*
  * GANCHOS PARA O CAPÍTULO 49 (anotações do roteiro)
- *  • SÁBADO NA LAN: a SN treinou Pipoca, Dentinho e Juninho (venceram a primeira da vida; "estamos quites").
- *  • A GANGUE DO TAIJO entrou no território na sexta à noite (posto da avenida). Seis contra quatro. A GANGUE DO KAITO GANHOU.
- *    BLAKE (arranhão na bochecha, nós dos dedos abertos — derrubou "o grandão do Taijo", segurou o pulso do canivete antes de abrir)
- *    e VICTOR (corte na sobrancelha, cotovelo ralado — "o Taijo corre igual pato") SE GABARAM. RYUJI: curativo de dinossauro no
- *    nariz e galo (a porta da Relâmpago). "Primeira vez que a gente ganhou do Taijo em dois anos."
- *    TAKEO não foi: o Kaito decidiu por causa do braço. Takeo bravo ("fala pra eles que eu estou bravo").
- *  • O KAITO BRIGOU E DERRUBOU O TAIJO (o Taijo não acertou um soco; "um só"). SEM NENHUM ARRANHÃO. Ryuji: "brigou com raiva,
- *    como quem bate em outra coisa". Na lan: "Para de contar, Victor." Ele respeitou o ultimato: não falou com ela.
- *    Foi ele que não deixou o Takeo ir. Pipoca: "Ele é o seu namorado?" / "Ele ainda está decidindo o que ele é."
- *  • A SN NÃO ACHOU BONITO: "três idiotas" / "tinha faca?" / curativos. O frasco de antisséptico espirrou na testa do Victor.
- *  • A LOJA DE LÁMEN: calçada vazia pela primeira vez. O tio sorrindo com o rosto inteiro, caldo dobrado, mais clientes.
- *    O REN no muro da casa abandonada em frente: canto da boca cortado + marca de mão aberta na bochecha. "Custou um pouco."
- *    "Valeu. Olha." / "Ele sorri desse jeito? Eu nunca tinha visto." / "Não conta pra ele. Que fui eu." /
- *    "Eu queria que aquele senhor sorrisse. Ele sorriu. Já tenho o que eu queria." (Onigiri do tio pro Ren, se escolhido.)
- *  • ROTA KAITO: "Amanhã. Domingo. Sete da noite. No hall. Eu vou com a resposta inteira."
- *  • Rotas: Takeo (o nó reto; "sou da gangue, mas sou neto dela primeiro"); Blake (não tira a faixa; "eu me gabei pra você
- *    ouvir"); Ryuji (confessa o medo); Victor (o corte foi entrando na frente de um cano pelo Ryuji). Domingo: mãe do Victor.
+ *  • A SN SOLTOU: "Você penteou o cabelo." / "Você pode parar de perguntar" / mão dele na fivela / ela fechou a fivela dele.
+ *    Os dois braços na cintura dele na garupa; a mão dele em cima das dela em todos os sinais.
+ *    Ela convidou: "Me leva na loja do seu tio? Pra comer lámen. Não inventa."
+ *  • REINA + AVÓ: a vizinha da Serena ouviu tudo. O Kaito NÃO gritou. Quem gritou foi a Serena, com a mãe, depois.
+ *    A mãe da Serena pediu desculpa pra vizinha pelo barulho DA SERENA. (Mio espalhou, se escolhido.)
+ *  • INTERVALO: joelho com joelho no banco; a cabeça dela no ombro dele ("você é um ótimo ombro quando fica parado").
+ *    "ELE PENTEOU!" (Ryuji). A SERENA SEM MÁSCARA: fria, parada, "fazendo conta". As amigas menos coladas nela.
+ *  • A LOJA DE LÁMEN: o tio "foi comprar alho" (com uma réstia pendurada) e virou a placa pra FECHADO. A cozinha de "uma pessoa
+ *    e meia". Mexer o caldo juntos, a mão dele por cima, o vapor. "Você está tremendo." / "É o vapor." / "O vapor é quente." /
+ *    "Então não é o vapor." QUASE-BEIJO. O tio voltou fazendo barulho de propósito, com UMA cabeça de alho.
+ *    A FORÇA NÃO SUBIU: não é raiva que sobe, é outra coisa.
+ *  • "Isso não é namoro." / "Eu sei." / "Mas também não é nada." / "Eu também sei."
+ *  • ROTA KAITO: O BEIJO na frente do prédio (devagar, gosto de caldo e cebolinha, sorrindo, as mãos dela no cabelo dele sem
+ *    apertar nada). "Item oito. Beijar a SN na frente do prédio não é namoro." "Item nove. Não falar isso pro Ryuji."
+ *  • O REN FALTOU. O Takeo percebeu: "ele não faltou nenhum dia esse ano". Livro do farol: página 21.
+ *  • ROTA RYUJI: ele contou o "esquisito": "feliz por você e triste por mim ao mesmo tempo".
+ *  • Rota Takeo: a cadeira vazia do Ren; "amanhã, se ele não vier, a gente pergunta pra professora".
  *
  * ESCOLHAS DO CAPÍTULO
- *  1 Os arranhões · 2 O Kaito na lan · 3 O Ren no muro · Rota (1 por rota)
+ *  1 A fivela · 2 A verdade da avó · 3 Na cozinha · Rota (1 por rota)
  *
  * FLAGS NOVAS
- *  Tres_idiotas · Tinha_faca · Galo_Ryuji · Ignorou_lan · Pensa_rapido · Termina_voce
- *  Onigiri_Ren · Sentou_muro_Ren · Quem_fez_Ren · Desce_domingo · Decide_se_desce · Aviso_sem_resposta
- *  No_feito · Promete_nao_brigar · Primeira_balanco · Sem_arranhao_Blake · Grandao_sentou · Corre_Blake
- *  Conferiu_galo · Medo_Ryuji · Onigiri_Ryuji · Cano_Victor · Corajoso_Victor · Domingo_mae_Victor
+ *  Para_de_perguntar · Mao_na_fivela · Fechou_a_dele · Espalha_Mio · Ja_sabe · Mascara_cai
+ *  Nao_pede · Puxou_jaqueta · Testa_na_testa · Beijo_terca · Chamou_Kaito · Guardou_quase
+ *  Pensou_Ren_Takeo · Importa_Ren · Pergunta_juntos · Nao_precisa_Blake · Tenta_Blake · Sanduiche_melhor
+ *  Obrigada_falar_Ryuji · Ligou_Ryuji_51 · Sem_desculpa_Ryuji · Achou_bonito · Esta_bem_Victor · Dois_bolinhos
  */

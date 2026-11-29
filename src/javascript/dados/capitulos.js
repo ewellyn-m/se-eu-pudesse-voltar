@@ -397,117 +397,90 @@ const Capitulos = [
   {
     id: "capitulo42",
     numero: 42,
-    titulo: "Capacete vermelho",
+    titulo: "Cinco dias",
     subtitulo: "",
     pagina: "src/html/capitulo42.html",
     capa: "src/imagens/cenarios/portao-escola.png",
-    descricao: "Uma palavra no celular, uma fivela que ninguém fecha e o capacete vermelho na cabeça errada."
+    descricao: "Uma fivela que ninguém fecha, um capacete na cabeça errada, uma parede rachada e um “posso?”."
   },
   {
     id: "capitulo43",
     numero: 43,
-    titulo: "A pé",
+    titulo: "Feira de talentos",
     subtitulo: "",
     pagina: "src/html/capitulo43.html",
-    capa: "src/imagens/cenarios/rua.png",
-    descricao: "Uma placa descoberta, um hall vazio às sete e vinte minutos a pé. E as mãos que não obedecem mais."
+    capa: "src/imagens/cenarios/patio.jpg",
+    descricao: "Uma dança que ninguém ensaiou, um dueto em que só um canta e uma resposta séria na calçada."
   },
   {
     id: "capitulo44",
     numero: 44,
-    titulo: "Quatro da manhã",
-    subtitulo: "",
-    pagina: "src/html/capitulo44.html",
-    capa: "src/imagens/cenarios/lanhouse.png",
-    descricao: "Um mouse, um fone, um banco, uma parede. E a foto que ela ainda não tinha visto."
-  },
-  {
-    id: "capitulo45",
-    numero: 45,
-    titulo: "Material de licitação",
-    subtitulo: "",
-    pagina: "src/html/capitulo45.html",
-    capa: "src/imagens/cenarios/sala-de-aula.jpg",
-    descricao: "Uma conversa no hall, quatro gizes quebrados e um cabo de guerra que ninguém explica."
-  },
-  {
-    id: "capitulo46",
-    numero: 46,
-    titulo: "Feira de talentos",
-    subtitulo: "",
-    pagina: "src/html/capitulo46.html",
-    capa: "src/imagens/cenarios/patio.jpg",
-    descricao: "Uma queda de braço, uma mesa de ferro e um dueto em que só um canta."
-  },
-  {
-    id: "capitulo47",
-    numero: 47,
     titulo: "Então decide",
     subtitulo: "",
-    pagina: "src/html/capitulo47.html",
+    pagina: "src/html/capitulo44.html",
     capa: "src/imagens/cenarios/frente-casa-sn.png",
     descricao: "Um ultimato às sete, um armário torto e um pedido feito longe da escola."
   },
   {
-    id: "capitulo48",
-    numero: 48,
+    id: "capitulo45",
+    numero: 45,
     titulo: "Arranhões",
     subtitulo: "",
-    pagina: "src/html/capitulo48.html",
+    pagina: "src/html/capitulo45.html",
     capa: "src/imagens/cenarios/lanhouse.png",
     descricao: "Três meninos arranhados, um líder sem nenhum arranhão e uma calçada vazia."
   },
   {
-    id: "capitulo49",
-    numero: 49,
+    id: "capitulo46",
+    numero: 46,
     titulo: "A resposta inteira",
     subtitulo: "",
-    pagina: "src/html/capitulo49.html",
+    pagina: "src/html/capitulo46.html",
     capa: "src/imagens/cenarios/frente-casa-sn.png",
     descricao: "Um bolo de emergência, um balanço que range e uma resposta às sete da noite."
   },
   {
-    id: "capitulo50",
-    numero: 50,
+    id: "capitulo47",
+    numero: 47,
     titulo: "Começar do zero",
     subtitulo: "",
-    pagina: "src/html/capitulo50.html",
+    pagina: "src/html/capitulo47.html",
     capa: "src/imagens/cenarios/sala-de-aula.jpg",
     descricao: "Um “posso?”, um “parabéns” doce demais e um livro que não pode ser pulado."
   },
   {
-    id: "capitulo51",
-    numero: 51,
+    id: "capitulo48",
+    numero: 48,
     titulo: "Vapor",
     subtitulo: "",
-    pagina: "src/html/capitulo51.html",
+    pagina: "src/html/capitulo48.html",
     capa: "src/imagens/cenarios/loja-lamen.png",
     descricao: "Um cabelo penteado pela metade, um joelho encostado e uma cozinha pequena demais para dois."
   },
   {
-    id: "capitulo52",
-    numero: 52,
+    id: "capitulo49",
+    numero: 49,
     titulo: "Fliperama",
     subtitulo: "",
-    pagina: "src/html/capitulo52.html",
+    pagina: "src/html/capitulo49.html",
     capa: "src/imagens/cenarios/fliperama-abandonado.png",
     descricao: "Uma carteira vazia, cinco meninos num fliperama fechado e um sexto andar sem parede."
   },
   {
-    id: "capitulo53",
-    numero: 53,
+    id: "capitulo50",
+    numero: 50,
     titulo: "407",
     subtitulo: "",
-    pagina: "src/html/capitulo53.html",
+    pagina: "src/html/capitulo50.html",
     capa: "src/imagens/cenarios/sala-de-estar.jpg",
     descricao: "Uma escada de serviço, uma moto embaixo do poste e um sofá com quatro paredes em volta."
   },
   {
-    id: "capitulo54",
-    numero: 54,
+    id: "capitulo51",
+    numero: 51,
     titulo: "Plantão",
     subtitulo: "",
-    pagina: "src/html/capitulo54.html",
+    pagina: "src/html/capitulo51.html",
     capa: "src/imagens/cenarios/sala-de-estar.jpg",
     descricao: "Três palavras no portão, uma panela horrível e a página cinquenta."
   }
@@ -515,8 +488,8 @@ const Capitulos = [
 
 /* Próximo capítulo, ainda não escrito: aparece bloqueado */
 const CapituloEmBreve = {
-  numero: 55,
-  titulo: "Capítulo 55",
+  numero: 52,
+  titulo: "Capítulo 52",
   capa: "src/imagens/cenarios/cozinha.png",
   descricao: "Oito da manhã. A mãe volta do plantão."
 };
