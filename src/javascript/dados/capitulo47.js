@@ -22,6 +22,9 @@
  *      Você sabe de alguma coisa?" A SN guarda o segredo do Ren.
  *    • Clube de leitura: o Ren. "Veio com a verdadeira?" / "Veio." / "Então eu posso ficar feliz." E um aviso: "Se eu
  *      faltar essa semana, não é nada."
+ *    • A escola inteira fala do VÍDEO DA CHUVA e da LIVE: "Evidências" no portão, adesivo "POSTE" com capacete, "a da poça",
+ *      banda do terceiro ano quer a Hana, a professora convida a Hana pro coral, a Akane bloqueia a tela, o coro do bloco C
+ *      ("POS-TE! COM! CA-PA-CE-TE!") e o Kaito responde com polegar pra cima. O Ryuji vira "o pato".
  *    • A força: quase não escapa hoje. Ela percebe.
  *    • Bloco de rota à noite.
  *
@@ -33,7 +36,8 @@
  *
  *  PERSONAGENS
  *    Mio, Hana, Reina, Kaito, Takeo, Victor, Blake, Ryuji, Ren, Serena.
- *    Sem sprite / rótulo: Victor, Ren, Professor de educação física, Menina do terceiro ano.
+ *    Sem sprite / rótulo: Victor, Ren, Akane, Professora, Professor de educação física, Menina do terceiro ano,
+ *    Menino do primeiro ano, Menino do terceiro ano.
  *
  *  CENÁRIOS
  *    apartamento (entrada do prédio) · saida-colegio · sala-de-aula · corredor · patio-fundos · clube-leitura · quarto-sn
@@ -88,7 +92,30 @@ Roteiro.registrar("capitulo47", {
     // (os dois caminhos continuam aqui)
     c1_20: { tipo: "narracao", cenario: "saida-colegio", sprite: null, texto: "No portão, as meninas que sempre olham para o Kaito estão olhando. Mas não do jeito de sempre. Elas estão olhando torto. Cochichando. Uma delas, do terceiro ano, faz uma cara de nojo quando ele passa.", proxima: "c1_21" },
     c1_21: { quem: "desconhecido", rotulo: "Menina do terceiro ano", texto: "Coitada da Serena. Ele gritou com ela na frente da mãe. Ela chorou o domingo inteiro. A irmã da minha prima viu.", proxima: "c1_22" },
-    c1_22: { tipo: "pensamento", texto: "Ele não gritou. Ele falou alto. São coisas diferentes. Mas ninguém aqui estava lá. E a Serena sabe disso.", proxima: "c2_01" },
+    c1_22: { tipo: "pensamento", texto: "Ele não gritou. Ele falou alto. São coisas diferentes. Mas ninguém aqui estava lá. E a Serena sabe disso.", proxima: "c1_23" },
+    c1_23: { tipo: "narracao", texto: "Mas a Serena não é o único assunto do portão hoje. Nem o maior. Um menino do primeiro ano vê ela passar, cutuca o amigo, e os dois começam a cantar o refrão de “Evidências”, alto, desafinado, com a mão no peito, apontando para o céu.", proxima: "c1_24" },
+    c1_24: { quem: "desconhecido", rotulo: "Menino do primeiro ano", texto: "É ELA! A DA CHUVA! A DA LIVE! Canta uma! Só uma! A minha mãe pediu!", proxima: "c1_25" },
+    c1_25: { tipo: "narracao", texto: "Três meninas do segundo ano passam por ela e falam, uma depois da outra, sem parar de andar: “A chuva foi a coisa mais linda.” “A poça!” “Você canta Marília melhor que a minha tia que canta em bar.” Uma delas está com um adesivo feito em casa colado na mochila: um capacete vermelho desenhado com caneta e, embaixo, POSTE.", proxima: "c1_26" },
+    c1_26: { tipo: "pensamento", texto: "Trezentas mil pessoas. Trezentas mil pessoas me viram cantar sofrência em cima de uma cama, de pijama de pinguim, com uma garrafa de soju na mão. E todas estudam aqui. Pelo menos é o que parece.", proxima: "c1_27" },
+    c1_27: { tipo: "narracao", sprite: "mio", texto: "A Mio chega correndo, de óculos escuros, e se esconde atrás dela como quem se esconde atrás de um poste. Ironia que ninguém comenta.", proxima: "c1_28" },
+    c1_28: { quem: "mio", texto: "Eu sou a da poça. Me chamaram de “a da poça” quatro vezes desde a padaria. Uma senhora no ônibus me abraçou. Eu não conhecia ela. Ela disse que eu devolvi a alegria dela.", proxima: "c1_29" },
+    c1_29: { tipo: "narracao", sprite: "hana", texto: "E a Hana, logo atrás, com o capuz do casaco na cabeça, olhando para o chão. Dois meninos do terceiro ano param na frente dela. Ela trava.", proxima: "c1_30" },
+    c1_30: { quem: "desconhecido", rotulo: "Menino do terceiro ano", texto: "Você que canta na chuva? A gente tem uma banda. Uma banda ruim. A gente precisa de uma voz. A sua. Pensa. Por favor. A gente não tem mais nada na vida.", proxima: "c1_31" },
+    c1_31: { tipo: "narracao", texto: "A Hana não responde. Mas, quando os dois vão embora, ela tira o capuz. Devagar. E não coloca de volta.", proxima: "c1_esc_v" },
+
+    // ▶ ESCOLHA — A fama
+    c1_esc_v: { escolhas: [
+      { texto: "A. Assumir. “Fui eu, sim. E cantei bem. Próxima pergunta.”", proxima: "c1_va_1", pontos: {}, flags: ["Assumiu_live"] },
+      { texto: "B. Colocar o capuz da Hana na própria cabeça e entrar correndo.", proxima: "c1_vb_1", pontos: {}, flags: ["Capuz_fuga"] },
+      { texto: "C. Para a Mio: “Público. Os dois botões da mesma cor. Eu vou te processar.”", proxima: "c1_vc_1", pontos: {}, flags: ["Processar_Mio"] }
+    ]},
+    c1_va_1: { quem: "eu", texto: "Fui eu, sim. E cantei bem. Próxima pergunta.", proxima: "c1_va_2" },
+    c1_va_2: { tipo: "narracao", texto: "O menino do primeiro ano aplaude. O amigo aplaude junto. E, por algum motivo que ninguém entende, mais quatro pessoas no portão aplaudem também.", proxima: "c2_01" },
+    c1_vb_1: { tipo: "narracao", texto: "Ela puxa o capuz da Hana da mão dela, coloca na própria cabeça até o nariz e entra pelo portão quase correndo. Atrás dela, alguém grita: “TÁ ESCONDENDO O QUÊ? A GENTE JÁ VIU O PINGUIM!”", proxima: "c2_01" },
+    c1_vc_1: { quem: "eu", texto: "Público, Mio. Os dois botões da mesma cor. Eu vou te processar.", proxima: "c1_vc_2" },
+    c1_vc_2: { quem: "mio", texto: "Você não pode. Eu tenho trezentas mil testemunhas de que você estava feliz.", proxima: "c2_01" },
+
+    /* =================== CENA 2 — A SERENA =================== */
 
     /* =================== CENA 2 — A SERENA =================== */
     c2_01: { tipo: "narracao", cenario: "corredor", transicao: "tempo", legenda: "Antes da primeira aula — Cena 2", sprite: "serena", texto: "No corredor, a Serena. Chegando devagar, com óculos escuros. Dentro da escola. Sem mancar. Com as amigas da sala C em volta, como escudo, uma segurando a mochila dela, outra com a mão nas costas dela.", proxima: "c2_02" },
@@ -121,13 +148,20 @@ Roteiro.registrar("capitulo47", {
     c2_14: { quem: "mio", sprite: "mio", texto: "Você aceitou. Você só não sabe ainda.", proxima: "c2_15" },
     c2_15: { tipo: "narracao", sprite: "reina", texto: "A Reina vira na carteira da frente, com o celular na mão.", proxima: "c2_16" },
     c2_16: { quem: "reina", texto: "A mãe da Serena é amiga da minha avó. Eu vou descobrir o que aconteceu de verdade na porta. A minha avó sabe tudo do bairro. Ela é a Mio de sessenta anos.", proxima: "c2_17" },
-    c2_17: { quem: "mio", sprite: "mio", texto: "Eu quero conhecer essa mulher.", proxima: "c2_18" },
+    c2_17: { quem: "mio", sprite: "mio", texto: "Eu quero conhecer essa mulher.", proxima: "c2_17a" },
+    c2_17a: { quem: "reina", sprite: "reina", texto: "E outra coisa. A senhora da janela deu entrevista pra página de fofoca da cidade. Com foto. Ela disse que vocês são “as meninas mais educadas da rua”. Ela não sabe da live. Ninguém conta pra ela.", proxima: "c2_17b" },
+    c2_17b: { quem: "reina", texto: "E a Serena apagou o story das sete da manhã. Mas eu printei. E o print tem mais curtida que o story. As pessoas não gostaram do “se humilhar ao vivo”. Escreveram embaixo: “humilhou nada, ela canta”.", proxima: "c2_17c" },
+    c2_17c: { tipo: "narracao", sprite: "akane", texto: "Na frente da sala, a Akane está com o celular na mão, assistindo o vídeo da chuva sem som, com a cara de quem está lendo uma prova em que tirou nota baixa. Na parte em que a Hana canta, ela bloqueia a tela.", proxima: "c2_17d" },
+    c2_17d: { quem: "desconhecido", rotulo: "Professora", texto: "Bom dia. Antes da chamada. Eu vi um vídeo ontem. A minha filha me mostrou. Hana, querida, quando quiser, o coral da escola precisa muito de você. Muito. E a do meio... dança bem, mas canta bem demais certas músicas. Não vou dizer quais. Chamada.", proxima: "c2_18" },
     c2_18: { tipo: "narracao", sprite: "takeo:escolar", texto: "Atrás dela, o Takeo. Ele não fala da Serena. Ele não fala do Kaito. Ele inclina o corpo para frente e mostra, embaixo da carteira, o braço novo, fechando e abrindo a mão.", proxima: "c2_19" },
     c2_19: { quem: "takeo", sprite: "takeo:escolar", texto: "Olha. Já fecho inteira. O médico disse que ia demorar duas semanas. Demorou cinco dias. A minha avó disse que é por causa do bolo.", proxima: "c2_20" },
     c2_20: { tipo: "narracao", sprite: "ren", texto: "Na carteira perto da porta, o Ren. A marca na bochecha está quase sumindo. O corte na boca, uma linha fina. Ele está lendo. Quando ela senta, ele não levanta os olhos. Mas vira a página. Pela primeira vez, ela vê o Ren virar uma página.", proxima: "c3_01" },
 
     /* =================== CENA 3 — EDUCAÇÃO FÍSICA =================== */
-    c3_01: { tipo: "narracao", cenario: "patio-fundos", transicao: "tempo", legenda: "Educação física — Cena 3", sprite: null, texto: "Educação física com o bloco C. Hoje é corrida em volta da quadra. Vinte voltas. O professor apita e vai sentar na sombra com uma garrafa de água, como quem vai assistir a um filme.", proxima: "c3_02" },
+    c3_01: { tipo: "narracao", cenario: "patio-fundos", transicao: "tempo", legenda: "Educação física — Cena 3", sprite: null, texto: "Educação física com o bloco C. Hoje é corrida em volta da quadra. Vinte voltas. O professor apita e vai sentar na sombra com uma garrafa de água, como quem vai assistir a um filme.", proxima: "c3_g1" },
+    c3_g1: { tipo: "narracao", texto: "Na primeira volta, a turma do bloco C descobre que tem plateia. Quando o Kaito passa pela arquibancada, três meninos da sala dele levantam ao mesmo tempo e gritam, em coro, ensaiado: “POS-TE! COM! CA-PA-CE-TE!”", proxima: "c3_g2" },
+    c3_g2: { tipo: "narracao", sprite: "kaito", texto: "O Kaito não para de correr. Não olha para a arquibancada. Ele só levanta a mão, de costas, com o polegar para cima. Os três caem sentados de tanto rir. Na segunda volta, ele passa de novo. Polegar para cima de novo.", proxima: "c3_g3" },
+    c3_g3: { tipo: "narracao", sprite: "ryuji", texto: "E o Ryuji, duas posições atrás, correndo com o curativo de dinossauro no nariz, ouve alguém gritar “O PATO!” e para no meio da pista para fazer uma reverência. O professor apita. Ele faz outra.", proxima: "c3_02" },
     c3_02: { tipo: "narracao", texto: "Ela corre devagar, de propósito, no meio da turma, nem na frente nem atrás. O Kaito alcança ela na terceira volta. Não passa. Corre do lado.", proxima: "c3_03" },
     c3_03: { tipo: "narracao", sprite: "kaito", texto: "Na quinta volta, eles passam pelo Ren, que está correndo sozinho, do lado de dentro da pista, sem pressa. O Kaito olha para ele. Para a bochecha. Para a boca.", proxima: "c3_04" },
     c3_04: { tipo: "narracao", texto: "Na sexta volta, o Kaito fala, baixo, sem parar de correr.", proxima: "c3_05" },
