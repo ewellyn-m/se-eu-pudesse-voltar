@@ -105,7 +105,7 @@ Roteiro.registrar("capitulo37", {
     c1_42: { quem: "mae", texto: "...Comestível. Leva. Ele vai comer. Eles sempre comem.", proxima: "c1_43" },
     c1_43: { tipo: "narracao", texto: "Ela beija a testa da filha, cheia de farinha, e vai para o quarto arrastando o chinelo. Da porta, sem virar, ela fala mais uma coisa.", proxima: "c1_44" },
     c1_44: { quem: "mae", texto: "E a cozinha você limpa hoje à tarde. Inteira. Incluindo o teto.", proxima: "c1_45" },
-    c1_45: { sprite: null, tipo: "narracao", texto: "A SN coloca os sete cookies num pote de plástico com tampa azul, o único limpo que sobrou. Corre para o banheiro. Lava o rosto, tira farinha do cabelo, da orelha, de dentro da gola. Troca de uniforme. São sete horas em ponto. O celular vibra.", proxima: "c2_01" },
+    c1_45: { sprite: null, tipo: "narracao", texto: "A SN coloca os sete cookies num pote de plástico com tampa azul, o único limpo que sobrou. Corre para o banho. Lava o rosto, tira farinha do cabelo, da orelha, de dentro da gola. Troca de uniforme. São sete horas em ponto. O celular vibra.", proxima: "c2_01" },
 
     /* =================== CENA 2 — ATRÁS DAS COSTAS =================== */
     // Cenário: hall do prédio, 7h. Música: leve, nervosa.
@@ -188,13 +188,13 @@ Roteiro.registrar("capitulo37", {
     c4_08: { quem: "eu", texto: "Não está queimado! Quer dizer. Os que estão aqui não estão queimados. Os queimados ficaram em casa.", proxima: "c4_09" },
     c4_09: { tipo: "narracao", texto: "E é aí que dá tudo errado, porque do outro lado do pátio, vindo da cantina, aparecem o Victor e o Ryuji, juntos, e o Victor tem o nariz mais rápido da escola.", proxima: "c4_10" },
     c4_10: { sprite: "victor", quem: "victor", texto: "Eu sinto cheiro de chocolate. Eu sinto cheiro de chocolate a quinze metros. É o meu dom. Igual o inspetor.", proxima: "c4_11" },
-    c4_11: { quem: "ryuji", sprite: "ryuji", texto: "E de fumaça! Isso é cheiro de incêndio classe A! Material sólido! Alguém queimou alguma coisa!", proxima: "c4_12" },
+    c4_11: { quem: "ryuji", sprite: "ryuji", texto: "E de fumaça! Alguém queimou alguma coisa!", proxima: "c4_12" },
     c4_12: { tipo: "narracao", sprite: null, texto: "Os dois chegam no banco ao mesmo tempo. O Victor vê o pote de tampa azul saindo da mochila aberta antes que ela consiga fechar o zíper. E pega. Com a velocidade de quem já roubou muito pirulito na vida.", proxima: "c4_13" },
     c4_13: { quem: "eu", texto: "Victor! Devolve! Isso não é pra...", proxima: "c4_14" },
     c4_14: { tipo: "narracao", texto: "Tarde demais. Ele abriu a tampa. Os quatro olham para dentro do pote ao mesmo tempo. O Takeo, que acabou de chegar mancando, também olha, por cima do ombro do Blake.", proxima: "c4_15" },
     c4_15: { tipo: "narracao", texto: "Sete cookies. Tortos. Um que parece um coração, se você olhar de lado. Um que parece o mapa do Brasil. Gotas de chocolate demais de um lado, nenhuma do outro. Um levemente esverdeado, ninguém sabe por quê.", proxima: "c4_16" },
     c4_16: { sprite: "victor", quem: "victor", texto: "...Gatinha. SN. Você fez isso?", proxima: "c4_17" },
-    c4_17: { quem: "ryuji", sprite: "ryuji", texto: "Eu vou provar. Bombeiro tem que avaliar a cena.", proxima: "c4_18" },
+    c4_17: { quem: "ryuji", sprite: "ryuji", texto: "Eu vou provar. Alguem tem que avaliar a cena.", proxima: "c4_18" },
     c4_18: { tipo: "narracao", sprite: null, texto: "Antes que ela consiga impedir, cada um pega um. O Ryuji, o Victor, o Blake, o Takeo. Quatro cookies sumindo do pote. Sobram três.", proxima: "c4_19" },
     c4_19: { tipo: "narracao", texto: "O Ryuji morde primeiro. Para. O rosto dele faz uma viagem. Começa feliz. Passa por confuso. Passa por uma coisa que parece dor física. Termina numa cara de quem está segurando o choro com muita dignidade.", proxima: "c4_20" },
     c4_20: { quem: "ryuji", sprite: "ryuji", texto: "...É crocante. É muito crocante. É crocante de um jeito que eu acho que eu perdi um dente. Eu vou checar. Não, está aqui. Ainda está aqui.", proxima: "c4_21" },
@@ -232,7 +232,7 @@ Roteiro.registrar("capitulo37", {
     c4_34: { tipo: "narracao", sprite: "serena", texto: "Do outro lado do pátio, perto da cantina, com a caixinha rosa de fita ainda na mão, parada, a Serena. Ela estava vindo para o banco. Ela parou no meio do caminho quando viu o pote.", proxima: "c4_35" },
     c4_35: { tipo: "pensamento", texto: "Agora. É agora. Ou eu entrego, ou eu jogo o pote no lixo e me mudo pra outra cidade.", proxima: "c4_36" },
     c4_36: { tipo: "narracao", sprite: "kaito", texto: "Ela estende o pote. Para ele. Com o braço esticado, sem olhar para a cara dele, olhando para o botão da camisa dele.", proxima: "c4_37" },
-    c4_37: { quem: "eu", texto: "Fiz pra você. Pelas cebolinhas. E pelo pão de queijo. E pela fita preta. Eles comeram quatro. Sobraram três. Estão ruins. Pode jogar fora.", proxima: "c4_38" },
+    c4_37: { quem: "eu", texto: "Fiz pra você. Pelas cebolinhas. E pelo pão de queijo. Eles comeram quatro. Sobraram três. Estão ruins. Pode jogar fora.", proxima: "c4_38" },
     c4_38: { tipo: "narracao", texto: "O Kaito olha para o pote. Pega. Abre a tampa. Olha para os três cookies. O que parece um coração. O que parece o mapa do Brasil. O levemente esverdeado.", proxima: "c4_39" },
     c4_39: { quem: "kaito", texto: "Você acordou que horas?", proxima: "c4_40" },
     c4_40: { quem: "eu", texto: "...Quatro e meia.", proxima: "c4_41" },
@@ -297,7 +297,7 @@ Roteiro.registrar("capitulo37", {
     ], proxima: "rk_01" },
 
     // ---------- Rota Kaito ----------
-    rk_01: { tipo: "narracao", cenario: "frente-casa-sn", transicao: "tempo", legenda: "Sexta, 13h", sprite: "kaito", texto: "Na frente do prédio, ela desce da moto, tira o capacete. Ele não liga a moto de novo. Ele fica sentado, olhando para os três degraus com a fita preta.", proxima: "rk_02" },
+    rk_01: { tipo: "narracao", cenario: "frente-casa-sn", transicao: "tempo", legenda: "Sexta, 13h", sprite: "kaito", texto: "Na frente do prédio, ela desce da moto, tira o capacete. Ele não liga a moto de novo. Ele fica sentado, olhando para os três degraus.", proxima: "rk_02" },
     rk_02: { quem: "kaito", texto: "A sua mãe falou que você tem que limpar a cozinha. O teto também.", proxima: "rk_03" },
     rk_03: { quem: "eu", texto: "Como você sabe?", proxima: "rk_04" },
     rk_04: { quem: "kaito", texto: "Ela me mandou mensagem. Ela pegou o meu número quando costurou a minha sobrancelha. Ela disse “se você comeu, você ajuda a limpar”.", proxima: "rk_05" },
