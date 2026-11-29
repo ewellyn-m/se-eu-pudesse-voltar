@@ -9,11 +9,12 @@
  *
  *  CONTEXTO (Cap. 45)
  *    • Sexta à noite: a gangue do Kaito ganhou da do Taijo. O Kaito sem arranhão, "brigou com raiva".
- *    • Ultimato da SN. O Kaito não fala com ela. Na rota Kaito, ele marcou: domingo, 19h, no hall, "a resposta inteira".
+ *    • Sábado à noite: festa do pijama na casa da Mio; o vídeo da chuva viralizou; a live sem querer (a SN bêbada xingando o
+ *      Kaito). O Kaito, o Blake e o Ryuji foram lá. O Kaito marcou: domingo, 19h, no prédio dela, "a resposta inteira".
  *    • O Ren: a loja de lámen sem ninguém na porta. A marca de uma mão na cara dele. "Não conta pra ele."
  *
  *  O QUE ACONTECE
- *    • Domingo à tarde: Mio, Hana e Reina na casa da SN. O grupo dos meninos manda mensagem o dia inteiro.
+ *    • Domingo à tarde (de ressaca): Mio, Hana e Reina na casa da SN. O grupo dos meninos manda mensagem o dia inteiro.
  *    • O Kaito manda mensagem (em todas as rotas): "Sete horas. No hall. Se você quiser descer."
  *    • Fim de tarde: a SN encontra o Ren sozinho no balanço da pracinha. Pouca fala. "Espera a verdadeira."
  *    • 19h: o Kaito vem DECIDIDO. Ele falou com a Serena hoje, na porta da casa dela, alto: não. Nunca. Para de me ligar
@@ -42,18 +43,18 @@ Roteiro.registrar("capitulo46", {
   cenas: {
 
     /* =================== CENA 1 — DOMINGO =================== */
-    c1_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn", transicao: "tempo", legenda: "Domingo, 10h — Cena 1", sprite: null, texto: "Domingo. Ela acorda com cheiro de café e com a voz da mãe no telefone, na cozinha, falando com a vizinha sobre o preço do tomate. Coisa normal. Coisa de domingo.", proxima: "c1_02" },
-    c1_02: { tipo: "narracao", texto: "O celular na mesinha. Ela pega. Uma mensagem. Mandada às sete da manhã.", proxima: "c1_03" },
+    c1_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn", transicao: "tempo", legenda: "Domingo, 13h — Cena 1", sprite: null, texto: "Domingo. Ela chega em casa à uma da tarde, de óculos escuros emprestados da Mio, com a cabeça batendo e a dignidade em algum lugar da rua da padaria. A mãe olha para a cara dela, não pergunta nada, e coloca um copo de água e um prato de canja na mesa. A mãe também viu o vídeo da chuva. Ainda bem que só o da chuva.", proxima: "c1_02" },
+    c1_02: { tipo: "narracao", texto: "Ela deita na própria cama. O celular rachado na mão. A mensagem dele, de sete da manhã, ainda aberta.", proxima: "c1_03" },
     c1_03: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Hoje. Sete da noite. No hall. Eu vou estar lá com uma resposta inteira. Se você quiser descer, desce. Se não quiser, eu entendo, e eu volto amanhã às sete da manhã do mesmo jeito.", proxima: "c1_04" },
     c1_04: { tipo: "pensamento", texto: "Uma resposta inteira. Ele falou isso com todas as letras. Ele nunca fala com todas as letras.", proxima: "c1_05" },
     c1_05: { tipo: "pensamento", texto: "E se a resposta inteira for “ela”? E se ele vier dizer que pensou e escolheu ela, educadinho, com o capacete na mão?", proxima: "c1_06" },
     c1_06: { tipo: "pensamento", texto: "Então eu vou ter a minha resposta também. E eu vou ficar bem. Não hoje, talvez. Mas eu vou.", proxima: "c1_07" },
-    c1_07: { tipo: "narracao", texto: "Ela não responde. Ela coloca o celular virado para baixo. E manda no grupo das meninas uma mensagem só.", proxima: "c1_08" },
+    c1_07: { tipo: "narracao", texto: "Ela não responde. Coloca o celular virado para baixo. E manda no grupo das meninas, das quais se despediu faz quarenta minutos, uma mensagem só.", proxima: "c1_08" },
     c1_08: { quem: "mensagem", rotulo: "Mensagem — SN (grupo das meninas)", texto: "Ele vem hoje às 7. Com uma “resposta inteira”. Socorro.", proxima: "c1_09" },
     c1_09: { tipo: "narracao", texto: "Em menos de um minuto, três respostas.", proxima: "c1_10" },
-    c1_10: { quem: "mensagem", rotulo: "Mensagem — Mio", texto: "CHEGO AÍ EM 20 MIN", proxima: "c1_11" },
+    c1_10: { quem: "mensagem", rotulo: "Mensagem — Mio", texto: "A GENTE ACABOU DE SE DESPEDIR. VOLTANDO. CHEGO EM 20 MIN. DE ÓCULOS ESCUROS.", proxima: "c1_11" },
     c1_11: { quem: "mensagem", rotulo: "Mensagem — Hana", texto: "Chego em 25. Levo pipoca.", proxima: "c1_12" },
-    c1_12: { quem: "mensagem", rotulo: "Mensagem — Reina", texto: "Eu levo o bolo. Não é pra comemorar. É pra emergência. Bolo serve pros dois casos.", proxima: "c2_01" },
+    c1_12: { quem: "mensagem", rotulo: "Mensagem — Reina", texto: "Eu levo o bolo. E o print do story da Serena impresso, pra gente queimar. Mentira. Pra gente emoldurar.", proxima: "c2_01" },
 
     /* =================== CENA 2 — AS MENINAS =================== */
     c2_01: { roupa: "fora", tipo: "narracao", cenario: "quarto-sn", transicao: "tempo", legenda: "Domingo, 14h — Cena 2", sprite: "mio", texto: "Às duas da tarde, o quarto dela parece uma sala de reunião. A Mio sentada na cama, de pernas cruzadas. A Hana na cadeira da escrivaninha, abraçada nos joelhos. A Reina no chão, cortando o bolo de chocolate em pedaços perfeitamente iguais com uma régua.", proxima: "c2_02" },

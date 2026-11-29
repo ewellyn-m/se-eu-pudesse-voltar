@@ -166,7 +166,7 @@ Roteiro.registrar("capitulo43", {
     c7_02: { quem: "mio", texto: "“Você errou dois passos e foi a coisa mais linda da feira.” SEM NOME. Quem escreve sem nome? Quem? Hana. Hana, quem é?", proxima: "c7_03" },
     c7_03: { tipo: "narracao", sprite: "hana", texto: "A Hana abre o armário dela. Três bilhetes. Ela olha para os três na mão, sem acreditar. Um deles tem só uma frase: “Canta de novo, por favor.” Ela aperta esse contra o peito e não deixa ninguém ler o resto.", proxima: "c7_04" },
     c7_04: { tipo: "narracao", sprite: null, texto: "O celular das três vibra sem parar. Seguidores novos. Mensagens de gente que nunca falou com elas. Um menino do segundo ano manda para a SN: “você dança muito, sério”. Ela não responde. A Mio responde por ela, do celular dela, “obrigada!!!”, antes que ela possa impedir.", proxima: "c7_05" },
-    c7_05: { tipo: "narracao", texto: "Ela abre o armário dela. Tem dois bilhetes. O primeiro, de caneta rosa: “A do meio. Me ensina o giro?”. Sem nome. O segundo é diferente. Papel de caderno, dobrado em oito, quadradinho. Escrito a lápis, com uma letra pequena, apertada, que ela não reconhece.", proxima: "c7_06" },
+    c7_05: { tipo: "narracao", texto: "Ela abre o armário dela. Tem dois bilhetes. O primeiro, de caneta azul: “Você é a mulher mais linda que ja vi na vida!!!”. Sem nome. O segundo é diferente. Papel de caderno, dobrado em oito, quadradinho. Escrito a lápis, com uma letra pequena, apertada, que ela não reconhece.", proxima: "c7_06" },
     c7_06: { quem: "mensagem", rotulo: "Bilhete", texto: "Você não errou nenhum passo.", proxima: "c7_07" },
     c7_07: { tipo: "pensamento", texto: "Só isso. Nenhum passo. Quem estava contando os passos?", proxima: "c7_08" },
     c7_08: { tipo: "narracao", texto: "Ela guarda o bilhete no bolso. Não mostra para a Mio. Não sabe por quê.", proxima: "c8_01" },
@@ -187,7 +187,7 @@ Roteiro.registrar("capitulo43", {
     ], proxima: "c8_11d" },
     c8_11k: { quem: "eu", texto: "Por que você me beijou se ainda gosta de outra? É a primeira vez que eu me jogo assim na vida. A primeira. Você acha que eu sou idiota?", proxima: "c8_12" },
     c8_11d: { quem: "eu", texto: "A boca dele encostou na minha no hall. Você lembra? Você me busca todo dia. Você pergunta “posso?”. É a primeira vez que eu me jogo assim na vida. A primeira. Você acha que eu sou idiota?", proxima: "c8_12" },
-    c8_12: { tipo: "narracao", texto: "Os olhos dela ardem. Está tudo ali, na borda. Ela não deixa cair. Ela não vai chorar na frente dele. Ela não vai ser mais uma que chora pra ele ficar.", proxima: "c8_13" },
+    c8_12: { tipo: "narracao", texto: "Os olhos dela ardem. Está tudo ali, na borda. Ela deixa cair. Ela chora na frente dele. Ela não chora para ele ficar, chora de frustação.", proxima: "c8_13" },
     c8_13: { quem: "eu", texto: "O que eu sou pra você? O que aquilo significou? Prefere ela ou eu? Eu quero uma resposta séria, Kaito. Agora. Não “eu não sei”. Não “agora não”. Séria.", proxima: "c8_14" },
     c8_14: { tipo: "narracao", texto: "Ele levanta da moto. Fica de pé na frente dela. E, pela primeira vez no dia, não olha para o chão. Olha para ela. Muito tempo. O maxilar fecha e abre. A rua inteira some.", proxima: "c8_15" },
     c8_15: { quem: "kaito", texto: "Você.", proxima: "c8_16" },
@@ -198,13 +198,13 @@ Roteiro.registrar("capitulo43", {
 
     // ▶ ESCOLHA 2 — A resposta
     c8_esc8: { escolhas: [
-      { texto: "A. “Então aprende a dizer não. Rápido. Porque eu não vou ficar esperando no palco do lado.”", proxima: "c8_8a_1", pontos: { kaito: 3 }, flags: ["Aprende_dizer_nao"] },
+      { texto: "A. “Então aprende a dizer não. Rápido. Porque eu não vou ficar esperando.”", proxima: "c8_8a_1", pontos: { kaito: 3 }, flags: ["Aprende_dizer_nao"] },
       { texto: "B. “Palavra eu já tive. Eu quero ver.” E ir embora a pé.", proxima: "c8_8b_1", pontos: { kaito: 2 }, flags: ["Quero_ver"] },
       { texto: "C. Empurrar o troféu rachado no peito dele. “Segura. É a única coisa que eu ganhei hoje que não me deixou pra trás.”", proxima: "c8_8c_1", pontos: { kaito: 3 }, flags: ["Trofeu_peito"] }
     ]},
-    c8_8a_1: { quem: "eu", texto: "Então aprende a dizer não. Rápido. Porque eu não vou ficar esperando do lado do palco.", proxima: "c8_8a_2" },
+    c8_8a_1: { quem: "eu", texto: "Então aprende a dizer não. Rápido. Porque eu não vou ficar esperando.", proxima: "c8_8a_2" },
     c8_8a_2: { quem: "kaito", texto: "Eu sei.", proxima: "c8_8a_3" },
-    c8_8a_3: { tipo: "narracao", texto: "Ele não pede desculpa. Ele não pede para ela ficar. Ele só fica parado na calçada, olhando ela atravessar de volta. Ela vai a pé. Sem olhar para trás. Ela ainda não deixou cair nenhuma lágrima.", proxima: "r_cam" },
+    c8_8a_3: { tipo: "narracao", texto: "Ele não pede desculpa. Ele não pede para ela ficar. Ele só fica parado na calçada, olhando ela atravessar de volta. Ela vai a pé. Sem olhar para trás. Com as lágrimas escorrendo pelo rosto.", proxima: "r_cam" },
     c8_8b_1: { quem: "eu", texto: "Palavra eu já tive. “Eu escolho”, “eu vou”, “eu sei decidir”. Eu quero ver.", proxima: "c8_8b_2" },
     c8_8b_2: { tipo: "narracao", texto: "Ela vira e vai embora a pé. Ele não chama. Ele não segue. Ela ouve a moto ficar parada atrás dela até ela virar a esquina.", proxima: "r_cam" },
     c8_8c_1: { tipo: "narracao", texto: "Ela empurra o troféu de plástico rachado contra o peito dele. Ele segura, por reflexo.", proxima: "c8_8c_2" },
@@ -223,7 +223,7 @@ Roteiro.registrar("capitulo43", {
     // ---------- Rota Kaito ----------
     rk_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Quinta, 22h", sprite: null, texto: "Dez da noite. Ela está deitada no escuro, de olho seco, olhando o teto. O celular vibra.", proxima: "rk_02" },
     rk_02: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Você.", proxima: "rk_03" },
-    rk_03: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Eu escrevi de novo pra você ter por escrito. Não é pra responder.", proxima: "rk_esc" },
+    rk_03: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Eu escrevi de novo pra você ter por escrito. Me perdoa por ter te feito chorar.. Não é para responder", proxima: "rk_esc" },
     rk_esc: { escolhas: [
       { texto: "A. Não responder. Mas não apagar.", proxima: "rk_a1", pontos: { kaito: 2 }, flags: ["Nao_apagou"] },
       { texto: "B. “Por escrito não vale. Vale o que você faz.”", proxima: "rk_b1", pontos: { kaito: 3 }, flags: ["Vale_o_que_faz"] },

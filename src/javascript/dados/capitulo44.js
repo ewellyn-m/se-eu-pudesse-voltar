@@ -119,7 +119,7 @@ Roteiro.registrar("capitulo44", {
     c3_2a_1: { quem: "eu", texto: "Vi. Ele tirou você do ombro em dois segundos. Tem foto dessa parte também?", proxima: "c3_2a_2" },
     c3_2a_2: { tipo: "narracao", texto: "Uma das amigas da Serena solta um risinho, sem querer, e cobre a boca. A Serena pisca. O sorriso de coitada fica parado no rosto dela, sem saber para onde ir.", proxima: "c3_2a_3" },
     c3_2a_3: { quem: "serena", texto: "Ele... ele só estava com vergonha...", proxima: "c3_2a_4" },
-    c3_2a_4: { quem: "eu", texto: "Claro. Licitação.", proxima: "c3_09" },
+    c3_2a_4: { quem: "eu", texto: "Claro.", proxima: "c3_09" },
     c3_2b_1: { quem: "eu", texto: "Você está encostada no meu armário, Serena. Sai.", proxima: "c3_2b_2" },
     c3_2b_2: { tipo: "narracao", texto: "Ela não fala alto. Ela não fala bravo. Ela fala do jeito que se fala com alguém que está na frente da porta do elevador. A Serena fica parada um segundo. Depois desencosta. Devagar. Com a mão no peito.", proxima: "c3_2b_3" },
     c3_2b_3: { quem: "serena", texto: "Desculpa... eu não sabia que era o seu...", proxima: "c3_2b_4" },

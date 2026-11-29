@@ -21,7 +21,7 @@ const Personagens = {
     nome: "Mio", grupo: "amigos", cor: "#e0a74a",
     papel: "Melhor amiga de infância",
     retrato: IMG + "Mio-Retrato.png", corpo: IMG + "mio.png", sprite: IMG + "mio.png",
-    roupas: { festa: IMG + "Mio-festa-sem-fundo.png", festival: IMG + "mio-kimoto-festival.png", fantasma: IMG + "mio-fantasma.png", shopping: IMG + "mio-shopping.png", fora: IMG + "mio-fora-escola-sem-fundo.png" },
+    roupas: { festa: IMG + "Mio-festa-sem-fundo.png", festival: IMG + "mio-kimoto-festival.png", fantasma: IMG + "mio-fantasma.png", shopping: IMG + "mio-shopping.png", fora: IMG + "mio-fora-escola-sem-fundo.png", pijama: IMG + "Mio-pijama.png" },
     descricao: "Mio é uma garota extremamente animada e espontânea, conhecida por ser a alegria do grupo. Ela não se preocupa com o que os outros pensam e demonstra sua personalidade sem medo de julgamentos. É amiga de infância da protagonista e sempre esteve ao seu lado. As duas se conheceram ainda crianças, quando alguns valentões roubaram e amassaram um desenho da protagonista, e Mio foi a única que decidiu defendê-la. Por morarem perto, elas cresceram juntas e frequentaram a mesma escola durante a infância. Leal e protetora, Mio está sempre disposta a defender quem ama. Apesar de toda a sua confiança, ela fica um pouco diferente quando o assunto é Blake, por quem secretamente tem uma queda.",
     ficha: { "Altura": "1,70 cm", "Peso": "52 kg", "Aniversário": "10 de Novembro", "Futuro:": "Desconhecido" }
   },
@@ -29,7 +29,7 @@ const Personagens = {
     nome: "Hana", grupo: "amigos", cor: "#8f9ad0",
     papel: "Amiga do clube de leitura",
     retrato: IMG + "Hana-Retrato.png", corpo: IMG + "ameni.png", sprite: IMG + "ameni.png",
-    roupas: { festa: IMG + "Hana-festa.png", festival: IMG + "hana-festival.png", shopping: IMG + "hana-shopping-sem-fundo.png", fora: IMG + "hana-fora-escola-sem-fundo.png" },
+    roupas: { festa: IMG + "Hana-festa.png", festival: IMG + "hana-festival.png", shopping: IMG + "hana-shopping-sem-fundo.png", fora: IMG + "hana-fora-escola-sem-fundo.png", pijama: IMG + "Hana-pijama.png" },
     descricao: "Hana é uma garota reservada, tímida e observadora. Ela prefere ouvir a falar e costuma ficar um pouco sem jeito quando recebe muita atenção. Apesar de seu jeito quieto, é inteligente, perspicaz e percebe facilmente detalhes que os outros deixam passar. Hana conheceu SN na adolescência, quando as duas entraram para o mesmo clube na escola, e aos poucos se tornaram amigas próximas. Embora não faça parte do grupo mais extrovertido, ela é alguém em quem SN pode confiar. Por trás de sua timidez, Hana também tem um lado divertido que poucos conhecem e é apaixonada por karaokê, onde costuma deixar a vergonha de lado.",
     ficha: { "Altura": "1,51 cm", "Peso": "42 kg", "Aniversário": "07 de Fevereiro", "Futuro:": "Desconhecido" }
   },
@@ -319,7 +319,8 @@ const Cenarios = {
   "patio-apreendidos": { img: CEN + "Garagem.png", tom: "entardecer" }, // pátio de veículos apreendidos (provisório)
   "casa-takeo-noite": { img: CEN + "frente-casa-takeo.png", tom: "noite" }, // portão da casa do Takeo, à noite (capítulo 32)
   "quarto-hana":     { img: CEN + "quarto-hana.png" },                // quarto da Hana
-  "quarto-mio":      { img: CEN + "quarto.png", tom: "entardecer" },  // quarto da Mio (provisório: troque por quarto-mio.png)
+  "quarto-mio":      { img: CEN + "quarto-mio.png" },                 // quarto da Mio (luzinha pisca-pisca)
+  "quarto-mio-noite": { img: CEN + "quarto-mio.png", tom: "noite" },  // quarto da Mio (provisório: troque por quarto-mio.png)
   "casa-reina-noite": { img: CEN + "sala-reina.png", tom: "noite" },       // sala da Reina, festa (capítulo 40)
   "festa-reina":     { img: CEN + "festa.png" },                      // festa na casa da Reina (capítulo 40)
   "frente-casa-reina-noite": { img: CEN + "frente-casa-reina.png", tom: "noite" }, // portão e varanda da Reina, à noite
@@ -345,5 +346,6 @@ const Fotos = {
   "sn-festa": { img: IMG + "Sm-festa.png", fundo: CEN + "festa.png" },   // a SN arrumada pra festa da Reina (capítulo 40)
   caramelo: { img: IMG + "caramelo.png" },                                   // a foto já tem fundo próprio
   "takeo-sn": { img: IMG + "foto-takeo-sn.png", formato: "horizontal" },
-  "sn-pijama": { img: IMG + "sn-pijama.png", fundo: CEN + "quarto-reina.png" }   // noite na casa da Reina (capítulo 16)       // álbum da avó do Takeo (capítulo 13); foto deitada
+  "sn-pijama": { img: IMG + "sn-pijama.png", fundo: CEN + "quarto-reina.png" },
+  "sn-pijama2": { img: IMG + "Sn-pijama2.png", fundo: CEN + "quarto-mio.png" }   // festa do pijama na casa da Mio (capítulo 45)   // noite na casa da Reina (capítulo 16)       // álbum da avó do Takeo (capítulo 13); foto deitada
 };
