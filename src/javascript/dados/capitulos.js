@@ -483,15 +483,24 @@ const Capitulos = [
     pagina: "src/html/capitulo51.html",
     capa: "src/imagens/cenarios/sala-de-estar.jpg",
     descricao: "Três palavras no portão, uma panela horrível e a página cinquenta."
+  },
+  {
+    id: "capitulo52",
+    numero: 52,
+    titulo: "Máquina sete",
+    subtitulo: "",
+    pagina: "src/html/capitulo52.html",
+    capa: "src/imagens/cenarios/lanhouse.png",
+    descricao: "Um ovo com cebolinha, uma camiseta escrita POSTE e um cavaleiro que perdeu pra uma parede."
   }
 ];
 
 /* Próximo capítulo, ainda não escrito: aparece bloqueado */
 const CapituloEmBreve = {
-  numero: 52,
-  titulo: "Capítulo 52",
-  capa: "src/imagens/cenarios/cozinha.png",
-  descricao: "Oito da manhã. A mãe volta do plantão."
+  numero: 53,
+  titulo: "Capítulo 53",
+  capa: "src/imagens/cenarios/sala-de-estar.jpg",
+  descricao: "Sábado. A mãe volta do plantão às oito."
 };
 
 const capituloPorId = id => Capitulos.find(c => c.id === id);
