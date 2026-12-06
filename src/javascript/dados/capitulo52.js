@@ -37,7 +37,7 @@ Roteiro.registrar("capitulo52", {
   cenas: {
 
     /* =================== CENA 1 — CAFÉ DA MANHÃ =================== */
-    c1_01: { roupa: null, tipo: "narracao", cenario: "cozinha", transicao: "tempo", legenda: "Sexta, 6h10 — Cena 1", sprite: null, texto: "Ela acorda com um barulho que não é da casa dela. Uma frigideira. Óleo estalando. Uma faca batendo na tábua, devagar, com pausas no meio.", proxima: "c1_02" },
+    c1_01: { roupa: "fora", tipo: "narracao", cenario: "cozinha", transicao: "tempo", legenda: "Sexta, 6h10 — Cena 1", sprite: null, texto: "Ela acorda com um barulho que não é da casa dela. Uma frigideira. Óleo estalando. Uma faca batendo na tábua, devagar, com pausas no meio.", proxima: "c1_02" },
     c1_02: { tipo: "pensamento", texto: "A minha mãe está no plantão. Eu estou aqui. Então quem está cozinhando?", proxima: "c1_03" },
     c1_03: { sprite: "ren", tipo: "narracao", texto: "Na cozinha, o Ren. De pé na frente do fogão, com a mão esquerda segurando a costela e a direita virando um ovo na frigideira. A mesa já está posta. Duas xícaras. Pão na chapa, dourado, cortado em triângulo. Uma tigela de mamão cortado em cubo, sem semente nenhuma. O café passado no coador de pano da mãe.", proxima: "c1_04" },
     c1_04: { tipo: "narracao", texto: "Ele vê ela na porta. Não para de mexer o ovo.", proxima: "c1_05" },
@@ -183,7 +183,7 @@ Roteiro.registrar("capitulo52", {
     c5_06: { tipo: "pensamento", texto: "Ela entrou. Ela entrou sozinha.", proxima: "c6_01" },
 
     /* =================== CENA 6 — A LAN HOUSE =================== */
-    c6_01: { roupa: null, tipo: "narracao", cenario: "sala-sn-noite", transicao: "tempo", legenda: "407, 19h30 — Cena 6", sprite: "ren", texto: "Às sete e meia, a mãe já saiu para o plantão. O Ren está no sofá, de gelo na costela, olhando o teto. Ela para na frente dele, com a mochila no ombro.", proxima: "c6_02" },
+    c6_01: { roupa: "fora", tipo: "narracao", cenario: "sala-sn-noite", transicao: "tempo", legenda: "407, 19h30 — Cena 6", sprite: "ren", texto: "Às sete e meia, a mãe já saiu para o plantão. O Ren está no sofá, de gelo na costela, olhando o teto. Ela para na frente dele, com a mochila no ombro.", proxima: "c6_02" },
     c6_02: { quem: "eu", texto: "Levanta. A gente vai sair.", proxima: "c6_03" },
     c6_03: { quem: "ren", texto: "A sua mãe falou pra eu ficar.", proxima: "c6_04" },
     c6_04: { quem: "eu", texto: "A minha mãe falou pra você não chegar perto do fogão. Do fogão a gente vai longe. Você falou ontem, na lasanha, que nunca entrou numa lan house.", proxima: "c6_05" },
