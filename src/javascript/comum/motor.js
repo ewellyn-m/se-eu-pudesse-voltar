@@ -30,9 +30,29 @@ const Motor = (() => {
   if (typeof Galeria === "undefined") {
     const s = document.createElement("script");
     s.src = caminho("src/javascript/dados/galeria.js");
+    s.onload = () => preCarregarImagens(estado.capitulo);
     document.head.appendChild(s);
   }
   let imagemPendente = null;   // imagem liberada que aparece grande na próxima cena mostrada
+  const imagensExistentes = new Set();   // arquivos da galeria que existem de verdade (carregados)
+
+  /* Nome do arquivo: o "img" escrito em galeria.js ou, sem ele, episodioN-NomeRota.png */
+  function arquivoGaleria(capitulo, img) {
+    const nome = img.img || `episodio${capitulo.replace("capitulo", "")}-${img.rota.charAt(0).toUpperCase() + img.rota.slice(1)}Rota.png`;
+    return caminho("src/imagens/galeria/" + nome);
+  }
+
+  /* Carrega antes as imagens do capítulo, pra saber quais existem e mostrar sem atraso */
+  function preCarregarImagens(capitulo) {
+    if (!capitulo || typeof Galeria === "undefined") return;
+    (Galeria[capitulo] || []).filter(img => img.cena && !img.foto).forEach(img => {
+      const src = arquivoGaleria(capitulo, img);
+      if (imagensExistentes.has(src)) return;
+      const im = new Image();
+      im.onload = () => imagensExistentes.add(src);
+      im.src = src;
+    });
+  }
 
   /* Libera as imagens ligadas a esta cena (pelo id da cena ou pela foto que ela mostra) */
   function liberarImagens(id, cena) {
@@ -42,7 +62,8 @@ const Motor = (() => {
     (Galeria[capitulo] || []).forEach(img => {
       if ((img.cena && img.cena === local) || (img.foto && img.foto === cena.foto)) {
         Estado.liberarImagem(img.id || `${capitulo}:${img.rota}`);
-        if (img.img && img.cena === local) imagemPendente = img;
+        const src = arquivoGaleria(capitulo, img);
+        if (img.cena === local && !img.foto && imagensExistentes.has(src)) imagemPendente = src;
       }
     });
   }
@@ -172,6 +193,7 @@ const Motor = (() => {
     if (capitulo !== estado.capitulo) {
       if (estado.capitulo) Estado.concluir(estado.capitulo);
       estado.capitulo = capitulo;
+      preCarregarImagens(capitulo);
       await cartaoCapitulo(capituloPorId(capitulo));
     }
 
@@ -260,7 +282,7 @@ const Motor = (() => {
     let foto = cena.foto && typeof Fotos !== "undefined" ? Fotos[cena.foto] : null;
     // imagem da aba "Imagens" liberada agora: aparece grande nesta cena (se a cena não tiver foto nem item)
     if (!foto && !cena.item && imagemPendente) {
-      foto = { img: caminho("src/imagens/galeria/" + imagemPendente.img), formato: "cg" };
+      foto = { img: imagemPendente, formato: "cg" };
     }
     imagemPendente = null;
     if (foto) {

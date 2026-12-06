@@ -13,8 +13,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const rotaEscolhida = (flags.find(f => /^Rota_/.test(f)) || "").replace("Rota_", "").toLowerCase();
 
   const idDa = (capitulo, img) => img.id || `${capitulo}:${img.rota}`;
-  const arquivo = img => img.img ? caminho("src/imagens/galeria/" + img.img)
-    : img.foto && typeof Fotos !== "undefined" && Fotos[img.foto] ? Fotos[img.foto].img : null;
+  // arquivo: foto que já existe em Fotos, o "img" escrito em galeria.js ou, sem ele, episodioN-NomeRota.png
+  const arquivo = (capitulo, img) => img.foto && typeof Fotos !== "undefined" && Fotos[img.foto] ? Fotos[img.foto].img
+    : img.foto ? null
+    : caminho("src/imagens/galeria/" + (img.img || `episodio${capitulo.replace("capitulo", "")}-${NOMES[img.rota] || img.rota}Rota.png`));
   const legenda = img => img.titulo || (NOMES[img.rota] ? `Rota ${NOMES[img.rota]}` : "");
 
   let total = 0, liberadas = 0;
@@ -47,7 +49,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const ul = $(".fotos", secao);
     imagens.forEach((img, n) => {
       const aberta = Estado.imagemLiberada(idDa(cap.id, img));
-      const src = aberta ? arquivo(img) : null;
+      const src = aberta ? arquivo(cap.id, img) : null;
       const li = document.createElement("li");
       li.className = `foto-card ${aberta ? "liberada" : "bloqueada"}`;
       li.style.setProperty("--giro", `${[-3, 2, -1.5, 3, -2.5][n % 5]}deg`);
@@ -58,6 +60,10 @@ document.addEventListener("DOMContentLoaded", () => {
         : `<div class="foto-moldura" aria-label="Imagem bloqueada"><span class="cadeado" aria-hidden="true"></span></div>`;
       li.insertAdjacentHTML("beforeend", `<span class="foto-nome">${aberta ? escapar(legenda(img)) : "???"}</span>`);
       if (aberta && src) {
+        // se o arquivo ainda não existe na pasta, mostra "imagem em breve"
+        $("img", li).onerror = () => {
+          $(".foto-moldura", li).outerHTML = `<div class="foto-moldura sem-imagem"><span>imagem<br>em breve</span></div>`;
+        };
         $("button", li).onclick = () => {
           $("[data-imagem-grande]", modal).src = src;
           $("[data-imagem-legenda]", modal).textContent = `Capítulo ${cap.numero} · ${legenda(img)}`;
