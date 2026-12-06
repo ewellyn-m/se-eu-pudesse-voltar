@@ -14,6 +14,7 @@ const Paginas = {
   perfil: "src/html/aparencia.html",       // perfil = montar/alterar a aparência
   capitulos: "src/html/capitulos.html",
   personagens: "src/html/personagens.html",
+  imagens: "src/html/imagens.html",
   configuracoes: "src/html/configuracoes.html",
   sobre: "src/html/sobre.html"
 };

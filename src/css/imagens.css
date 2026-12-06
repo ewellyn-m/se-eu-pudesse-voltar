@@ -1,0 +1,187 @@
+/* imagens.html — "Minhas imagens" */
+
+.imagens-resumo {
+    color: var(--tinta-suave);
+    margin: -.4rem 0 1.4rem;
+}
+
+.lista-imagens {
+    display: grid;
+    gap: 1.2rem;
+}
+
+/* um capítulo: folha quadriculada */
+.capitulo-imagens {
+    display: grid;
+    justify-items: center;
+    gap: 1.2rem;
+    padding: 1.2rem 1rem 1.6rem;
+    border-radius: var(--raio);
+    border: 1px solid var(--borda);
+    background:
+        linear-gradient(rgba(182, 167, 212, .16) 1px, transparent 1px) 0 0 / 22px 22px,
+        linear-gradient(90deg, rgba(182, 167, 212, .16) 1px, transparent 1px) 0 0 / 22px 22px,
+        var(--papel);
+    box-shadow: var(--sombra-leve);
+}
+
+.capitulo-imagens-topo {
+    justify-self: stretch;
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    margin-left: -1rem;
+}
+
+/* fita rosa com o título do capítulo */
+.fita {
+    position: relative;
+    background: var(--destaque);
+    color: #fff;
+    font-weight: 800;
+    font-size: 1.05rem;
+    padding: .55rem 1.2rem .55rem 1.6rem;
+    border-radius: 0 8px 8px 0;
+    box-shadow: 0 6px 14px -8px rgba(168, 67, 79, .7);
+}
+
+.contador {
+    background: var(--destaque);
+    color: #fff;
+    font-weight: 800;
+    padding: .35rem .7rem;
+    border-radius: 8px;
+}
+
+.contador.completo {
+    background: #6dbb5a;
+}
+
+/* fotos */
+.fotos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.4rem 1.3rem;
+}
+
+.foto-card {
+    display: grid;
+    justify-items: center;
+    gap: .45rem;
+    width: 168px;
+    transform: rotate(var(--giro, 0deg));
+    transition: transform .25s var(--curva);
+}
+
+.foto-card.liberada:hover {
+    transform: rotate(0deg) scale(1.05);
+}
+
+.foto-moldura {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    padding: 6px;
+    background: #fff;
+    border-radius: 3px;
+    box-shadow: 0 10px 18px -10px rgba(60, 30, 45, .55);
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+}
+
+/* alfinete */
+.foto-moldura::before {
+    content: "";
+    position: absolute;
+    top: 5px;
+    left: 50%;
+    width: 9px;
+    height: 9px;
+    margin-left: -4.5px;
+    border-radius: 50%;
+    background: #ccc;
+    box-shadow: inset -1px -1px 0 rgba(0, 0, 0, .2);
+    z-index: 2;
+}
+
+.foto-card.liberada .foto-moldura::before {
+    background: #7cc46a;
+}
+
+.foto-moldura img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 25%;
+    border-radius: 2px;
+}
+
+button.foto-moldura {
+    cursor: zoom-in;
+}
+
+/* bloqueada: azul, com corações e cadeado */
+.foto-card.bloqueada .foto-moldura {
+    background:
+        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 120'><g fill='%235aa9de' opacity='.7'><path d='M22 28c0-6 8-9 12-3 4-6 12-3 12 3 0 8-12 14-12 14S22 36 22 28z'/><path d='M120 30c0-5 6-7 9-2 3-5 9-3 9 2 0 6-9 11-9 11s-9-5-9-11z'/><path d='M124 82c0-6 8-9 12-3 4-6 12-3 12 3 0 8-12 14-12 14s-12-6-12-14z'/><path d='M30 88c0-4 5-6 7-2 2-4 7-2 7 2 0 5-7 9-7 9s-7-4-7-9z'/></g></svg>") center / cover no-repeat,
+        #8cc8ef;
+    border: 6px solid #fff;
+    padding: 0;
+}
+
+.cadeado {
+    width: 40px;
+    height: 44px;
+    background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 44'><path d='M10 20v-7a10 10 0 0 1 20 0v7' fill='none' stroke='%233d8fc9' stroke-width='5'/><rect x='4' y='19' width='32' height='24' rx='4' fill='%233d8fc9'/></svg>") center / contain no-repeat;
+}
+
+/* liberada mas sem arquivo de imagem ainda */
+.foto-moldura.sem-imagem {
+    background: linear-gradient(135deg, var(--rosa-claro), var(--lavanda-claro));
+    border: 6px solid #fff;
+}
+
+.foto-moldura.sem-imagem span {
+    font-family: var(--fonte-assinatura);
+    font-size: 1.35rem;
+    color: var(--destaque-escuro);
+    text-align: center;
+    line-height: 1.1;
+}
+
+.foto-nome {
+    font-weight: 800;
+    font-size: .88rem;
+    color: var(--tinta-suave);
+}
+
+.foto-card.liberada .foto-nome {
+    color: var(--destaque-escuro);
+}
+
+/* imagem grande */
+.modal-imagem {
+    text-align: center;
+}
+
+.modal-imagem img {
+    max-width: 100%;
+    max-height: 72vh;
+    margin: 0 auto;
+    border: 8px solid #fff;
+    border-radius: 6px;
+    box-shadow: var(--sombra);
+}
+
+.imagem-legenda {
+    margin-top: .8rem;
+    font-weight: 700;
+    color: var(--tinta-suave);
+}
+
+@media (max-width: 560px) {
+    .foto-card { width: 42vw; }
+    .fita { font-size: .92rem; }
+}

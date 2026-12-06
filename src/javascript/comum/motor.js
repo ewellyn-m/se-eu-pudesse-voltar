@@ -26,6 +26,27 @@ const Motor = (() => {
   let aguardandoClique = false;
   let ocupado = false;     // durante transições/cartões
 
+  /* ---------- imagens da aba "Imagens" (dados/galeria.js, carregado aqui mesmo) ---------- */
+  if (typeof Galeria === "undefined") {
+    const s = document.createElement("script");
+    s.src = caminho("src/javascript/dados/galeria.js");
+    document.head.appendChild(s);
+  }
+  let imagemPendente = null;   // imagem liberada que aparece grande na próxima cena mostrada
+
+  /* Libera as imagens ligadas a esta cena (pelo id da cena ou pela foto que ela mostra) */
+  function liberarImagens(id, cena) {
+    if (typeof Galeria === "undefined") return;
+    const capitulo = Roteiro.capituloDaCena[id];
+    const local = id.slice(capitulo.length + 1);
+    (Galeria[capitulo] || []).forEach(img => {
+      if ((img.cena && img.cena === local) || (img.foto && img.foto === cena.foto)) {
+        Estado.liberarImagem(img.id || `${capitulo}:${img.rota}`);
+        if (img.img && img.cena === local) imagemPendente = img;
+      }
+    });
+  }
+
   /* ---------- utilidades ---------- */
   const esperar = ms => new Promise(r => setTimeout(r, ms));
 
@@ -117,6 +138,7 @@ const Motor = (() => {
     const id = Roteiro.chave(idCena, estado.capitulo);
     const cena = Roteiro.cenas[id];
     if (!cena) { console.error("Cena inexistente:", id); return; }
+    liberarImagens(id, cena);
     if (cena.caminhos) { aplicarConsequencias(cena); mostrarCena(resolverCaminho(cena)); return; }
     clearTimeout(timerAuto);
     aguardandoClique = false;
@@ -222,7 +244,12 @@ const Motor = (() => {
 
   function aplicarItem(cena) {
     // "foto": retrato rápido, como uma foto, com o cenário atrás (Fotos em dados/personagens.js)
-    const foto = cena.foto && typeof Fotos !== "undefined" ? Fotos[cena.foto] : null;
+    let foto = cena.foto && typeof Fotos !== "undefined" ? Fotos[cena.foto] : null;
+    // imagem da aba "Imagens" liberada agora: aparece grande nesta cena (se a cena não tiver foto nem item)
+    if (!foto && !cena.item && imagemPendente) {
+      foto = { img: caminho("src/imagens/galeria/" + imagemPendente.img), formato: "cg" };
+    }
+    imagemPendente = null;
     if (foto) {
       el.item.classList.add("foto");
       el.item.classList.toggle("horizontal", foto.formato === "horizontal");

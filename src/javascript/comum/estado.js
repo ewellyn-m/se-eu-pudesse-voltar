@@ -11,6 +11,7 @@ const Estado = (() => {
   const CHAVE_PROGRESSO = daConta("progresso");
   const CHAVE_PERFIL = daConta("perfil");
   const CHAVE_ACUMULADO = daConta("acumulado");
+  const CHAVE_GALERIA = daConta("galeria");
 
   const CONFIG_PADRAO = {
     musica: true,
@@ -38,6 +39,7 @@ const Estado = (() => {
 
   const config = { ...CONFIG_PADRAO, ...ler(CHAVE_CONFIG, {}) };
   const progresso = { concluidos: [], ...ler(CHAVE_PROGRESSO, {}) };
+  const galeria = ler(CHAVE_GALERIA, []);
 
   return {
     config,
@@ -55,6 +57,15 @@ const Estado = (() => {
       if (!progresso.concluidos.includes(id)) {
         progresso.concluidos.push(id);
         gravar(CHAVE_PROGRESSO, progresso);
+      }
+    },
+
+    /* Imagens liberadas na aba "Imagens" (ids "capitulo52:kaito"...) */
+    imagemLiberada: id => galeria.includes(id),
+    liberarImagem(id) {
+      if (!galeria.includes(id)) {
+        galeria.push(id);
+        gravar(CHAVE_GALERIA, galeria);
       }
     },
 
