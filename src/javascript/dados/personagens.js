@@ -250,6 +250,7 @@ const Cenarios = {
   "beco-noite":      { img: CEN + "rua.png", tom: "noite" },
   galpao:            { img: CEN + "galpao.png" },
   "sala-de-karaoke": { img: CEN + "sala-de-karaoke.png" },
+  "frente-karaoke":  { img: CEN + "frente-karaoke.png" },             // calçada na frente do karaokê, à noite
   "loja-lamen":      { img: CEN + "loja-lamen.png" },
   parquinho:         { img: CEN + "parquinho.png" },
   ponte:             { img: CEN + "Ponte-Enferrujada.png" },

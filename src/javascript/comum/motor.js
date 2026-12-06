@@ -47,6 +47,18 @@ const Motor = (() => {
     });
   }
 
+  /* Fim de capítulo sem rota (1 a 26): libera a imagem do menino que mais ganhou afinidade neste capítulo */
+  function liberarPorAfinidade(capitulo) {
+    if (typeof Galeria === "undefined") return;
+    const semCena = (Galeria[capitulo] || []).filter(img => !img.cena && !img.foto && img.rota);
+    if (!semCena.length) return;
+    const antes = Estado.acumulado().pontos || {};
+    const ganho = r => (estado.pontos[r] || 0) - (antes[r] || 0);
+    const melhor = semCena.reduce((a, b) =>
+      ganho(b.rota) > ganho(a.rota) || (ganho(b.rota) === ganho(a.rota) && (estado.pontos[b.rota] || 0) > (estado.pontos[a.rota] || 0)) ? b : a);
+    Estado.liberarImagem(melhor.id || `${capitulo}:${melhor.rota}`);
+  }
+
   /* ---------- utilidades ---------- */
   const esperar = ms => new Promise(r => setTimeout(r, ms));
 
@@ -146,6 +158,7 @@ const Motor = (() => {
 
     if (cena.fim) {
       Estado.concluir(cena.fim);
+      liberarPorAfinidade(cena.fim);
       // afinidade, desvio e flags seguem para o próximo capítulo
       Estado.salvarAcumulado({ pontos: estado.pontos, flags: estado.flags });
       Estado.apagarJogo();

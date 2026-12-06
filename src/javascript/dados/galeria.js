@@ -22,9 +22,196 @@
  *  arquivo em src/imagens/galeria/ e escreva o nome dele em "img".
  *  Para colocar mais imagens num capítulo, é só acrescentar mais linhas.
  *
+ *  Capítulos 1 a 26 (antes de escolher a rota): as imagens não têm "cena".
+ *    No fim do capítulo, é liberada a imagem do menino de quem ela MAIS se
+ *    aproximou NAQUELE capítulo (quem ganhou mais pontos de afinidade nele).
+ *    Se quiser que uma delas seja liberada numa cena certa, é só pôr "cena".
+ *
  *  Quem já terminou um capítulo (do 27 em diante) ganha a imagem da rota que escolheu.
  */
 const Galeria = {
+  capitulo1: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo2: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo3: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo4: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo5: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo6: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo7: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo8: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo9: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo10: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo11: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo12: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo13: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo14: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo15: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo16: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo17: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo18: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo19: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo20: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo21: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo22: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo23: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo24: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo25: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
+  capitulo26: [
+    { rota: "kaito", img: null },
+    { rota: "takeo", img: null },
+    { rota: "blake", img: null },
+    { rota: "ryuji", img: null },
+    { rota: "victor", img: null }
+  ],
   capitulo27: [
     { rota: "kaito", cena: "fim_k0", img: null },
     { rota: "takeo", cena: "fim_t0", img: null },

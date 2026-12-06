@@ -345,7 +345,7 @@ Roteiro.registrar("capitulo3", {
     /* =================== CENA 5 — A LÍDER =================== */
     // Cenário: calçada na frente do karaokê, noite (usa "saida-colegio"). Neon piscando. Música: violino tenso.
     c5_01: { tipo: "narracao", cenario: "frente-karaoke", transicao: "tempo", legenda: "Cena 5 — A líder", sprite: null, texto: "A SN diz que vai ao banheiro. Desce a escada estreita do prédio e sai na calçada. O letreiro de neon do karaokê pisca em cima dela, rosa e azul.", proxima: "c5_02" },
-    c5_02: { tipo: "narracao", sprite: "reina:karaoke", texto: "A Reina está encostada na parede do outro lado da rua. Não de uniforme. De jaqueta de couro preta, calça escura, o cabelo longo preso num rabo alto. Ela parece mais velha. E muito mais perigosa.", proxima: "c5_03" },
+    c5_02: { tipo: "narracao", sprite: "reina:Reina_karaoke", texto: "A Reina está encostada na parede do outro lado da rua. Não de uniforme. De jaqueta de couro preta, calça escura, o cabelo longo preso num rabo alto. Ela parece mais velha. E muito mais perigosa.", proxima: "c5_03" },
     c5_03: { tipo: "narracao", texto: "Atrás dela, nas sombras, três garotas de jaqueta igual. Uma flor branca bordada nas costas de cada jaqueta. Um lírio.", proxima: "c5_04" },
     c5_04: { tipo: "pensamento", texto: "Um lírio. Eu já vi esse desenho. Pichado no muro do galpão.", proxima: "c5_05" },
     c5_05: { quem: "reina", texto: "Pontual. Eu gosto.", proxima: "c5_06" },
@@ -414,7 +414,7 @@ Roteiro.registrar("capitulo3", {
 
     /* =================== CENA 6 — O BECO =================== */
     // Cenário: rua escura e depois o beco (usa "saida-colegio" e "beco-mercado"). Música: tensão, batida lenta.
-    c6_01: { tipo: "narracao", cenario: "rua-noite", transicao: "tempo", legenda: "Cena 6 — O beco", sprite: null, texto: "Às dez da noite, as três saem do karaokê. A Mio e a Hana moram do mesmo lado da estação. A SN, do outro.", proxima: "c6_02" },
+    c6_01: { tipo: "narracao", cenario: "beco", transicao: "tempo", legenda: "Cena 6 — O beco", sprite: null, texto: "Às dez da noite, as três saem do karaokê. A Mio e a Hana moram do mesmo lado da estação. A SN, do outro.", proxima: "c6_02" },
     c6_02: { quem: "mio", sprite: "mio", texto: "Divide o táxi com a gente! A gente dá a volta!", proxima: "c6_03" },
     c6_03: { quem: "eu", texto: "São só dez minutos a pé. Eu vou bem.", proxima: "c6_04" },
     c6_04: { tipo: "pensamento", texto: "Mentira. Mas se o Jin estiver procurando o pendrive, eu não quero que ele procure perto delas.", proxima: "c6_05" },
