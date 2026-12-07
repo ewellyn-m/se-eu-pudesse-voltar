@@ -81,7 +81,7 @@ Roteiro.registrar("capitulo1", {
     c1_11: { quem: "mio", texto: "Finalmente. Achei que você tinha morrido. Quer metade?", proxima: "c1_12" },
     c1_12: { tipo: "narracao", texto: "A SN não responde. Ela fica olhando para a garota na frente dela como quem olha para uma foto que, de repente, começou a falar.", proxima: "c1_13" },
     c1_13: { tipo: "pensamento", texto: "Mio?", proxima: "c1_14" },
-    c1_14: { tipo: "pensamento", texto: "A Mio tem vinte e oito anos. Ela mora do outro lado do país. A última foto que eu vi dela tinha não tinha mais franja e tinha um cachorro.", proxima: "c1_15" },
+    c1_14: { tipo: "pensamento", texto: "A Mio tem vinte e oito anos. Ela mora do outro lado do país. A última foto que eu vi dela não tinha mais franja e tinha um cachorro.", proxima: "c1_15" },
     c1_15: { tipo: "pensamento", texto: "Essa Mio tem dezesseis.", proxima: "c1_16" },
     c1_16: { quem: "mio", texto: "...SN? Por que você está me olhando com essa cara? Eu tenho pão de queijo no dente?", proxima: "c1_esc1" },
 
@@ -544,7 +544,7 @@ Roteiro.registrar("capitulo1", {
     rA_12: { tipo: "narracao", texto: "Uma sirene toca longe. Os três fogem.", proxima: "rA_13" },
     rA_13: { tipo: "narracao", sprite: "takeo", texto: "O Takeo escorrega pela parede até sentar no chão. Ele olha para a SN como se ela tivesse caído do céu.", proxima: "rA_14" },
     rA_14: { quem: "takeo", texto: "Como você... segurou aquilo?", proxima: "rA_15" },
-    rA_15: { quem: "eu", texto: "Eu não sei.. Eu so segurei... Adrenalina!?", proxima: "rA_16" },
+    rA_15: { quem: "eu", texto: "Eu não sei... Eu só segurei... Adrenalina!?", proxima: "rA_16" },
     rA_16: { quem: "takeo", texto: "SN, ele bateu no Kaito com aquele cano mês passado.", proxima: "rA_17" },
     rA_17: { tipo: "narracao", texto: "Ela não responde. A palma da mão dela está sangrando, cortada pela borda do metal.", proxima: "rA_18" },
     rA_18: { tipo: "narracao", texto: "O Takeo percebe antes dela. Ele rasga um pedaço da barra da camisa e enrola na mão dela com cuidado.", proxima: "rA_19" },
@@ -553,7 +553,7 @@ Roteiro.registrar("capitulo1", {
     rA_21: { quem: "takeo", texto: "Eu precisava. Ele ia apanhar sozinho.", proxima: "rA_22" },
     rA_22: { quem: "eu", texto: "E o que você tem a ver com isso, Takeo?", proxima: "rA_23" },
     rA_23: { tipo: "narracao", texto: "Ele segura a mão enfaixada dela um segundo a mais do que deveria.", proxima: "rA_24" },
-    rA_24: { quem: "takeo", texto: "Sobre o cano... Vou fingir que não vi", proxima: "rA_25" },
+    rA_24: { quem: "takeo", texto: "Sobre o cano... Vou fingir que não vi.", proxima: "rA_25" },
     rA_25: { tipo: "pensamento", flags: ["Takeo_sabe_da_forca"], texto: "O preço: o Takeo sabe do meu segredo. E pela primeira vez ele me olhou não como a garota que ele protege, mas como alguém que o protegeu.", proxima: "tr_01" },
 
     /* ---------- Rota B — Kaito: "Não é isso" ---------- */
@@ -644,7 +644,7 @@ Roteiro.registrar("capitulo1", {
 
     /* =================== EPÍLOGO — O QUE EU SEI =================== */
     // Cenário: quarto da SN aos 16, noite. Pôsteres antigos, abajur aceso. Música: piano do prólogo, mais leve.
-    ep_01: { tipo: "narracao", cenario: "quarto-sn", transicao: "tempo", legenda: "Epílogo — O que eu sei", sprite: null, texto: "O quarto dela está exatamente como era. Os pôsteres desbotados. A pilha de livros do lado da cama. A colcha de estrelinhas que ela jurava que tinha jogado fora.", proxima: "ep_02" },
+    ep_01: { tipo: "narracao", cenario: "quarto-sn", transicao: "tempo", legenda: "Epílogo — O que eu sei", sprite: null, texto: "O quarto dela está exatamente como era. Os pôsteres desbotados. A pilha de livros do lado da cama. A colcha rosa florida que ela jurava que tinha jogado fora.", proxima: "ep_02" },
     ep_02: { tipo: "narracao", texto: "Ela passa um bom tempo só parada na porta, sem coragem de entrar.", proxima: "ep_03" },
     ep_03: { tipo: "narracao", texto: "Depois senta na escrivaninha, abre o caderno azul e escreve no topo de uma página nova: O que eu sei.", proxima: "ep_04" },
     ep_04: { tipo: "narracao", texto: "1. O Takeo morre daqui, protegendo alguém.", proxima: "ep_05" },
@@ -670,7 +670,7 @@ Roteiro.registrar("capitulo1", {
       { flag: "Rota_Ryuji", proxima: "ep_11ryuji" }
     ], proxima: "ep_11takeo" },
 
-    ep_11takeo: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "Eai, como ta sua mão? doendo? Eu não consigo dormir pensando nisso...", escolhas: [
+    ep_11takeo: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "E aí, como tá sua mão? Doendo? Eu não consigo dormir pensando nisso...", escolhas: [
       { texto: "A. “Está melhor. Obrigada por cuidar de mim.”", proxima: "ep_18", pontos: { takeo: 2 } },
       { texto: "B. “Dorme, Takeo. Eu estou bem.”", proxima: "ep_18", pontos: { takeo: 1 } }
     ]},
