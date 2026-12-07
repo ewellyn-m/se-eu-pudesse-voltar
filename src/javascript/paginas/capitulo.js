@@ -26,11 +26,12 @@ document.addEventListener("DOMContentLoaded", () => {
   const marcarMusica = () => btnMusica.setAttribute("aria-pressed", String(Estado.config.musica));
   Musica.aoMudar(marcarMusica);
   marcarMusica();
+  btnMusica.dataset.abreSom = "";   // abre o painel de volume (Músicas / Ambientes)
 
   const acoes = {
     historico: abrirHistorico,
     auto: () => Motor.alternarAuto(),
-    musica: () => Musica.alternar(),
+    musica: () => Musica.abrirPainel(btnMusica),
     pausa: abrirPausa,
     retomar: () => $("#modal-pausa").close(),
     config: () => { PainelConfig.montar($("[data-painel-config]")); abrirModal("#modal-config"); }
