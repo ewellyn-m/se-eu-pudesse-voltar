@@ -44,7 +44,7 @@ Roteiro.registrar("capitulo18", {
 
     /* =================== ABERTURA — A MALA =================== */
     // Cenário: apartamento da SN, segunda cedo. Música: piano leve.
-    c0_01: { tipo: "narracao", cenario: "sala-sn", transicao: "tempo", legenda: "Segunda, 6h50", sprite: null, texto: "Segunda-feira. Antes das sete da manhã, a campainha toca. A SN abre a porta de pijama, com a escova de dente na boca.", proxima: "c0_02" },
+    c0_01: { tipo: "narracao", cenario: "sala-sn", transicao: "tempo", legenda: "Segunda, 6h50", sprite: null, texto: "Segunda-feira. Antes das sete da manhã, a campainha toca. Abro a porta de pijama, com a escova de dente na boca.", proxima: "c0_02" },
     c0_02: { sprite: "avo", tipo: "narracao", texto: "A avó. Com uma mala de rodinha, duas sacolas de pano e a plantinha da caneca rachada debaixo do braço.", proxima: "c0_03" },
     c0_03: { quem: "avo", texto: "Estourou o cano da cozinha. Às quatro da manhã. A água chegou na sala. O síndico disse que conserta até quinta. Eu vou ficar aqui. Já avisei a sua mãe. Ela disse “mãe, são seis e cinquenta”. Eu disse “eu sei ver as horas”.", proxima: "c0_04" },
     c0_04: { tipo: "narracao", texto: "Ela entra sem esperar resposta. Coloca a plantinha na janela da cozinha, do lado da outra. Olha as duas. Satisfeita.", proxima: "c0_05" },
@@ -62,13 +62,13 @@ Roteiro.registrar("capitulo18", {
     c1_04: { quem: "desconhecido", rotulo: "Outra aluna", texto: "Eu ouvi que ela é de outra cidade. Que veio só pra isso. Que é tipo uma lutadora de verdade.", proxima: "c1_05" },
     c1_05: { tipo: "narracao", texto: "Na frente do bebedouro, um grupo em volta de um celular. Um vídeo tremido, filmado de longe, atrás de uma cerca. Só dá para ver pontinhos se mexendo num pátio cinza. E, por meio segundo, um boné preto.", proxima: "c1_06" },
     c1_06: { quem: "desconhecido", rotulo: "Aluno do 2º ano", texto: "Olha! Ali! A menina do boné!", proxima: "c1_07" },
-    c1_07: { tipo: "narracao", texto: "A SN passa pelo grupo. Ninguém olha para ela. Ninguém nunca olha para ela no corredor. Hoje, pela primeira vez, ela agradece isso.", proxima: "c1_08" },
+    c1_07: { tipo: "narracao", texto: "Passo pelo grupo. Ninguém olha para mim. Ninguém nunca olha para mim no corredor. Hoje, pela primeira vez, eu agradeço isso.", proxima: "c1_08" },
     c1_08: { tipo: "narracao", cenario: "sala-de-aula", sprite: "mio", texto: "Na sala, a Mio está em pé na cadeira. Literalmente. Contando a história para quem quiser ouvir.", proxima: "c1_09" },
     c1_09: { quem: "mio", texto: "...e aí ela SUMIU. Assim. Ninguém viu o rosto. Ninguém sabe o nome. É a coisa mais legal que já aconteceu nessa cidade. Eu quero ser amiga dela. Eu quero que ela me ensine a quebrar coisas.", proxima: "c1_10" },
     c1_10: { quem: "hana", sprite: "hana", texto: "Uma barra de ferro maciço de um metro e meio, com uns dois centímetros de diâmetro, quebrada com as mãos. Isso não é humanamente possível. Deve ser montagem. Ou a barra já estava podre de ferrugem.", proxima: "c1_11" },
     c1_11: { quem: "mio", sprite: "mio", texto: "Hana, deixa eu ter uma heroína!", proxima: "c1_12" },
     c1_12: { quem: "hana", sprite: "hana", texto: "Pode ter. Mas ela está usando física errada.", proxima: "c1_13" },
-    c1_13: { tipo: "narracao", sprite: null, texto: "A SN senta. Abre o caderno. Não consegue escrever nada.", proxima: "c1_esc1" },
+    c1_13: { tipo: "narracao", sprite: null, texto: "Sento. Abro o caderno. Não consigo escrever nada.", proxima: "c1_esc1" },
 
     // ▶ ESCOLHA 1 — A heroína da Mio
     c1_esc1: { escolhas: [
@@ -79,27 +79,27 @@ Roteiro.registrar("capitulo18", {
     c1_1a_1: { quem: "mio", sprite: "mio", texto: "No lugar certo? Ela estava no lugar MAIS errado do mundo. E fez a coisa certa. Isso é ser heroína.", proxima: "c1_14" },
     c1_1b_1: { tipo: "narracao", sprite: "mio", texto: "A Mio para. Pensa. Desce da cadeira, devagar.", proxima: "c1_1b_2" },
     c1_1b_2: { quem: "mio", texto: "...É. Se eu fosse forte assim, eu também ia esconder. Imagina todo mundo te pedindo pra abrir pote de pepino.", proxima: "c1_14" },
-    c1_1c_1: { tipo: "narracao", texto: "Ela sorri para o caderno. A Hana repara. Mas a Hana repara em tudo, e acha que é porque a SN está achando a Mio engraçada.", proxima: "c1_14" },
+    c1_1c_1: { tipo: "narracao", texto: "Sorrio para o caderno. A Hana repara. Mas a Hana repara em tudo, e acha que é porque eu estou achando a Mio engraçada.", proxima: "c1_14" },
 
     // (todas as opções continuam aqui)
     c1_14: { tipo: "narracao", sprite: null, texto: "A porta da sala abre. E alguém entra que não entrava há três semanas.", proxima: "c1_15" },
     c1_15: { sprite: "ren", tipo: "narracao", texto: "O Ren. Uniforme passado. Cabelo arrumado. Um livro de xadrez embaixo do braço. Ele cumprimenta o professor com uma reverência pequena.", proxima: "c1_16" },
     c1_16: { quem: "ren", texto: "Desculpa a demora. Eu estava doente.", proxima: "c1_17" },
     c1_17: { tipo: "narracao", texto: "Ele senta na carteira perto da porta. Abre o caderno. Copia a matéria do quadro. Responde a primeira pergunta do professor. Certo.", proxima: "c1_18" },
-    c1_18: { tipo: "narracao", texto: "Ele não olha para ela. Nenhuma vez. Durante a aula inteira. Ela sente, mesmo assim, como quem sente um ventilador ligado nas costas.", proxima: "c1_19" },
+    c1_18: { tipo: "narracao", texto: "Ele não olha para mim. Nenhuma vez. Durante a aula inteira. Eu sinto, mesmo assim, como quem sente um ventilador ligado nas costas.", proxima: "c1_19" },
     c1_19: { tipo: "pensamento", texto: "Ninguém nessa escola sabe quem era a menina do boné. Só ele.", proxima: "c1_20" },
     c1_20: { sprite: null, tipo: "pensamento", texto: "E ele não vai contar. Ele nunca conta nada. Ele guarda.", proxima: "c2_01" },
 
     /* =================== CENA 2 — O COLCHÃO =================== */
     // Cenário: quarto da SN, segunda à noite. Música: piano baixo, quente.
-    c2_01: { tipo: "narracao", cenario: "quarto-sn", transicao: "tempo", legenda: "Segunda, 22h", sprite: null, texto: "À noite, a mãe sai para o plantão. A avó deita no colchão do lado da cama da SN. Com rolinhos no cabelo. E uma camisola de flor que ela tem desde antes da SN nascer.", proxima: "c2_02" },
+    c2_01: { tipo: "narracao", cenario: "quarto-sn", transicao: "tempo", legenda: "Segunda, 22h", sprite: null, texto: "À noite, a minha mãe sai para o plantão. A minha avó deita no colchão do lado da minha cama. Com rolinhos no cabelo. E uma camisola de flor que ela tem desde antes de eu nascer.", proxima: "c2_02" },
     c2_02: { quem: "avo", texto: "Apaga a luz. Mas deixa a da rua. Eu não durmo no escuro total. Fico achando que morri.", proxima: "c2_03" },
-    c2_03: { tipo: "narracao", texto: "A SN apaga. A luz amarela do poste entra pela cortina. A avó fica olhando para o teto.", proxima: "c2_04" },
+    c2_03: { tipo: "narracao", texto: "Eu apago. A luz amarela do poste entra pela cortina. A minha avó fica olhando para o teto.", proxima: "c2_04" },
     c2_04: { quem: "avo", texto: "Esse quarto é bom. Pequeno, mas bom. Seu avô e eu moramos dez anos num quarto menor que esse. Com a sua mãe e a sua tia dormindo numa cama só.", proxima: "c2_05" },
     c2_05: { tipo: "pensamento", texto: "A minha tia. Ela falou da Sora sem perceber. Como quem fala de alguém que só mudou de cidade.", proxima: "c2_06" },
     c2_06: { quem: "eu", texto: "Como era?", proxima: "c2_07" },
     c2_07: { quem: "avo", texto: "Barulhento. A sua mãe falava dormindo. A sua tia chutava. Seu avô roncava. Eu era a única que dormia direito. Por isso eu acordava primeiro e comia o pão mais quente.", proxima: "c2_08" },
-    c2_08: { tipo: "narracao", texto: "Ela ri sozinha no escuro. A SN ri também.", proxima: "c2_09" },
+    c2_08: { tipo: "narracao", texto: "Ela ri sozinha no escuro. Eu rio também.", proxima: "c2_09" },
     c2_09: { quem: "avo", texto: "E você? Tem alguém que te faz ficar acordada de noite? Não me olha assim. Eu ouvi o celular vibrar quatro vezes enquanto você escovava o dente.", proxima: "c2_esc2" },
 
     // ▶ ESCOLHA 2 — No escuro com a avó
@@ -119,23 +119,23 @@ Roteiro.registrar("capitulo18", {
     c2_2c_3: { quem: "avo", texto: "Aí eu soube. Não foi o pão. Foi que ele achou que ninguém ia ver. E fez mesmo assim.", proxima: "c2_10" },
 
     // (todas as opções continuam aqui)
-    c2_10: { tipo: "narracao", texto: "Depois de um tempo, a respiração da avó fica lenta. Ela dorme. Ronca um pouquinho. Igual ela disse que o avô roncava.", proxima: "c2_11" },
+    c2_10: { tipo: "narracao", texto: "Depois de um tempo, a respiração da minha avó fica lenta. Ela dorme. Ronca um pouquinho. Igual ela disse que o meu avô roncava.", proxima: "c2_11" },
     c2_11: { tipo: "pensamento", texto: "Na sexta eu quebrei uma barra de ferro no meio. Hoje eu estou deitada no escuro ouvindo a minha avó roncar. As duas coisas são eu.", proxima: "c3_01" },
 
     /* =================== CENA 3 — TEORIAS =================== */
     // Cenário: lojinha de lámen do tio do Kaito, terça à tarde (usa "beco-mercado"). FORA da escola.
     // Música: tema da gangue, versão engraçada.
-    c3_01: { tipo: "narracao", cenario: "loja-lamen", transicao: "tempo", legenda: "Terça — Cena 3 — Teorias", sprite: null, texto: "Terça, depois da aula. A avó pediu lámen. “Daquele lugar que você falou.” A SN vai até a lojinha do tio do Kaito com uma marmita de vidro dentro da sacola.", proxima: "c3_02" },
+    c3_01: { tipo: "narracao", cenario: "loja-lamen", transicao: "tempo", legenda: "Terça — Cena 3 — Teorias", sprite: null, texto: "Terça, depois da aula. A minha avó pediu lámen. “Daquele lugar que você falou.” Vou até a lojinha do tio do Kaito com uma marmita de vidro dentro da sacola.", proxima: "c3_02" },
     c3_02: { tipo: "narracao", texto: "No balcão, os quatro. O Kaito atrás, de avental, mexendo uma panela. O Blake, o Ryuji e o Victor sentados nos banquinhos, cada um com uma tigela. O Caramelo dormindo embaixo do banquinho do Victor.", proxima: "c3_03" },
     c3_03: { quem: "ryuji", sprite: "ryuji", texto: "...e eu estou dizendo, ela é uma lutadora profissional. Da Coreia. Disfarçada de estudante. Uma espiã.", proxima: "c3_04" },
     c3_04: { quem: "victor", texto: "Ela é a minha futura esposa. Eu já decidi. Uma mulher que quebra ferro é uma mulher que protege o lar.", proxima: "c3_05" },
     c3_05: { quem: "blake", sprite: "blake", texto: "Você nem viu o rosto dela.", proxima: "c3_06" },
     c3_06: { quem: "victor", texto: "Eu vi o boné. O boné era lindo.", proxima: "c3_07" },
-    c3_07: { tipo: "narracao", sprite: "kaito", texto: "O Kaito levanta os olhos da panela. Vê a SN na porta. Para de mexer.", proxima: "c3_08" },
+    c3_07: { tipo: "narracao", sprite: "kaito", texto: "O Kaito levanta os olhos da panela. Me vê na porta. Para de mexer.", proxima: "c3_08" },
     c3_08: { quem: "kaito", texto: "...Oi.", proxima: "c3_09" },
     c3_09: { quem: "eu", texto: "Um lámen de missô pra viagem. Pra minha avó. Ela está passando uns dias lá em casa.", proxima: "c3_10" },
     c3_10: { quem: "ryuji", sprite: "ryuji", texto: "SN! Você chegou na hora certa! Ajuda a gente! Quem você acha que é a menina do boné?", proxima: "c3_11" },
-    c3_11: { tipo: "narracao", texto: "Os quatro olham para ela. O Kaito também, por cima da panela. Esperando. Nenhum deles desconfia de nada. Eles estão perguntando como quem pergunta de um filme.", proxima: "c3_12" },
+    c3_11: { tipo: "narracao", texto: "Os quatro olham para mim. O Kaito também, por cima da panela. Esperando. Nenhum deles desconfia de nada. Eles estão perguntando como quem pergunta de um filme.", proxima: "c3_12" },
     c3_12: { quem: "kaito", sprite: "kaito", texto: "Eu vou achar ela. Ela salvou a minha vida. Eu tenho que agradecer. Eu estava cego, cheio de cimento, de costas. Se não fosse ela...", proxima: "c3_cam1" },
     c3_cam1: { caminhos: [
       { flag: "Agua_olhos_Kaito", proxima: "c3_agua" }
@@ -171,22 +171,22 @@ Roteiro.registrar("capitulo18", {
       { flag: "Contou_lamen_avo", proxima: "c3_avo_lamen" }
     ], proxima: "c3_16" },
     c3_avo_lamen: { tipo: "pensamento", texto: "“Lámen sem pedir. Na minha época era flor.” Se eu contar pra ela que ele deu dois ovos, ela vai querer conhecer ele.", proxima: "c3_16" },
-    c3_16: { cenario: "cozinha", tipo: "narracao", sprite: null, texto: "Em casa, a avó come o lámen inteiro na mesa da cozinha. Toma o caldo direto da marmita, segurando com as duas mãos.", proxima: "c3_17" },
+    c3_16: { cenario: "cozinha", tipo: "narracao", sprite: null, texto: "Em casa, a minha avó come o lámen inteiro na mesa da cozinha. Toma o caldo direto da marmita, segurando com as duas mãos.", proxima: "c3_17" },
     c3_17: { quem: "avo", texto: "Dois ovos. Hm. Quem coloca dois ovos sem cobrar está querendo agradar alguém. E não sou eu, porque ele nunca me viu.", proxima: "c4_01" },
 
     /* =================== CENA 4 — ROXO =================== */
     // Cenário: sala de aula, quarta de manhã. Música: violão leve.
     c4_01: { tipo: "narracao", cenario: "sala-de-aula", transicao: "tempo", legenda: "Quarta — Cena 4 — Roxo", sprite: "takeo", texto: "Quarta. O rosto do Takeo está de três cores. Roxo no olho esquerdo. Verde na bochecha. Amarelo no queixo. Ele diz para os professores que caiu da escada.", proxima: "c4_02" },
     c4_02: { quem: "takeo", texto: "É sério. Eu caí. De uma escada. Muito alta. Várias vezes.", proxima: "c4_03" },
-    c4_03: { tipo: "narracao", texto: "No intervalo, a SN tira da mochila um saquinho de ervilha congelada que ela pegou do congelador de casa de manhã, enrolado num pano de prato. Coloca na mesa dele.", proxima: "c4_04" },
+    c4_03: { tipo: "narracao", texto: "No intervalo, tiro da mochila um saquinho de ervilha congelada que eu peguei do congelador de casa de manhã, enrolado num pano de prato. Coloco na mesa dele.", proxima: "c4_04" },
     c4_04: { quem: "takeo", texto: "...Você trouxe ervilha pra escola?", proxima: "c4_05" },
     c4_05: { quem: "eu", texto: "Minha avó disse que é o melhor pra olho roxo. Ela está lá em casa essa semana.", proxima: "c4_06" },
     c4_06: { quem: "takeo", texto: "A sua avó? A do balanço? Que gritava da janela quando a gente ia alto demais?", proxima: "c4_07" },
     c4_07: { quem: "eu", texto: "Essa.", proxima: "c4_08" },
-    c4_08: { tipo: "narracao", texto: "Ele coloca a ervilha no olho. Faz uma careta. Fica assim, com meio rosto escondido, olhando para ela com o olho bom.", proxima: "c4_09" },
+    c4_08: { tipo: "narracao", texto: "Ele coloca a ervilha no olho. Faz uma careta. Fica assim, com meio rosto escondido, olhando para mim com o olho bom.", proxima: "c4_09" },
     c4_09: { quem: "takeo", texto: "Na sexta... eu achei que eu ia morrer. Numa poça. De cimento. Que jeito idiota de morrer.", proxima: "c4_10" },
     c4_10: { quem: "takeo", texto: "E eu pensei numa coisa só. Que eu não tinha te falado...", proxima: "c4_11" },
-    c4_11: { tipo: "narracao", texto: "Ele para. Ela espera. Ele abaixa a ervilha. Olha para ela. Fica vermelho embaixo do roxo, o que deixa o rosto dele de quatro cores.", proxima: "c4_12" },
+    c4_11: { tipo: "narracao", texto: "Ele para. Eu espero. Ele abaixa a ervilha. Olha para mim. Fica vermelho embaixo do roxo, o que deixa o rosto dele de quatro cores.", proxima: "c4_12" },
     c4_12: { quem: "takeo", texto: "...que o bolinho de frango é o meu preferido também. Eu sempre dava pra você porque você gostava mais. Mas é o meu preferido. Pronto. Eu precisava falar isso antes de morrer.", proxima: "c4_13" },
     c4_13: { tipo: "pensamento", texto: "Não era isso. Não era isso que ele ia falar. Eu vi a cara dele.", proxima: "c4_cam1" },
     c4_cam1: { caminhos: [
@@ -202,19 +202,19 @@ Roteiro.registrar("capitulo18", {
     ]},
     c4_4a_1: { tipo: "narracao", texto: "O Takeo sorri. Dói. Ele sorri mesmo assim.", proxima: "c4_4a_2" },
     c4_4a_2: { quem: "takeo", texto: "Metade. Tá. Mas eu escolho a metade. Porque eu esperei dez anos.", proxima: "c4_14" },
-    c4_4b_1: { tipo: "narracao", texto: "Ele fica olhando para ela. O olho bom muito aberto. O roxo muito roxo.", proxima: "c4_4b_2" },
+    c4_4b_1: { tipo: "narracao", texto: "Ele fica olhando para mim. O olho bom muito aberto. O roxo muito roxo.", proxima: "c4_4b_2" },
     c4_4b_2: { quem: "takeo", texto: "...Não era. Mas a outra coisa eu quero falar sem ervilha na cara. Num lugar mais bonito. Um dia.", proxima: "c4_4b_3" },
     c4_4b_3: { tipo: "pensamento", texto: "O Takeo tímido é também o Takeo mais direto do mundo. Ele não vai demorar dez anos dessa vez.", proxima: "c4_14" },
-    c4_4c_1: { tipo: "narracao", texto: "Ela pega a ervilha. Segura no olho dele. Com a outra mão, afasta o cabelo da testa para não molhar. Ele fica muito parado. Muito.", proxima: "c4_4c_2" },
+    c4_4c_1: { tipo: "narracao", texto: "Pego a ervilha. Seguro no olho dele. Com a outra mão, afasto o cabelo da testa para não molhar. Ele fica muito parado. Muito.", proxima: "c4_4c_2" },
     c4_4c_2: { quem: "takeo", texto: "...Assim eu não consigo copiar a matéria.", proxima: "c4_4c_3" },
     c4_4c_3: { quem: "eu", texto: "Eu copio pra você. Duas vezes. A primeira fica feia.", proxima: "c4_4c_4" },
-    c4_4c_4: { tipo: "narracao", texto: "Ele ri. A ervilha treme. Ela continua segurando.", proxima: "c4_14" },
+    c4_4c_4: { tipo: "narracao", texto: "Ele ri. A ervilha treme. Eu continuo segurando.", proxima: "c4_14" },
 
     // (todas as opções continuam aqui)
-    c4_14: { tipo: "narracao", sprite: "reina", texto: "Do outro lado da sala, a Reina está olhando para os dois. Ela não está com cara de briga. Está com cara de quem está esperando o celular tocar. Ele toca.", proxima: "c4_15" },
+    c4_14: { tipo: "narracao", sprite: "reina", texto: "Do outro lado da sala, a Reina está olhando para nós dois. Ela não está com cara de briga. Está com cara de quem está esperando o celular tocar. Ele toca.", proxima: "c4_15" },
     c4_15: { tipo: "narracao", texto: "Ela lê. E fica de pé. E dá um grito. Um grito de felicidade, no meio da sala, que faz o professor de química derrubar o giz.", proxima: "c4_16" },
     c4_16: { quem: "reina", texto: "Ela recebeu alta! A minha avó! Vai pra casa amanhã!", proxima: "c4_17" },
-    c4_17: { tipo: "narracao", texto: "A Akane abraça ela. A Reina, que nunca deixa ninguém abraçar ela em público, deixa. Depois vira para a SN, ainda com a Akane pendurada no pescoço.", proxima: "c4_18" },
+    c4_17: { tipo: "narracao", texto: "A Akane abraça ela. A Reina, que nunca deixa ninguém abraçar ela em público, deixa. Depois vira para mim, ainda com a Akane pendurada no pescoço.", proxima: "c4_18" },
     c4_18: { quem: "reina", texto: "Sábado. Pudim. Na minha casa. Com ela. Você vem. E não quebra nenhum travesseiro.", proxima: "c4_cam2" },
     c4_cam2: { caminhos: [
       { flag: "Admitiu_Takeo_Reina", proxima: "c4_reina_briga" }
@@ -223,15 +223,15 @@ Roteiro.registrar("capitulo18", {
 
     /* =================== CENA 5 — A ENFERMARIA =================== */
     // Cenário: corredor da enfermaria, quarta à tarde (usa "corredor"). Música: violino baixo.
-    c5_01: { tipo: "narracao", cenario: "corredor", transicao: "tempo", legenda: "Cena 5 — A enfermaria", sprite: null, texto: "Depois do almoço, a SN passa pelo corredor da enfermaria. A porta está aberta.", proxima: "c5_02" },
+    c5_01: { tipo: "narracao", cenario: "corredor", transicao: "tempo", legenda: "Cena 5 — A enfermaria", sprite: null, texto: "Depois do almoço, passo pelo corredor da enfermaria. A porta está aberta.", proxima: "c5_02" },
     c5_02: { tipo: "narracao", sprite: "blake", texto: "Lá dentro, o Blake está sentado na maca, com a mão direita enfaixada pela metade. Os nós dos dedos em carne viva, da sexta. E a Sayuri, sentada do lado, terminando de enrolar a faixa.", proxima: "c5_03" },
     c5_03: { quem: "sayuri", texto: "Você nunca cuida dessa mão. Desde o primeiro ano. Você bate em parede quando fica nervoso e depois esconde no bolso.", proxima: "c5_04" },
     c5_04: { tipo: "narracao", texto: "O Blake não responde. Mas deixa ela enrolar. E, quando ela termina, ela não solta a mão dele logo. Fica segurando um pouco.", proxima: "c5_05" },
-    c5_05: { tipo: "narracao", texto: "A SN dá um passo para trás. E esbarra em alguém.", proxima: "c5_06" },
+    c5_05: { tipo: "narracao", texto: "Dou um passo para trás. E esbarro em alguém.", proxima: "c5_06" },
     c5_06: { tipo: "narracao", sprite: "mio", texto: "A Mio. Com um band-aid de gatinho na mão, que ela trouxe da mochila. Para o Blake.", proxima: "c5_07" },
     c5_07: { tipo: "narracao", texto: "Ela olha para dentro da enfermaria. Para a mão do Blake na mão da Sayuri. Para o band-aid de gatinho na própria mão.", proxima: "c5_08" },
     c5_08: { tipo: "narracao", texto: "Ela guarda o band-aid no bolso. Vira. E anda. Rápido. Sem correr, porque correr ia chamar atenção.", proxima: "c5_09" },
-    c5_09: { tipo: "narracao", cenario: "corredor", sprite: null, texto: "A SN alcança a Mio no fim do corredor, perto da escada do terraço. A Mio está sentada no degrau, com os joelhos dobrados. Não está chorando. Está com a cara de quem está fazendo muita força para não chorar.", proxima: "c5_10" },
+    c5_09: { tipo: "narracao", cenario: "corredor", sprite: null, texto: "Alcanço a Mio no fim do corredor, perto da escada do terraço. A Mio está sentada no degrau, com os joelhos dobrados. Não está chorando. Está com a cara de quem está fazendo muita força para não chorar.", proxima: "c5_10" },
     c5_10: { quem: "mio", sprite: "mio", texto: "Eu sou muito idiota. Eu trouxe band-aid de gatinho. Pra um cara de um metro e noventa que briga com gangue.", proxima: "c5_11" },
     c5_11: { quem: "mio", texto: "Ela jogou água podre em você, SN. E ele deixa ela segurar a mão dele. Como se nada. Como se ela fosse...", proxima: "c5_12" },
     c5_12: { tipo: "narracao", texto: "Ela não termina.", proxima: "c5_13" },
@@ -244,36 +244,36 @@ Roteiro.registrar("capitulo18", {
       { texto: "B. “Fala com ele, Mio. Não comigo. Com ele.”", proxima: "c5_5b_1", pontos: { mio: 2 }, flags: ["Mio_fala_Blake"] },
       { texto: "C. “Eu também fiquei mal. Quando ela segurou a mão dele.”", proxima: "c5_5c_1", pontos: { mio: 1, blake: 1 }, flags: ["Admitiu_Mio_ciume"] }
     ]},
-    c5_5a_1: { tipo: "narracao", texto: "Ela senta. Pega o band-aid. Abre. Cola no dedo indicador, onde não tem machucado nenhum.", proxima: "c5_5a_2" },
+    c5_5a_1: { tipo: "narracao", texto: "Eu sento. Pego o band-aid. Abro. Colo no dedo indicador, onde não tem machucado nenhum.", proxima: "c5_5a_2" },
     c5_5a_2: { quem: "mio", texto: "...Você não está machucada.", proxima: "c5_5a_3" },
     c5_5a_3: { quem: "eu", texto: "Agora estou. Tem um gatinho no meu dedo. É grave.", proxima: "c5_5a_4" },
-    c5_5a_4: { tipo: "narracao", texto: "A Mio ri. Um riso molhado. E encosta a cabeça no ombro da SN.", proxima: "c5_15" },
+    c5_5a_4: { tipo: "narracao", texto: "A Mio ri. Um riso molhado. E encosta a cabeça no meu ombro.", proxima: "c5_15" },
     c5_5b_1: { quem: "mio", texto: "E falar o quê? “Para de deixar a menina que eu odeio segurar a sua mão”?", proxima: "c5_5b_2" },
     c5_5b_2: { quem: "eu", texto: "Pode ser. Ou só “eu trouxe um band-aid pra você e fiquei triste”. É verdade. Ele sabe ouvir verdade.", proxima: "c5_5b_3" },
     c5_5b_3: { tipo: "narracao", texto: "A Mio fica olhando para o band-aid. Depois guarda de novo no bolso. Com cuidado. Como quem guarda para depois.", proxima: "c5_15" },
-    c5_5c_1: { tipo: "narracao", texto: "A Mio vira para ela. Devagar. Os olhos ainda molhados.", proxima: "c5_5c_2" },
+    c5_5c_1: { tipo: "narracao", texto: "A Mio vira para mim. Devagar. Os olhos ainda molhados.", proxima: "c5_5c_2" },
     c5_5c_2: { quem: "mio", texto: "Você... também?", proxima: "c5_5c_3" },
     c5_5c_3: { quem: "eu", texto: "Quando ela segurou a mão dele, eu também fiquei mal. Não sei se do mesmo jeito que você. Um pouco. Só isso.", proxima: "c5_5c_4" },
-    c5_5c_4: { tipo: "narracao", texto: "A Mio fica quieta muito tempo. Depois segura a mão da SN. Forte.", proxima: "c5_5c_5" },
+    c5_5c_4: { tipo: "narracao", texto: "A Mio fica quieta muito tempo. Depois segura a minha mão. Forte.", proxima: "c5_5c_5" },
     c5_5c_5: { quem: "mio", texto: "Então a gente fica mal junto. É melhor do que separado. E se um dia for você... eu vou ficar triste. Mas vou ficar do seu lado. Promete que faz igual?", proxima: "c5_5c_6" },
     c5_5c_6: { quem: "eu", texto: "Prometo.", proxima: "c5_15" },
 
     // (todas as opções continuam aqui)
-    c5_15: { tipo: "narracao", sprite: null, texto: "O sinal toca. As duas descem a escada juntas. No caminho, passam pela porta da enfermaria. A Sayuri já foi embora. O Blake está sozinho na maca, olhando para a faixa na mão.", proxima: "c5_16" },
-    c5_16: { tipo: "narracao", texto: "Ele levanta os olhos. Vê as duas. Vê a Mio. A boca dele abre. A Mio passa reto. A boca dele fecha.", proxima: "c6_01" },
+    c5_15: { tipo: "narracao", sprite: null, texto: "O sinal toca. Nós duas descemos a escada juntas. No caminho, passamos pela porta da enfermaria. A Sayuri já foi embora. O Blake está sozinho na maca, olhando para a faixa na mão.", proxima: "c5_16" },
+    c5_16: { tipo: "narracao", texto: "Ele levanta os olhos. Vê nós duas. Vê a Mio. A boca dele abre. A Mio passa reto. A boca dele fecha.", proxima: "c6_01" },
 
     /* =================== CENA 6 — DEZ METROS =================== */
     // Cenário: portão da escola, quarta depois da aula (usa "saida-colegio"). Música: violão calmo.
     c6_01: { tipo: "narracao", cenario: "saida-colegio", transicao: "tempo", legenda: "Cena 6 — Dez metros", sprite: "blake", texto: "Depois da aula, no portão, o Blake está encostado no muro. A mão enfaixada no bolso. Esperando o Kaito, que sempre demora porque fica ajudando o zelador a fechar as janelas do segundo andar.", proxima: "c6_02" },
-    c6_02: { tipo: "narracao", texto: "A SN para do lado dele para esperar a Mio. Os dois ficam ali. Em silêncio. O silêncio do Blake não é desconfortável. É só grande.", proxima: "c6_03" },
-    c6_03: { tipo: "narracao", texto: "Depois de um tempo, sem falar nada, ele tira o celular do bolso e vira a tela para ela.", proxima: "c6_04" },
+    c6_02: { tipo: "narracao", texto: "Paro do lado dele para esperar a Mio. Nós dois ficamos ali. Em silêncio. O silêncio do Blake não é desconfortável. É só grande.", proxima: "c6_03" },
+    c6_03: { tipo: "narracao", texto: "Depois de um tempo, sem falar nada, ele tira o celular do bolso e vira a tela para mim.", proxima: "c6_04" },
     c6_04: { tipo: "narracao", texto: "Uma foto de um desenho preso na geladeira com fita. Giz de cera. Uma menina de boné preto quebrando uma barra no meio. Do lado, um dinossauro verde.", proxima: "c6_05" },
     c6_05: { quem: "blake", texto: "O Noah fez a menina. O Theo fez o dinossauro.", proxima: "c6_06" },
     c6_06: { quem: "eu", texto: "Por que o dinossauro?", proxima: "c6_07" },
     c6_07: { quem: "blake", texto: "Ele disse que ela precisa de alguém pra ir junto.", proxima: "c6_08" },
     c6_08: { tipo: "narracao", texto: "Ele guarda o celular. O canto da boca dele sobe. Quase nada. Depois volta ao normal.", proxima: "c6_09" },
     c6_09: { quem: "blake", texto: "Eu estava a dez metros.", proxima: "c6_10" },
-    c6_10: { tipo: "narracao", texto: "Ela não entende. Ele continua olhando para a rua.", proxima: "c6_11" },
+    c6_10: { tipo: "narracao", texto: "Eu não entendo. Ele continua olhando para a rua.", proxima: "c6_11" },
     c6_11: { quem: "blake", texto: "Na sexta. Quando jogaram cimento no Kaito. Eu estava segurando dois contra o muro. Eu vi a barra subir. Eu não cheguei.", proxima: "c6_12" },
     c6_12: { quem: "blake", texto: "Desde os sete anos eu brigo com ele. Nunca ganhei. Ele é o único cara que eu respeito. E na única vez que ele precisou de alguém nas costas, não fui eu.", proxima: "c6_13" },
     c6_13: { tipo: "narracao", texto: "Ele fala sem drama. Mas a mão enfaixada, dentro do bolso, está fechada.", proxima: "c6_14" },
@@ -285,7 +285,7 @@ Roteiro.registrar("capitulo18", {
       { texto: "B. “Ele não pensa isso de você. Nem um pouco.”", proxima: "c6_6b_1", pontos: { blake: 2, kaito: 1 }, flags: ["Blake_Kaito_respeito"] },
       { texto: "C. Não falar nada. Ficar do lado dele no muro até o Kaito chegar.", proxima: "c6_6c_1", pontos: { blake: 2 }, flags: ["Blake_silencio_muro"] }
     ]},
-    c6_6a_1: { tipo: "narracao", texto: "Ele vira a cabeça. Olha para ela. Pela primeira vez na conversa.", proxima: "c6_6a_2" },
+    c6_6a_1: { tipo: "narracao", texto: "Ele vira a cabeça. Olha para mim. Pela primeira vez na conversa.", proxima: "c6_6a_2" },
     c6_6a_2: { quem: "blake", texto: "...Eu não tinha pensado assim.", proxima: "c6_6a_3" },
     c6_6a_3: { tipo: "narracao", texto: "Ele não agradece. Mas a mão no bolso abre.", proxima: "c6_15" },
     c6_6b_1: { quem: "blake", texto: "Como você sabe?", proxima: "c6_6b_2" },
@@ -293,8 +293,8 @@ Roteiro.registrar("capitulo18", {
     c6_6b_3: { tipo: "narracao", texto: "O Blake solta o ar pelo nariz. Quase um riso.", proxima: "c6_6b_4" },
     c6_6b_4: { quem: "blake", texto: "Ele não fala de mim.", proxima: "c6_6b_5" },
     c6_6b_5: { quem: "eu", texto: "Fala. Pouco. Mas fala.", proxima: "c6_15" },
-    c6_6c_1: { tipo: "narracao", texto: "Ela não fala nada. Ele também não. Os dois ficam encostados no muro, olhando a rua.", proxima: "c6_6c_2" },
-    c6_6c_2: { tipo: "narracao", texto: "Em algum momento, sem olhar para ela, ele dá um passo para o lado. Para a sombra da árvore cobrir ela também.", proxima: "c6_15" },
+    c6_6c_1: { tipo: "narracao", texto: "Eu não falo nada. Ele também não. Nós dois ficamos encostados no muro, olhando a rua.", proxima: "c6_6c_2" },
+    c6_6c_2: { tipo: "narracao", texto: "Em algum momento, sem olhar para mim, ele dá um passo para o lado. Para a sombra da árvore me cobrir também.", proxima: "c6_15" },
     c6_15: { tipo: "narracao", sprite: "kaito", texto: "O Kaito aparece correndo pela escada. Vê os dois no muro. Diminui o passo.", proxima: "c6_16" },
     c6_16: { quem: "kaito", texto: "Desculpa. O zelador não achava a chave.", proxima: "c6_17" },
     c6_17: { tipo: "narracao", texto: "O Blake desencosta do muro. Dá um empurrão no ombro do Kaito, sem motivo. O Kaito não sai do lugar. Empurra de volta. O Blake dá um passo para trás.", proxima: "c6_18" },
@@ -304,13 +304,13 @@ Roteiro.registrar("capitulo18", {
 
     /* =================== CENA 7 — A NOVELA =================== */
     // Cenário: apartamento da SN, quarta à noite. Música: tema de novela, baixinho.
-    c7_01: { tipo: "narracao", cenario: "sala-sn-noite", transicao: "tempo", legenda: "Quarta, 21h", sprite: null, texto: "À noite, a avó e a SN assistem novela no sofá. A avó com os pés numa bacia de água morna com sal grosso. A SN com o pote de geleia de laranja e uma colher.", proxima: "c7_02" },
+    c7_01: { tipo: "narracao", cenario: "sala-sn-noite", transicao: "tempo", legenda: "Quarta, 21h", sprite: null, texto: "À noite, eu e a minha avó assistimos novela no sofá. Ela com os pés numa bacia de água morna com sal grosso. Eu com o pote de geleia de laranja e uma colher.", proxima: "c7_02" },
     c7_02: { quem: "avo", texto: "Esse aí é o vilão. Olha a sobrancelha. Todo vilão tem essa sobrancelha. Arrumadinha demais.", proxima: "c7_03" },
     c7_03: { tipo: "pensamento", texto: "O Ren tem a sobrancelha arrumadinha demais.", proxima: "c7_04" },
     c7_04: { quem: "avo", texto: "E essa moça vai escolher o errado. Eu sei. Ela vai escolher o do carro bonito. O certo é o do caminhão de gás. Ele leva o botijão até lá em cima sem cobrar a escada.", proxima: "c7_05" },
     c7_05: { quem: "eu", texto: "Como a senhora sabe?", proxima: "c7_06" },
     c7_06: { quem: "avo", texto: "Quarenta anos de novela, minha filha. Eles sempre mostram o certo carregando alguma coisa pesada sem reclamar.", proxima: "c7_07" },
-    c7_07: { tipo: "narracao", texto: "A SN ri tão de repente que derruba geleia no sofá. A avó limpa com o dedo. E come.", proxima: "c7_08" },
+    c7_07: { tipo: "narracao", texto: "Eu rio tão de repente que derrubo geleia no sofá. A minha avó limpa com o dedo. E come.", proxima: "c7_08" },
     c7_08: { quem: "avo", texto: "Amanhã eu vou embora. O síndico ligou. O cano está novo.", proxima: "c7_09" },
     c7_09: { tipo: "narracao", texto: "Ela fala isso olhando para a televisão. Como quem fala do tempo.", proxima: "c7_10" },
     c7_10: { tipo: "pensamento", texto: "Quatro dias. Passou tão rápido. Na outra vida, eu deixava passar anos sem ver ela. Agora quatro dias parecem pouco.", proxima: "c7_esc7" },
@@ -323,11 +323,11 @@ Roteiro.registrar("capitulo18", {
     ]},
     c7_7a_1: { quem: "avo", texto: "O final eu já sei. Ela casa com o do gás. Demora seis meses, mas casa.", proxima: "c7_7a_2" },
     c7_7a_2: { quem: "avo", texto: "E não precisa de cano estourado pra eu vir, sabia? Me chama num domingo. Eu venho. Eu trago geleia.", proxima: "c7_11" },
-    c7_7b_1: { tipo: "narracao", texto: "Ela encosta a cabeça no ombro da avó. O ombro é pequeno, ossudo, e cheira a sabonete de glicerina e a sal grosso.", proxima: "c7_7b_2" },
-    c7_7b_2: { tipo: "narracao", texto: "A avó não fala nada. Só coloca a mão no cabelo dela. E fica fazendo carinho com dois dedos, devagar, durante o capítulo inteiro. Do jeito que fazia quando ela tinha seis anos e não conseguia dormir.", proxima: "c7_11" },
+    c7_7b_1: { tipo: "narracao", texto: "Encosto a cabeça no ombro da minha avó. O ombro é pequeno, ossudo, e cheira a sabonete de glicerina e a sal grosso.", proxima: "c7_7b_2" },
+    c7_7b_2: { tipo: "narracao", texto: "A minha avó não fala nada. Só coloca a mão no meu cabelo. E fica fazendo carinho com dois dedos, devagar, durante o capítulo inteiro. Do jeito que fazia quando eu tinha seis anos e não conseguia dormir.", proxima: "c7_11" },
     c7_7c_1: { quem: "avo", texto: "Agora? São nove da noite.", proxima: "c7_7c_2" },
     c7_7c_2: { quem: "eu", texto: "A gente tem laranja. Eu comprei semana passada.", proxima: "c7_7c_3" },
-    c7_7c_3: { cenario: "cozinha", tipo: "narracao", texto: "A avó tira os pés da bacia. Seca com a toalha. E, dez minutos depois, as duas estão na cozinha, descascando laranja, com a novela tocando sozinha na sala.", proxima: "c7_7c_4" },
+    c7_7c_3: { cenario: "cozinha", tipo: "narracao", texto: "A minha avó tira os pés da bacia. Seca com a toalha. E, dez minutos depois, nós duas estamos na cozinha, descascando laranja, com a novela tocando sozinha na sala.", proxima: "c7_7c_4" },
     c7_7c_4: { quem: "avo", texto: "A casca fina, não grossa. Grossa amarga. E açúcar só depois que ferver. Quem coloca açúcar antes não tem paciência. E geleia é paciência.", proxima: "c7_11" },
 
     // (todas as opções continuam aqui)
@@ -336,24 +336,24 @@ Roteiro.registrar("capitulo18", {
 
     /* =================== CENA 8 — O PONTO DE ÔNIBUS =================== */
     // Cenário: ponto de ônibus, quinta cedo (usa "saida-colegio"). Música: piano baixo.
-    c8_01: { tipo: "narracao", cenario: "rua", transicao: "tempo", legenda: "Quinta, 6h40", sprite: null, texto: "Quinta de manhã. A SN leva a avó até o ponto de ônibus antes da escola. Puxando a mala de rodinha, que tem uma roda que trava. A avó leva as duas plantas no colo. Ela decidiu levar as duas.", proxima: "c8_02" },
+    c8_01: { tipo: "narracao", cenario: "rua", transicao: "tempo", legenda: "Quinta, 6h40", sprite: null, texto: "Quinta de manhã. Levo a minha avó até o ponto de ônibus antes da escola. Puxando a mala de rodinha, que tem uma roda que trava. A minha avó leva as duas plantas no colo. Ela decidiu levar as duas.", proxima: "c8_02" },
     c8_02: { quem: "avo", texto: "A sua mãe não ia regar. Ela ia afogar. Igual os cactos.", proxima: "c8_03" },
-    c8_03: { tipo: "narracao", texto: "Elas esperam. O ônibus atrasa. A avó conta das vizinhas. Do síndico. Do moço da padaria que dá pão de ontem de graça para ela porque ela lembra o nome da mãe dele.", proxima: "c8_04" },
-    c8_04: { tipo: "narracao", texto: "Quando o ônibus aparece na esquina, a avó coloca as plantas no banco do ponto. E abraça a SN. Forte. Mais forte do que uma senhora daquele tamanho devia conseguir.", proxima: "c8_05" },
+    c8_03: { tipo: "narracao", texto: "A gente espera. O ônibus atrasa. A minha avó conta das vizinhas. Do síndico. Do moço da padaria que dá pão de ontem de graça para ela porque ela lembra o nome da mãe dele.", proxima: "c8_04" },
+    c8_04: { tipo: "narracao", texto: "Quando o ônibus aparece na esquina, a minha avó coloca as plantas no banco do ponto. E me abraça. Forte. Mais forte do que uma senhora daquele tamanho devia conseguir.", proxima: "c8_05" },
     c8_05: { quem: "avo", texto: "Você está bem. Dá pra ver. Continua assim.", proxima: "c8_06" },
-    c8_06: { tipo: "narracao", texto: "Ela tira do cabelo um grampo antigo, de metal, com uma florzinha de esmalte descascado na ponta. Coloca no cabelo da SN. Torto.", proxima: "c8_07" },
+    c8_06: { tipo: "narracao", texto: "Ela tira do cabelo um grampo antigo, de metal, com uma florzinha de esmalte descascado na ponta. Coloca no meu cabelo. Torto.", proxima: "c8_07" },
     c8_07: { quem: "avo", texto: "Era da minha mãe. Depois foi meu. Agora fica com você. Não é nada demais. É só um grampo. Mas segura bem.", proxima: "c8_08" },
     c8_08: { tipo: "narracao", texto: "Ela pega as plantas. Sobe no ônibus. Senta na janela. Acena com a mão que não está segurando vaso.", proxima: "c8_09" },
-    c8_09: { tipo: "narracao", texto: "A SN fica no ponto até o ônibus virar a esquina. Depois mais um pouco. Com a mão no grampo torto.", proxima: "c8_10" },
+    c8_09: { tipo: "narracao", texto: "Fico no ponto até o ônibus virar a esquina. Depois mais um pouco. Com a mão no grampo torto.", proxima: "c8_10" },
     c8_10: { tipo: "pensamento", texto: "Na outra vida, a última vez que eu vi ela foi num hospital. Eu cheguei atrasada. Eu sempre chegava atrasada.", proxima: "c8_11" },
     c8_11: { tipo: "pensamento", texto: "Dessa vez, eu vou chamar ela num domingo. Sem cano estourado. Só porque sim.", proxima: "c9_01" },
 
     /* =================== CENA 9 — OUTRA MARCA =================== */
     // Cenário: corredor da escola, quinta. Gancho. Música: silêncio, depois corda grave.
-    c9_01: { tipo: "narracao", cenario: "banheiro", transicao: "tempo", legenda: "Quinta-feira", sprite: null, texto: "Na escola, na troca da segunda aula, a SN entra no banheiro do segundo andar para arrumar o grampo, que escorregou.", proxima: "c9_02" },
+    c9_01: { tipo: "narracao", cenario: "banheiro", transicao: "tempo", legenda: "Quinta-feira", sprite: null, texto: "Na escola, na troca da segunda aula, entro no banheiro do segundo andar para arrumar o grampo, que escorregou.", proxima: "c9_02" },
     c9_02: { tipo: "narracao", texto: "A Sayuri está lá. Sozinha. Na pia do canto. Com a manga do casaco puxada até o cotovelo, passando água fria no braço.", proxima: "c9_03" },
     c9_03: { tipo: "narracao", texto: "Não é mais só o pulso. Agora são marcas no antebraço também. Mais escuras. Mais novas. De ontem.", proxima: "c9_04" },
-    c9_04: { tipo: "narracao", texto: "A Sayuri vê a SN pelo espelho. Puxa a manga. Rápido. Fecha a torneira.", proxima: "c9_05" },
+    c9_04: { tipo: "narracao", texto: "A Sayuri me vê pelo espelho. Puxa a manga. Rápido. Fecha a torneira.", proxima: "c9_05" },
     c9_05: { quem: "sayuri", texto: "Não fala nada.", proxima: "c9_06" },
     c9_06: { quem: "eu", texto: "Eu não ia falar.", proxima: "c9_07" },
     c9_07: { tipo: "narracao", texto: "A Sayuri seca as mãos no papel. Devagar. Muito devagar. Como quem está decidindo se fala.", proxima: "c9_08" },
@@ -361,10 +361,10 @@ Roteiro.registrar("capitulo18", {
     c9_09: { quem: "sayuri", texto: "Ele disse que eu não devia andar com aquele grupo. Que não era pra mim. Que tinha gente que não gostava disso.", proxima: "c9_10" },
     c9_10: { quem: "sayuri", texto: "Por que alguém que empresta dinheiro pro meu pai se importa com quem segura a minha mão?", proxima: "c9_11" },
     c9_11: { tipo: "narracao", texto: "Ela não espera resposta. Joga o papel no lixo. Sai do banheiro sem olhar para trás.", proxima: "c9_12" },
-    c9_12: { tipo: "narracao", texto: "A SN fica sozinha na frente do espelho. Com o grampo da avó na mão.", proxima: "c9_13" },
+    c9_12: { tipo: "narracao", texto: "Fico sozinha na frente do espelho. Com o grampo da minha avó na mão.", proxima: "c9_13" },
     c9_13: { tipo: "pensamento", texto: "Quem empresta dinheiro não se importa com mão. Quem se importa com mão é outra pessoa.", proxima: "c9_14" },
     c9_14: { tipo: "pensamento", texto: "Alguém que sabe quem estava na enfermaria. Alguém que senta na carteira perto da porta. E que não olhou pra mim nenhuma vez essa semana.", proxima: "c9_15" },
-    c9_15: { tipo: "narracao", texto: "Ela prende o grampo no cabelo. Direito, dessa vez. Ele segura bem. Igual a avó disse.", proxima: "c9_16" },
+    c9_15: { tipo: "narracao", texto: "Prendo o grampo no cabelo. Direito, dessa vez. Ele segura bem. Igual a minha avó disse.", proxima: "c9_16" },
     c9_16: { tipo: "pensamento", texto: "Ele está mexendo as peças de novo. Devagar. Sem ninguém ver.", proxima: "c9_17" },
     c9_17: { tipo: "pensamento", texto: "Eu vi.", proxima: "ep_fim" },
 
