@@ -43,13 +43,13 @@ Roteiro.registrar("capitulo46", {
   cenas: {
 
     /* =================== CENA 1 — DOMINGO =================== */
-    c1_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn", transicao: "tempo", legenda: "Domingo, 13h — Cena 1", sprite: null, texto: "Domingo. Ela chega em casa à uma da tarde, de óculos escuros emprestados da Mio, com a cabeça batendo e a dignidade em algum lugar da rua da padaria. A mãe olha para a cara dela, não pergunta nada, e coloca um copo de água e um prato de canja na mesa. A mãe também viu o vídeo da chuva. Ainda bem que só o da chuva.", proxima: "c1_02" },
-    c1_02: { tipo: "narracao", texto: "Ela deita na própria cama. O celular rachado na mão. A mensagem dele, de sete da manhã, ainda aberta.", proxima: "c1_03" },
+    c1_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn", transicao: "tempo", legenda: "Domingo, 13h — Cena 1", sprite: null, texto: "Domingo. Chego em casa à uma da tarde, de óculos escuros emprestados da Mio, com a cabeça batendo e a dignidade em algum lugar da rua da padaria. A minha mãe olha para a minha cara, não pergunta nada, e coloca um copo de água e um prato de canja na mesa. A minha mãe também viu o vídeo da chuva. Ainda bem que só o da chuva.", proxima: "c1_02" },
+    c1_02: { tipo: "narracao", texto: "Deito na minha cama. O celular rachado na mão. A mensagem dele, de sete da manhã, ainda aberta.", proxima: "c1_03" },
     c1_03: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Hoje. Sete da noite. No hall. Eu vou estar lá com uma resposta inteira. Se você quiser descer, desce. Se não quiser, eu entendo, e eu volto amanhã às sete da manhã do mesmo jeito.", proxima: "c1_04" },
     c1_04: { tipo: "pensamento", texto: "Uma resposta inteira. Ele falou isso com todas as letras. Ele nunca fala com todas as letras.", proxima: "c1_05" },
     c1_05: { tipo: "pensamento", texto: "E se a resposta inteira for “ela”? E se ele vier dizer que pensou e escolheu ela, educadinho, com o capacete na mão?", proxima: "c1_06" },
     c1_06: { tipo: "pensamento", texto: "Então eu vou ter a minha resposta também. E eu vou ficar bem. Não hoje, talvez. Mas eu vou.", proxima: "c1_07" },
-    c1_07: { tipo: "narracao", texto: "Ela não responde. Coloca o celular virado para baixo. E manda no grupo das meninas, das quais se despediu faz quarenta minutos, uma mensagem só.", proxima: "c1_08" },
+    c1_07: { tipo: "narracao", texto: "Eu não respondo. Coloco o celular virado para baixo. E mando no grupo das meninas, das quais me despedi faz quarenta minutos, uma mensagem só.", proxima: "c1_08" },
     c1_08: { quem: "mensagem", rotulo: "Mensagem — SN (grupo das meninas)", texto: "Ele vem hoje às 7. Com uma “resposta inteira”. Socorro.", proxima: "c1_09" },
     c1_09: { tipo: "narracao", texto: "Em menos de um minuto, três respostas.", proxima: "c1_10" },
     c1_10: { quem: "mensagem", rotulo: "Mensagem — Mio", texto: "A GENTE ACABOU DE SE DESPEDIR. VOLTANDO. CHEGO EM 20 MIN. DE ÓCULOS ESCUROS.", proxima: "c1_11" },
@@ -57,7 +57,7 @@ Roteiro.registrar("capitulo46", {
     c1_12: { quem: "mensagem", rotulo: "Mensagem — Reina", texto: "Eu levo o bolo. E o print do story da Serena impresso, pra gente queimar. Mentira. Pra gente emoldurar.", proxima: "c2_01" },
 
     /* =================== CENA 2 — AS MENINAS =================== */
-    c2_01: { roupa: "fora", tipo: "narracao", cenario: "quarto-sn", transicao: "tempo", legenda: "Domingo, 14h — Cena 2", sprite: "mio", texto: "Às duas da tarde, o quarto dela parece uma sala de reunião. A Mio sentada na cama, de pernas cruzadas. A Hana na cadeira da escrivaninha, abraçada nos joelhos. A Reina no chão, cortando o bolo de chocolate em pedaços perfeitamente iguais com uma régua.", proxima: "c2_02" },
+    c2_01: { roupa: "fora", tipo: "narracao", cenario: "quarto-sn", transicao: "tempo", legenda: "Domingo, 14h — Cena 2", sprite: "mio", texto: "Às duas da tarde, o meu quarto parece uma sala de reunião. A Mio sentada na cama, de pernas cruzadas. A Hana na cadeira da escrivaninha, abraçada nos joelhos. A Reina no chão, cortando o bolo de chocolate em pedaços perfeitamente iguais com uma régua.", proxima: "c2_02" },
     c2_02: { quem: "mio", texto: "Ok. Cenários. Cenário um: ele vem, fala que escolheu você, que mandou a Serena pastar, e você chora.", proxima: "c2_03" },
     c2_03: { quem: "eu", texto: "Eu não vou chorar.", proxima: "c2_04" },
     c2_04: { quem: "mio", texto: "Você vai chorar. Cenário dois: ele vem, fala que escolheu a Serena, e você quebra o prédio.", proxima: "c2_05" },
@@ -85,31 +85,31 @@ Roteiro.registrar("capitulo46", {
     c2_1c_2: { quem: "mio", texto: "Ninguém decide nada àsseis e cinquenta e nove.. Às seis e cinquenta e nove. a gente só entra em pânico. Mas tá. Eu respeito o pânico.", proxima: "c2_16" },
 
     // (todas as opções continuam aqui)
-    c2_16: { tipo: "narracao", sprite: null, texto: "O celular vibra. E vibra de novo. E de novo. O grupo dos meninos, que alguém colocou ela dentro na semana do torneio e ninguém tirou. Está explodindo.", proxima: "c2_17" },
+    c2_16: { tipo: "narracao", sprite: null, texto: "O celular vibra. E vibra de novo. E de novo. O grupo dos meninos, que alguém me colocou dentro na semana do torneio e ninguém tirou. Está explodindo.", proxima: "c2_17" },
     c2_17: { quem: "mensagem", rotulo: "Mensagem — Victor (grupo)", texto: "Gente. O líder pediu emprestado o meu desodorante hoje. Ele NUNCA pede nada emprestado. Alguma coisa vai acontecer.", proxima: "c2_18" },
     c2_18: { quem: "mensagem", rotulo: "Mensagem — Ryuji (grupo)", texto: "Ele passou duas horas lavando a moto! DUAS HORAS! A moto está tão limpa que eu me vi nela! Eu estou bonito!", proxima: "c2_19" },
     c2_19: { quem: "mensagem", rotulo: "Mensagem — Blake (grupo)", texto: "Ele foi na casa da Serena hoje de manhã. Sozinho. Voltou com a cara séria. Não falou o que foi fazer.", proxima: "c2_20" },
     c2_20: { quem: "mensagem", rotulo: "Mensagem — Takeo (grupo)", texto: "Eu ainda estou bravo por sexta. Mas eu espero que hoje dê certo. Isso não significa que eu não estou bravo.", proxima: "c2_21" },
     c2_21: { quem: "mensagem", rotulo: "Mensagem — Victor (grupo)", texto: "Ninguém fala nada do líder no grupo porque a SN está no grupo. Ops.", proxima: "c2_22" },
     c2_22: { quem: "mensagem", rotulo: "Mensagem — Victor (grupo)", texto: "Eu apaguei. Ninguém viu. Licitação.", proxima: "c2_23" },
-    c2_23: { tipo: "narracao", texto: "A Mio está lendo por cima do ombro dela. A Reina também. A Hana também, de pé, atrás das três.", proxima: "c2_24" },
+    c2_23: { tipo: "narracao", texto: "A Mio está lendo por cima do meu ombro. A Reina também. A Hana também, de pé, atrás de nós três.", proxima: "c2_24" },
     c2_24: { quem: "mio", sprite: "mio", texto: "Ele foi na casa da Serena. De manhã. Sozinho.", proxima: "c2_25" },
     c2_25: { tipo: "pensamento", texto: "Ele foi na casa dela. Antes de vir aqui. E voltou sério.", proxima: "c2_26" },
-    c2_26: { tipo: "narracao", texto: "A mão dela aperta a beirada da cama. O estrado faz um barulho de madeira estalando, comprido. As três meninas olham para a cama. Ela solta.", proxima: "c2_27" },
+    c2_26: { tipo: "narracao", texto: "A minha mão aperta a beirada da cama. O estrado faz um barulho de madeira estalando, comprido. As três meninas olham para a cama. Eu solto.", proxima: "c2_27" },
     c2_27: { quem: "hana", sprite: "hana", texto: "Não muda nada. Ir lá sozinho, de manhã, sério, é o que alguém faz quando vai terminar uma coisa. Não começar.", proxima: "c2_28" },
     c2_28: { quem: "reina", sprite: "reina", texto: "Ou começar. Mas ninguém começa uma coisa pedindo desodorante emprestado pro Victor.", proxima: "c2_29" },
-    c2_29: { tipo: "narracao", sprite: null, texto: "Ela ri. Pela metade. E pega o terceiro pedaço de bolo.", proxima: "c3_01" },
+    c2_29: { tipo: "narracao", sprite: null, texto: "Eu rio. Pela metade. E pego o terceiro pedaço de bolo.", proxima: "c3_01" },
 
     /* =================== CENA 3 — O BALANÇO =================== */
-    c3_01: { tipo: "narracao", cenario: "frente-casa-sn-tarde", transicao: "tempo", legenda: "Domingo, 17h30 — Cena 3", sprite: null, texto: "Às cinco e meia, as meninas vão embora com uma lista de instruções que ela não vai seguir. A mãe pede para ela comprar pão para o jantar. Ela vai. Precisa sair de casa. Precisa andar.", proxima: "c3_02" },
+    c3_01: { tipo: "narracao", cenario: "frente-casa-sn-tarde", transicao: "tempo", legenda: "Domingo, 17h30 — Cena 3", sprite: null, texto: "Às cinco e meia, as meninas vão embora com uma lista de instruções que eu não vou seguir. A minha mãe me pede para comprar pão para o jantar. Eu vou. Preciso sair de casa. Preciso andar.", proxima: "c3_02" },
     c3_02: { cenario: "parquinho-tarde", tipo: "narracao", texto: "No caminho da padaria, tem uma pracinha pequena, com dois bancos de concreto, um escorregador descascado e um balanço de corrente que range. Ninguém vai lá. As crianças do bairro preferem o parque novo.", proxima: "c3_03" },
     c3_03: { sprite: "ren", tipo: "narracao", texto: "No balanço, sozinho, balançando devagar, com os pés arrastando na terra, o Ren.", proxima: "c3_04" },
-    c3_04: { tipo: "narracao", texto: "Ela para na calçada. Ele não percebeu ainda. Ele está olhando para o chão, para os próprios pés, indo e voltando. A marca na bochecha está mais clara hoje. O corte na boca, com casquinha.", proxima: "c3_05" },
+    c3_04: { tipo: "narracao", texto: "Paro na calçada. Ele não percebeu ainda. Ele está olhando para o chão, para os próprios pés, indo e voltando. A marca na bochecha está mais clara hoje. O corte na boca, com casquinha.", proxima: "c3_05" },
     c3_05: { tipo: "pensamento", texto: "O Ren num balanço. Sozinho, num domingo. Igual um menino.", proxima: "c3_06" },
-    c3_06: { tipo: "narracao", texto: "Ela atravessa a pracinha. Ele levanta os olhos quando ela chega perto. Para o balanço com os pés. Não fala nada.", proxima: "c3_07" },
+    c3_06: { tipo: "narracao", texto: "Atravesso a pracinha. Ele levanta os olhos quando eu chego perto. Para o balanço com os pés. Não fala nada.", proxima: "c3_07" },
     c3_07: { quem: "eu", texto: "Desinchou.", proxima: "c3_08" },
     c3_08: { quem: "ren", texto: "Um pouco.", proxima: "c3_09" },
-    c3_09: { tipo: "narracao", texto: "Ela senta no outro balanço. A corrente range. Aguenta. Ela não balança. Ele também não.", proxima: "c3_10" },
+    c3_09: { tipo: "narracao", texto: "Sento no outro balanço. A corrente range. Aguenta. Eu não balanço. Ele também não.", proxima: "c3_10" },
     c3_10: { quem: "ren", texto: "Os meus não voltaram lá. Hoje também não.", proxima: "c3_11" },
     c3_11: { quem: "eu", texto: "Eu sei. Eu passei na frente. O tio estava cantando.", proxima: "c3_12" },
     c3_12: { tipo: "narracao", texto: "O canto da boca dele sobe. Do lado que não está cortado. Pequeno.", proxima: "c3_13" },
@@ -117,7 +117,7 @@ Roteiro.registrar("capitulo46", {
     c3_14: { quem: "eu", texto: "Muito mal.", proxima: "c3_15" },
     c3_15: { tipo: "narracao", texto: "O sorriso fica. Um segundo a mais. Depois some. Os dois ficam olhando o escorregador descascado.", proxima: "c3_16" },
     c3_16: { quem: "eu", texto: "Hoje ele vem me dar uma resposta. Às sete.", proxima: "c3_17" },
-    c3_17: { tipo: "narracao", texto: "Ela não sabe por que contou. Saiu. O Ren não pergunta quem é “ele”. Ele sabe.", proxima: "c3_18" },
+    c3_17: { tipo: "narracao", texto: "Eu não sei por que contei. Saiu. O Ren não pergunta quem é “ele”. Ele sabe.", proxima: "c3_18" },
     c3_18: { quem: "ren", texto: "Qual resposta você quer?", proxima: "c3_esc2" },
 
     // ▶ ESCOLHA 2 — No balanço
@@ -136,26 +136,26 @@ Roteiro.registrar("capitulo46", {
     c3_2c_3: { quem: "ren", texto: "Pra saber se é pra ficar feliz por você. Ou não.", proxima: "c3_19" },
 
     // (todas as opções continuam aqui)
-    c3_19: { tipo: "narracao", texto: "Ela olha para ele. O Ren, que mandou foto ameaçando, que mandou atormentar uma loja. O Ren, falando de esperar a resposta verdadeira de outro menino. Para ela.", proxima: "c3_20" },
+    c3_19: { tipo: "narracao", texto: "Olho para ele. O Ren, que mandou foto ameaçando, que mandou atormentar uma loja. O Ren, falando de esperar a resposta verdadeira de outro menino. Para mim.", proxima: "c3_20" },
     c3_20: { tipo: "pensamento", texto: "Ele está sendo bom comigo. Até sobre o Kaito. Ele está sendo bom comigo até sobre o Kaito.", proxima: "c3_21" },
-    c3_21: { tipo: "narracao", texto: "Ela levanta do balanço. A corrente range. Ela vai até a padaria, pede seis pães e um sonho. Volta para a pracinha. O Ren ainda está lá. Ela coloca o sonho, embrulhado no papel, no colo dele, e vai embora antes de ele falar alguma coisa.", proxima: "c3_22" },
-    c3_22: { tipo: "narracao", texto: "Na esquina, ela olha para trás. Ele está olhando o sonho no colo, sem abrir, como quem olha um bicho que não sabe se morde. Depois abre. E dá uma mordida, do lado da boca que não está cortado.", proxima: "c4_01" },
+    c3_21: { tipo: "narracao", texto: "Levanto do balanço. A corrente range. Vou até a padaria, peço seis pães e um sonho. Volto para a pracinha. O Ren ainda está lá. Coloco o sonho, embrulhado no papel, no colo dele, e vou embora antes de ele falar alguma coisa.", proxima: "c3_22" },
+    c3_22: { tipo: "narracao", texto: "Na esquina, olho para trás. Ele está olhando o sonho no colo, sem abrir, como quem olha um bicho que não sabe se morde. Depois abre. E dá uma mordida, do lado da boca que não está cortado.", proxima: "c4_01" },
 
     /* =================== CENA 4 — SETE HORAS =================== */
-    c4_01: { tipo: "narracao", cenario: "sala-sn-noite", transicao: "tempo", legenda: "Domingo, 18h58 — Cena 4", sprite: null, texto: "Seis e cinquenta e oito. Ela está parada na sala, do lado da porta, olhando para o relógio da cozinha. De novo. Igual segunda. Só que dessa vez não tem raiva no peito. Tem outra coisa. Medo, talvez. Ou o contrário de medo.", proxima: "c4_02" },
+    c4_01: { tipo: "narracao", cenario: "sala-sn-noite", transicao: "tempo", legenda: "Domingo, 18h58 — Cena 4", sprite: null, texto: "Seis e cinquenta e oito. Estou parada na sala, do lado da porta, olhando para o relógio da cozinha. De novo. Igual segunda. Só que dessa vez não tem raiva no peito. Tem outra coisa. Medo, talvez. Ou o contrário de medo.", proxima: "c4_02" },
     c4_02: { tipo: "narracao", texto: "Lá embaixo, o ronco da moto. Devagar. Parando. A moto mais limpa do bairro, segundo o Ryuji.", proxima: "c4_03" },
     c4_03: { caminhos: [
       { flag: "Sete_menos_um", proxima: "c4_03a" }
     ], proxima: "c4_04" },
     c4_03a: { tipo: "pensamento", texto: "Sete menos um. É agora. Eu falei que ia decidir agora. Eu vou descer. Eu vou descer porque eu quero ouvir. Não porque ele quer falar.", proxima: "c4_04" },
-    c4_04: { tipo: "narracao", texto: "Sete horas. Ela abre a porta de casa com dois dedos. Desce a escada. E para no alto dos três degraus da fita preta.", proxima: "c4_05" },
+    c4_04: { tipo: "narracao", texto: "Sete horas. Abro a porta de casa com dois dedos. Desço a escada. E paro no alto dos três degraus da fita preta.", proxima: "c4_05" },
     c4_05: { tipo: "narracao", cenario: "frente-casa-sn-noite", transicao: "tempo", legenda: "Domingo, 19h", sprite: "kaito", texto: "Ele está lá. Em pé, não encostado. No meio do hall. Com o capacete vermelho nas mãos, as duas, segurando na frente do corpo como quem segura uma coisa importante. Limpo. Brilhando, igual a moto.", proxima: "c4_06" },
-    c4_06: { tipo: "narracao", texto: "Quando ela aparece, ele não desencosta de nada, porque não está encostado em nada. Ele só levanta a cabeça. E não desvia os olhos. Nem um segundo.", proxima: "c4_07" },
+    c4_06: { tipo: "narracao", texto: "Quando eu apareço, ele não desencosta de nada, porque não está encostado em nada. Ele só levanta a cabeça. E não desvia os olhos. Nem um segundo.", proxima: "c4_07" },
     c4_07: { quem: "kaito", texto: "Você desceu.", proxima: "c4_08" },
     c4_08: { quem: "eu", texto: "Eu desci pra ouvir. Fala.", proxima: "c4_09" },
-    c4_09: { tipo: "narracao", texto: "Ela fica no degrau de cima. Ele fica embaixo. Os três degraus no meio. Ele respira fundo. Ela vê ele respirar.", proxima: "c4_10" },
+    c4_09: { tipo: "narracao", texto: "Fico no degrau de cima. Ele fica embaixo. Os três degraus no meio. Ele respira fundo. Eu vejo ele respirar.", proxima: "c4_10" },
     c4_10: { quem: "kaito", texto: "Hoje de manhã eu fui na casa da Serena.", proxima: "c4_11" },
-    c4_11: { tipo: "narracao", texto: "Ela não se mexe. Ele continua, devagar, sem parar, como quem leva uma caixa muito pesada sem colocar no chão no meio do caminho.", proxima: "c4_12" },
+    c4_11: { tipo: "narracao", texto: "Eu não me mexo. Ele continua, devagar, sem parar, como quem leva uma caixa muito pesada sem colocar no chão no meio do caminho.", proxima: "c4_12" },
     c4_12: { quem: "kaito", texto: "Eu toquei a campainha. Ela abriu sorrindo. A mãe dela estava na sala. Eu não entrei. Eu falei na porta. Alto. Pra mãe dela ouvir também.", proxima: "c4_13" },
     c4_13: { quem: "kaito", texto: "Eu falei que não. Que nunca vai ter nada. Que eu não quero carona, não quero dueto, não quero marmita, não quero suco de pêssego. Que ela tem que parar de me ligar chorando. Que, se ela me ligar chorando de novo, eu vou ligar pra mãe dela.", proxima: "c4_14" },
     c4_14: { quem: "kaito", texto: "E eu falei que eu sei que a foto foi ela. A da garagem. Ela disse que não. Ela chorou. Eu não acredito nela.", proxima: "c4_15" },
@@ -172,7 +172,7 @@ Roteiro.registrar("capitulo46", {
     c4_21d: { quem: "kaito", texto: "Eu escolho você. Não ela. Eu não sei ainda o nome disso que eu sinto, mas eu sei que é você que eu quero buscar às sete. Não ela. Não ninguém.", proxima: "c4_22" },
     c4_22: { quem: "kaito", texto: "Mas eu não vou te pedir nada agora. Eu não mereço pedir agora. Eu deixei você esperando, eu levei ela no seu capacete, na sua metade da moto... Eu subi no palco. Eu não vou chegar aqui com uma frase bonita e achar que está tudo certo.", proxima: "c4_23" },
     c4_23: { quem: "kaito", texto: "Eu vou te mostrar. Todo dia. Até você achar que eu mereço pedir. Se você achar.", proxima: "c4_24" },
-    c4_24: { tipo: "narracao", texto: "Silêncio no hall. A lâmpada do teto zumbindo baixinho. Lá fora, um carro passa devagar. Ela fica olhando para ele, no pé dos degraus, com o capacete vermelho nas mãos, a cara de quem acabou de carregar a caixa mais pesada do mundo até o último andar.", proxima: "c4_25" },
+    c4_24: { tipo: "narracao", texto: "Silêncio no hall. A lâmpada do teto zumbindo baixinho. Lá fora, um carro passa devagar. Fico olhando para ele, no pé dos degraus, com o capacete vermelho nas mãos, a cara de quem acabou de carregar a caixa mais pesada do mundo até o último andar.", proxima: "c4_25" },
     c4_25: { tipo: "pensamento", texto: "A Hana estava certa. E a Mio também. Eu estou quase chorando.", proxima: "c4_26" },
     c4_26: { tipo: "pensamento", texto: "Mas eu não vou. E eu não vou descer esses três degraus correndo pra cair no colo dele como se nada tivesse acontecido. Aconteceu. Uma semana inteira aconteceu.", proxima: "c4_esc3" },
 
@@ -196,9 +196,9 @@ Roteiro.registrar("capitulo46", {
     c4_3c_4: { quem: "kaito", texto: "...Então eu vou esperar mais que uma segunda-feira inteira. Pra empatar.", proxima: "c4_27" },
 
     // (todas as opções continuam aqui)
-    c4_27: { tipo: "narracao", texto: "Ele levanta o capacete vermelho. Estende para ela. Não sobe os degraus. Espera ela descer.", proxima: "c4_28" },
+    c4_27: { tipo: "narracao", texto: "Ele levanta o capacete vermelho. Estende para mim. Não sobe os degraus. Espera eu descer.", proxima: "c4_28" },
     c4_28: { quem: "kaito", texto: "Esse aqui. Eu lavei. Três vezes. Ninguém mais usa esse. Só você. Nem chovendo. Nem com o pé torcido. Nem se o prédio cair.", proxima: "c4_29" },
-    c4_29: { tipo: "narracao", texto: "Ela desce os três degraus. Devagar, para na frente dele, pega o capacete. Os dedos dela encostam nos dele, dessa vez ninguém tira a mão rápido.", proxima: "c4_30" },
+    c4_29: { tipo: "narracao", texto: "Desço os três degraus. Devagar, paro na frente dele, pego o capacete. Os meus dedos encostam nos dele, dessa vez ninguém tira a mão rápido.", proxima: "c4_30" },
     c4_30: { quem: "kaito", texto: "Amanhã. Sete horas. Posso?", proxima: "c4_esc4" },
 
     // ▶ ESCOLHA 4 — Amanhã
@@ -216,12 +216,12 @@ Roteiro.registrar("capitulo46", {
     c4_4c_3: { quem: "kaito", texto: "Terça, talvez. Eu estou aqui na terça. E na quarta. Se o talvez virar não, eu continuo vindo do mesmo jeito.", proxima: "c4_31" },
 
     // (todas as opções continuam aqui)
-    c4_31: { tipo: "narracao", texto: "Ela devolve o capacete para ele. Ele não entende. Ela coloca no braço dele, do jeito que ele carrega toda manhã.", proxima: "c4_32" },
+    c4_31: { tipo: "narracao", texto: "Devolvo o capacete para ele. Ele não entende. Eu coloco no braço dele, do jeito que ele carrega toda manhã.", proxima: "c4_32" },
     c4_32: { quem: "eu", texto: "Fica com ele até amanhã. Ele é meu. Mas quem traz é você.", proxima: "c4_33" },
-    c4_33: { tipo: "narracao", texto: "E aí ele sorri. Não o quase. O sorriso inteiro. O do forno. O do jardim. O que ela não vê há uma semana. Ela vira as costas antes de sorrir também, porque se sorrir agora, vai parecer que acabou. E não acabou. Começou de novo. Do zero. Do jeito certo.", proxima: "c4_34" },
-    c4_34: { tipo: "narracao", texto: "Ela sobe os três degraus. Não olha para trás. Mas no alto da escada, antes de abrir a porta de casa, ela ouve a voz dele, lá embaixo, baixinho, sozinho no hall.", proxima: "c4_35" },
+    c4_33: { tipo: "narracao", texto: "E aí ele sorri. Não o quase. O sorriso inteiro. O do forno. O do jardim. O que eu não vejo há uma semana. Viro as costas antes de sorrir também, porque se eu sorrir agora, vai parecer que acabou. E não acabou. Começou de novo. Do zero. Do jeito certo.", proxima: "c4_34" },
+    c4_34: { tipo: "narracao", texto: "Subo os três degraus. Não olho para trás. Mas no alto da escada, antes de abrir a porta de casa, ouço a voz dele, lá embaixo, baixinho, sozinho no hall.", proxima: "c4_35" },
     c4_35: { quem: "kaito", texto: "...Cento e doze.", proxima: "c4_36" },
-    c4_36: { cenario: "sala-sn-noite", tipo: "narracao", sprite: null, texto: "Ela ri. Dentro da porta, de costas para a porta, sozinha. Ri até a mãe gritar da cozinha perguntando o que foi.", proxima: "c4_37" },
+    c4_36: { cenario: "sala-sn-noite", tipo: "narracao", sprite: null, texto: "Eu rio. Dentro de casa, de costas para a porta, sozinha. Rio até a minha mãe gritar da cozinha perguntando o que foi.", proxima: "c4_37" },
     c4_37: { quem: "mae", texto: "Era aquele menino da moto? Ele vai voltar a vir de manhã? Eu gosto dele. Ele cumprimenta o porteiro.", proxima: "c4_38" },
     c4_38: { quem: "eu", texto: "...Vai, mãe. Vai voltar.", proxima: "c4_39" },
     c4_39: { tipo: "narracao", texto: "O celular vibra. A rede de fofoca. A Mio mandou um print sem nenhuma palavra. Um story da Serena, postado agora. Uma foto do céu escuro, sem nada. A legenda: “algumas pessoas não sabem o valor do que perdem. mas eu sei esperar 🤍”.", proxima: "c4_40" },
@@ -238,7 +238,7 @@ Roteiro.registrar("capitulo46", {
     ], proxima: "rk_01" },
 
     // ---------- Rota Kaito ----------
-    rk_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Domingo, 22h", sprite: null, texto: "Dez da noite. Ela está deitada. O celular vibra. Uma foto. O capacete vermelho, em cima da mesa do quarto dele, do lado de uma luminária. Sozinho. Como um troféu.", proxima: "rk_02" },
+    rk_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Domingo, 22h", sprite: null, texto: "Dez da noite. Estou deitada. O celular vibra. Uma foto. O capacete vermelho, em cima da mesa do quarto dele, do lado de uma luminária. Sozinho. Como um troféu.", proxima: "rk_02" },
     rk_02: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Ele está seguro. Eu vou dormir olhando pra ele. Isso é estranho? Eu acho que é estranho. Eu não ligo.", proxima: "rk_esc" },
     rk_esc: { escolhas: [
       { texto: "A. “É estranho. Continua.”", proxima: "rk_a1", pontos: { kaito: 3 }, flags: ["Estranho_continua"] },
@@ -253,7 +253,7 @@ Roteiro.registrar("capitulo46", {
     rk_c2: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Boa noite. (Você colocou ponto. Eu vi o ponto. Eu vou pensar no ponto a noite inteira.)", proxima: "r_fim" },
 
     // ---------- Rota Takeo ----------
-    rt_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Domingo, 21h", sprite: null, texto: "Às nove, o Takeo liga. Ela atende. Ele fala antes dela.", proxima: "rt_02" },
+    rt_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Domingo, 21h", sprite: null, texto: "Às nove, o Takeo liga. Eu atendo. Ele fala antes de mim.", proxima: "rt_02" },
     rt_02: { quem: "takeo", texto: "O Ryuji falou no grupo que o Kaito saiu do seu prédio sorrindo. O Ryuji passou de bicicleta na frente. Ele passa na frente do seu prédio muitas vezes. Isso é outro assunto.", proxima: "rt_03" },
     rt_03: { quem: "takeo", texto: "Eu só queria perguntar se você está bem. Não se deu certo com ele. Se você está bem.", proxima: "rt_esc" },
     rt_esc: { escolhas: [
@@ -262,7 +262,7 @@ Roteiro.registrar("capitulo46", {
       { texto: "C. “Amanhã você vem a pé comigo mesmo assim?”", proxima: "rt_c1", pontos: { takeo: 3 }, flags: ["A_pe_mesmo_assim"] }
     ]},
     rt_a1: { quem: "eu", texto: "Eu estou bem, Takeo. E nada de namoro. Eu falei pra ele.", proxima: "rt_a2" },
-    rt_a2: { tipo: "narracao", texto: "Silêncio do outro lado. Um silêncio que ela não consegue ler.", proxima: "rt_a3" },
+    rt_a2: { tipo: "narracao", texto: "Silêncio do outro lado. Um silêncio que eu não consigo ler.", proxima: "rt_a3" },
     rt_a3: { quem: "takeo", texto: "...Tá. Bom. Que bom que você está bem. Isso que importa. A minha avó mandou um beijo.", proxima: "r_fim" },
     rt_b1: { quem: "eu", texto: "Você é o único que perguntou se eu estou bem. Todo mundo perguntou se deu certo.", proxima: "rt_b2" },
     rt_b2: { quem: "takeo", texto: "Porque dar certo é dele. Você estar bem é seu. Eu me importo mais com o que é seu.", proxima: "r_fim" },
@@ -302,7 +302,7 @@ Roteiro.registrar("capitulo46", {
     rr_c2: { quem: "mensagem", rotulo: "Mensagem — Ryuji", texto: "É o melhor caminho pra qualquer lugar. Pra padaria. Pro curso. Pra lua. Tudo passa pelo seu prédio. É geografia.", proxima: "r_fim" },
 
     // ---------- Rota Victor ----------
-    rv_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Domingo, 21h", sprite: null, texto: "Às nove, o Victor manda uma foto. A parede da oficina, do lado da placa. Uma foto dela, impressa, colada com fita, com uma moldura feita de papelão pintado de azul. Embaixo, escrito à mão pela mãe dele: “Nossa padroeira”.", proxima: "rv_02" },
+    rv_01: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Domingo, 21h", sprite: null, texto: "Às nove, o Victor manda uma foto. A parede da oficina, do lado da placa. Uma foto minha, impressa, colada com fita, com uma moldura feita de papelão pintado de azul. Embaixo, escrito à mão pela mãe dele: “Nossa padroeira”.", proxima: "rv_02" },
     rv_02: { quem: "mensagem", rotulo: "Mensagem — Victor", texto: "Eu avisei. Eu tentei impedir. Ela é mais forte que eu. Ela é mais forte que todo mundo, menos você.", proxima: "rv_03" },
     rv_03: { quem: "mensagem", rotulo: "Mensagem — Victor", texto: "O Ryuji falou no grupo do líder. Que deu certo. Eu fiquei feliz por ele. Eu juro. Eu também fiquei um pouco... deixa. Você está bem?", proxima: "rv_esc" },
     rv_esc: { escolhas: [
@@ -320,12 +320,12 @@ Roteiro.registrar("capitulo46", {
 
     /* =================== FIM =================== */
     // (todas as rotas continuam aqui)
-    r_fim: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Domingo, 23h", sprite: null, texto: "Onze da noite. Ela coloca o despertador para seis e meia. Olha o número na tela. Dessa vez sem medo.", proxima: "f_02" },
+    r_fim: { roupa: null, tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Domingo, 23h", sprite: null, texto: "Onze da noite. Coloco o despertador para seis e meia. Olho o número na tela. Dessa vez sem medo.", proxima: "f_02" },
     f_02: { tipo: "pensamento", texto: "Ele foi na casa dela e falou alto. Na frente da mãe dela. Ele não voltou atrás quando ela chorou. Ele decidiu.", proxima: "f_03" },
     f_03: { tipo: "pensamento", texto: "E eu falei “nada de namoro agora”. E ele falou “eu sei, eu não pedi”. E é exatamente assim que eu queria.", proxima: "f_04" },
     f_04: { tipo: "pensamento", texto: "Começar de novo. Do zero. Ele traz o capacete. Eu decido se desço. Todo dia.", proxima: "f_05" },
     f_05: { tipo: "pensamento", texto: "E a Serena vai esperar. “Eu sei esperar.” Que espere. Eu também sei.", proxima: "f_06" },
-    f_06: { tipo: "narracao", texto: "Ela vira de lado. Na mesinha, o livro do Ren, ainda inteiro. Ela pensa no balanço da pracinha. No sonho embrulhado no colo dele. Em “pra saber se é pra ficar feliz por você”.", proxima: "f_07" },
+    f_06: { tipo: "narracao", texto: "Viro de lado. Na mesinha, o livro do Ren, ainda inteiro. Penso no balanço da pracinha. No sonho embrulhado no colo dele. Em “pra saber se é pra ficar feliz por você”.", proxima: "f_07" },
     f_07: { tipo: "pensamento", texto: "Eu espero que ele tenha comido o sonho inteiro.", proxima: "ep_fim" },
 
     // Fim do Capítulo 46 (crie a entrada "capitulo46" em dados/capitulos.js).
