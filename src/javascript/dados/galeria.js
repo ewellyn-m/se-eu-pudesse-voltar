@@ -39,11 +39,10 @@ const Galeria = {
     { rota: "ryuji", cena: "rD_08" }    // ele pula a janela do castigo
   ],
   capitulo2: [
-    { rota: "kaito" },
-    { rota: "takeo" },
-    { rota: "blake" },
-    { rota: "ryuji" },
-    { rota: "victor" }
+    { rota: "takeo", cena: "c7_8a_3" },  // no galpão, ela levanta ele do chão (só se escolher salvar o Takeo)
+    { rota: "kaito", cena: "c3_31" },    // ele dá os sapatos dele pra ela
+    { rota: "blake", cena: "c6_05" },    // o banco do vestiário
+    { rota: "ryuji", cena: "c5_08" }     // a marmita de coelhinho
   ],
   capitulo3: [
     { rota: "kaito" },
