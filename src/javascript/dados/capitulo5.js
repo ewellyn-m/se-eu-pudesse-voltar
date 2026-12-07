@@ -309,7 +309,7 @@ Roteiro.registrar("capitulo5", {
     c5_17: { tipo: "narracao", sprite: null, texto: "Depois ele levanta, enfia a pinça rosa no bolso e vai buscar café na máquina que só devolve moeda.", proxima: "c5_18" },
 
     /* ---------- Sala de espera — Kaito ---------- */
-    c5_18: { tipo: "narracao", sprite: "kaito", texto: "O Kaito não senta. Ele fica de pé na frente dela, encostado na parede, com os braços cruzados e um saco de gelo apertado contra o olho.", proxima: "c5_cam_k" },
+    c5_18: { tipo: "narracao", sprite: "kaito", texto: "O Kaito não senta. Ele fica de pé na frente dela, encostado na parede, com os braços cruzados. Sem um arranhão.", proxima: "c5_cam_k" },
     c5_cam_k: { caminhos: [
       { flag: "Beijo_bochecha_Kaito", proxima: "c5_k_beijo" }
     ], proxima: "c5_19" },
@@ -461,7 +461,7 @@ Roteiro.registrar("capitulo5", {
     f_k_06: { quem: "kaito", texto: "Hoje, quando você segurou a viga, eu percebi uma coisa. Eu não quero mais ganhar de você.", proxima: "f_k_07" },
     f_k_07: { quem: "eu", texto: "Desistiu da revanche?", proxima: "f_k_08" },
     f_k_08: { quem: "kaito", texto: "Não. Eu só quero outra coisa mais do que a revanche agora. E isso me assusta mais do que o Goro.", proxima: "f_k_09" },
-    f_k_09: { tipo: "narracao", texto: "Ele vira para ela. O olho roxo, o corte na sobrancelha, o cabelo molhado grudado na testa. Ele parece um garoto. Só um garoto de dezessete anos sentado num banco de parquinho.", proxima: "f_k_esc" },
+    f_k_09: { tipo: "narracao", texto: "Ele vira para ela. O cabelo molhado grudado na testa. Ele parece um garoto. Só um garoto de dezessete anos sentado num banco de parquinho.", proxima: "f_k_esc" },
     f_k_esc: { escolhas: [
       { texto: "A. “E o que você quer mais?”", proxima: "f_k_a1", pontos: { kaito: 3 }, flags: ["Kaito_quase_beijo"] },
       { texto: "B. Pegar a mão dele e desenhar um gato na palma, com o dedo: “Pra você lembrar.”", proxima: "f_k_b1", pontos: { kaito: 2 }, flags: ["Gato_mao_Kaito"] }

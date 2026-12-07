@@ -93,7 +93,7 @@ Roteiro.registrar("capitulo6", {
     // Cenário: corredor da escola, terça de manhã. Música: tema leve do colégio, um pouco desafinado.
     c2_01: { tipo: "narracao", cenario: "corredor", transicao: "tempo", legenda: "Cena 2 — Terça-feira", sprite: null, texto: "A escola deu folga na segunda para quem estava na olaria, por causa da polícia. Na terça, tudo parece normal. Normal demais.", proxima: "c2_02" },
     c2_02: { tipo: "narracao", texto: "O Takeo ficou em casa, de repouso, com duas costelas trincadas e uma avó que não deixa ele levantar nem para ir ao banheiro sem perguntar.", proxima: "c2_03" },
-    c2_03: { tipo: "narracao", texto: "A SN chega no corredor do segundo andar. A gangue do Kaito está encostada na janela, como sempre. O Kaito no meio, de jaqueta, com o curativo na sobrancelha.", proxima: "c2_04" },
+    c2_03: { tipo: "narracao", texto: "A SN chega no corredor do segundo andar. A gangue do Kaito está encostada na janela, como sempre. O Kaito no meio, de jaqueta.", proxima: "c2_04" },
     c2_04: { tipo: "narracao", texto: "Ela sorri. Levanta a mão para acenar.", proxima: "c2_05" },
     c2_05: { tipo: "narracao", sprite: "kaito", texto: "O Kaito olha para ela. Um segundo. E vira o rosto para a janela, como se ela fosse qualquer pessoa passando no corredor.", proxima: "c2_06" },
     c2_06: { tipo: "narracao", texto: "A mão dela fica parada no ar. Ela abaixa devagar.", proxima: "c2_cam1" },
