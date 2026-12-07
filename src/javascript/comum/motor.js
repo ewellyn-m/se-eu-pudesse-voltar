@@ -225,6 +225,7 @@ const Motor = (() => {
     if (!cena.cenario || cena.cenario === estado.cenario) return;
     const def = Cenarios[cena.cenario];
     estado.cenario = cena.cenario;
+    Musica.cenario(cena.cenario);
     const proxima = el.camadas[1 - camadaAtiva];
     const anterior = el.camadas[camadaAtiva];
     proxima.style.backgroundImage = `url("${def.img}")`;

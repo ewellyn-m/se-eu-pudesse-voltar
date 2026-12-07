@@ -5,8 +5,8 @@
 const PainelConfig = {
   montar(alvo) {
     alvo.innerHTML = `
-      <label class="campo-faixa"><span>Música</span><input type="checkbox" data-config="musica"></label>
-      <label class="campo-faixa"><span>Volume</span><input type="range" min="0" max="1" step="0.05" data-config="volume"></label>
+      <label class="campo-faixa"><span>Música</span><input type="range" min="0" max="1" step="0.05" data-config="volume"></label>
+      <label class="campo-faixa"><span>Ambiente</span><input type="range" min="0" max="1" step="0.05" data-config="volumeAmbiente"></label>
       <label class="campo-faixa"><span>Velocidade do texto</span><input type="range" min="0" max="60" step="5" data-config="velocidadeTexto" data-invertido></label>
       <label class="campo-faixa"><span>Pausa no modo Auto</span><input type="range" min="600" max="4000" step="200" data-config="atrasoAuto"></label>
       <p class="dica">Atalhos no jogo: <kbd>Espaço</kbd> avança · <kbd>1</kbd>–<kbd>3</kbd> escolhem · <kbd>A</kbd> auto · <kbd>H</kbd> histórico · <kbd>Esc</kbd> menu</p>
@@ -23,6 +23,7 @@ const PainelConfig = {
         if (invertido) valor = max - valor;
         if (chave === "musica") { if (valor !== Estado.config.musica) Musica.alternar(); return; }
         if (chave === "volume") { Musica.definirVolume(valor); return; }
+        if (chave === "volumeAmbiente") { Musica.definirVolumeAmbiente(valor); return; }
         Estado.config[chave] = valor;
         Estado.salvarConfig();
       };

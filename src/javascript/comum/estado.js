@@ -15,7 +15,8 @@ const Estado = (() => {
 
   const CONFIG_PADRAO = {
     musica: true,
-    volume: 0.5,
+    volume: 0.5,           // música (0 = desligada)
+    volumeAmbiente: 0.5,   // som ambiente dos cenários (0 = desligado)
     velocidadeTexto: 30,   // ms por caractere (menor = mais rápido; 0 = instantâneo)
     atrasoAuto: 1600
   };
