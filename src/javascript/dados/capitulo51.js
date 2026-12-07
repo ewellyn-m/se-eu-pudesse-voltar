@@ -41,14 +41,14 @@ Roteiro.registrar("capitulo51", {
   cenas: {
 
     /* =================== CENA 1 — MANHÃ =================== */
-    c1_01: { tipo: "narracao", cenario: "apartamento", transicao: "tempo", legenda: "Quinta, 6h40 — Cena 1", sprite: null, texto: "De manhã, a sala do 407 cheira a café. O Ren está sentado no sofá, com o cobertor dobrado do lado, do jeito que a mãe ensinou. O olho roxo está menos inchado. Ele já consegue abrir metade.", proxima: "c1_02" },
+    c1_01: { tipo: "narracao", cenario: "sala-sn", roupa: "fora", transicao: "tempo", legenda: "Quinta, 6h40 — Cena 1", sprite: null, texto: "De manhã, a sala do 407 cheira a café. O Ren está sentado no sofá, com o cobertor dobrado do lado, do jeito que a mãe ensinou. O olho roxo está menos inchado. Ele já consegue abrir metade.", proxima: "c1_02" },
     c1_02: { tipo: "narracao", texto: "A mãe passa pela sala de bolsa no ombro, apressada, e para na frente dele.", proxima: "c1_03" },
-    c1_03: { quem: "desconhecido", rotulo: "Mãe", texto: "Hoje eu tenho plantão. Saio às seis da tarde, volto amanhã de manhã. A nossa conversa fica pra depois do plantão. Você fica. Não discute. Fica até poder voltar pra casa. Tem comida na geladeira. E você, filha, não cozinha nada. Pelo amor de Deus.", proxima: "c1_04" },
+    c1_03: { quem: "mae", texto: "Hoje eu tenho plantão. Saio às seis da tarde, volto amanhã de manhã. A nossa conversa fica pra depois do plantão. Você fica. Não discute. Fica até poder voltar pra casa. Tem comida na geladeira. E você, filha, não cozinha nada. Pelo amor de Deus.", proxima: "c1_04" },
     c1_04: { tipo: "narracao", texto: "A minha mãe sai. A porta fecha. O Ren olha para mim.", proxima: "c1_05" },
-    c1_05: { quem: "desconhecido", rotulo: "Ren", texto: "Por que você não pode cozinhar?", proxima: "c1_06" },
+    c1_05: { quem: "ren", texto: "Por que você não pode cozinhar?", proxima: "c1_06" },
     c1_06: { quem: "eu", texto: "Longa história. Envolve cookie.", proxima: "c1_07" },
     c1_07: { tipo: "narracao", texto: "Ele não pergunta mais. Mas o canto da boca dele sobe, do lado que não está cortado.", proxima: "c1_08" },
-    c1_08: { tipo: "narracao", cenario: "apartamento", transicao: "tempo", sprite: "kaito", texto: "Na frente do prédio, o Kaito. Encostado na moto, braço cruzado, olhando o celular com cara de tédio. Duas meninas do prédio da frente passam, olham para ele, cochicham. Ele não levanta os olhos.", proxima: "c1_09" },
+    c1_08: { tipo: "narracao", cenario: "frente-casa-sn", roupa: null, transicao: "tempo", sprite: "kaito", texto: "Na frente do prédio, o Kaito. Encostado na moto, braço cruzado, olhando o celular com cara de tédio. Duas meninas do prédio da frente passam, olham para ele, cochicham. Ele não levanta os olhos.", proxima: "c1_09" },
     c1_09: { tipo: "narracao", texto: "Quando eu saio, ele levanta. Guarda o celular. Joga o capacete vermelho para mim, de leve, por baixo. Eu pego no ar.", proxima: "c1_10" },
     c1_10: { quem: "kaito", texto: "Bom dia.", proxima: "c1_11" },
     c1_11: { caminhos: [
@@ -154,7 +154,7 @@ Roteiro.registrar("capitulo51", {
     c4_28: { tipo: "narracao", sprite: null, texto: "Ele vai embora. Subo a escada com a boca ainda formigando e a cabeça cheia de três palavras.", proxima: "c5_01" },
 
     /* =================== CENA 5 — O 407 =================== */
-    c5_01: { tipo: "narracao", cenario: "sala-de-estar", transicao: "tempo", legenda: "407, fim de tarde — Cena 5", sprite: null, texto: "Quando eu abro a porta, a casa está em silêncio. Na mesa da cozinha, um bilhete da minha mãe, preso no açucareiro.", proxima: "c5_02" },
+    c5_01: { tipo: "narracao", cenario: "sala-sn", roupa: "fora", transicao: "tempo", legenda: "407, fim de tarde — Cena 5", sprite: null, texto: "Quando eu abro a porta, a casa está em silêncio. Na mesa da cozinha, um bilhete da minha mãe, preso no açucareiro.", proxima: "c5_02" },
     c5_02: { quem: "mensagem", rotulo: "Bilhete da mãe", texto: "Fui pro plantão. Volto amanhã às 8h. Tem lasanha no congelador, 40 min no forno. NÃO INVENTA NADA. O menino tomou o remédio às 14h. Próximo às 22h. Juízo, os dois.", proxima: "c5_03" },
     c5_03: { tipo: "pensamento", texto: "“Juízo, os dois.” Os dois. Só os dois. A noite inteira.", proxima: "c5_04" },
     c5_04: { tipo: "narracao", texto: "Na sala, o Ren está sentado no chão, encostado no sofá, com o livro do farol aberto no colo. Ele levanta os olhos quando eu entro.", proxima: "c5_05" },
