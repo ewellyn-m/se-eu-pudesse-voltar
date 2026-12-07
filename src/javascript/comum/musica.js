@@ -36,7 +36,10 @@ const Musica = (() => {
       "quarto-reina", "casa-takeo-sala", "casa-blake", "casa-blake-noite", "quarto-sn", "cozinha-sn-noite",
       "cozinha-blake", "quarto-hana", "quarto-mio", "quarto-mio-noite"
     ],
-    AmbienteRestauranteLamen: ["loja-lamen", "loja-lamen-noite"]
+    AmbienteRestauranteLamen: ["loja-lamen", "loja-lamen-noite"],
+    "Lan House (loop)": ["lan-house"],
+    "Fliperama Abandonado (loop)": ["fliperama-midorata"],
+    "Festa Adolescente (loop)": ["festa-reina", "jardim-reina", "piscina-reina"]
   };
   const TRILHAS = {
     trilhaLamen: ["loja-lamen", "loja-lamen-noite"]
@@ -93,7 +96,7 @@ const Musica = (() => {
     if (nome === trilhaAtual) return;
     if (trilhaAtual) posicoes[trilhaAtual] = musica.currentTime;
     trilhaAtual = nome;
-    musica.src = caminho(PASTA + nome + ".mp3");
+    musica.src = caminho(PASTA + encodeURIComponent(nome) + ".mp3");
     const pos = Number(posicoes[nome]);
     if (pos) musica.addEventListener("loadedmetadata", () => { musica.currentTime = pos; }, { once: true });
     tocar(musica, Estado.config.volume);
@@ -103,7 +106,7 @@ const Musica = (() => {
     if (nome === ambienteAtual) return;
     ambienteAtual = nome;
     if (!nome) { ambiente.pause(); ambiente.removeAttribute("src"); return; }
-    ambiente.src = caminho(PASTA + nome + ".mp3");
+    ambiente.src = caminho(PASTA + encodeURIComponent(nome) + ".mp3");
     tocar(ambiente, Estado.config.volumeAmbiente);
   }
 
