@@ -383,7 +383,7 @@ Roteiro.registrar("capitulo35", {
     rt_a3: { tipo: "narracao", texto: "Eu rio tanto que derrubo um pouco de doce no uniforme. Ele limpa com o pano de prato florido, todo concentrado, e só depois percebe que está limpando a minha perna, e fica vermelho até a faixa.", proxima: "r_fim" },
     rt_b1: { tipo: "narracao", texto: "Encosto o ombro no dele. Ele para de mexer no pote.", proxima: "rt_b2" },
     rt_b2: { quem: "eu", texto: "Você sempre sobe. Com um braço, sem braço.", proxima: "rt_b3" },
-    rt_b3: { tipo: "narracao", texto: "O Takeo não responde. Ele fica olhando para a rua, com o pote no colo, e encosta o ombro de volta, mais firme, e os dois ficam assim até o poste acender sozinho em cima deles.", proxima: "r_fim" },
+    rt_b3: { tipo: "narracao", texto: "O Takeo não responde. Ele fica olhando para a rua, com o pote no colo, e encosta o ombro de volta, mais firme, e nós dois ficamos assim até o poste acender sozinho em cima da gente.", proxima: "r_fim" },
     rt_c1: { tipo: "narracao", texto: "Pego uma colherada de doce e levo até a boca dele. Ele fica parado olhando para a colher, depois para mim, depois para a colher de novo.", proxima: "rt_c2" },
     rt_c2: { quem: "eu", texto: "Volta pra terra você também.", proxima: "rt_c3" },
     rt_c3: { tipo: "narracao", texto: "Ele abre a boca e come. Mastiga devagar. Engole. E fica com aquela cara, a de quando alguém coloca uma coisa no lugar certo.", proxima: "rt_c4" },

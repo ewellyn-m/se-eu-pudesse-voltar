@@ -98,7 +98,7 @@ Roteiro.registrar("capitulo40", {
     c2_01: { roupa: "fora", tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Terça, 19h30 — Cena 2", sprite: null, texto: "Às sete e meia, a minha mãe sai para o plantão. Ela me vê na frente do espelho, me arrumando.", proxima: "c2_02" },
     c2_02: { sprite: "mae", quem: "mae", texto: "Festa?", proxima: "c2_03" },
     c2_03: { quem: "eu", texto: "Na casa da Reina. A avó dela viajou.", proxima: "c2_04" },
-    c2_04: { tipo: "narracao", texto: "A mãe fica parada na porta do quarto, de uniforme de hospital, com a bolsa no ombro. Olhar de enfermeira. Olhar de quem já atendeu muito adolescente às três da manhã.", proxima: "c2_05" },
+    c2_04: { tipo: "narracao", texto: "A minha mãe fica parada na porta do quarto, de uniforme de hospital, com a bolsa no ombro. Olhar de enfermeira. Olhar de quem já atendeu muito adolescente às três da manhã.", proxima: "c2_05" },
     c2_05: { quem: "mae", texto: "Vai ter bebida.", proxima: "c2_06" },
     c2_06: { quem: "eu", texto: "Provavelmente.", proxima: "c2_07" },
     c2_07: { quem: "mae", texto: "Água entre cada copo. Não aceita copo aberto de ninguém. Não entra em carro de quem bebeu. E se alguém passar mal, deita de lado. De lado. Você sabe.", proxima: "c2_08" },
@@ -218,7 +218,7 @@ Roteiro.registrar("capitulo40", {
     c4_24: { quem: "serena", texto: "Kaito, olha pra mim. Você acha que eu ia me molhar inteira sozinha? Na frente de todo mundo? Por quê? Pra quê? Eu não sou louca.", proxima: "c4_25" },
     c4_25: { quem: "kaito", sprite: "kaito", texto: "...Eu não vi.", proxima: "c4_26" },
     c4_26: { tipo: "narracao", sprite: null, texto: "Ele fala isso baixo, olhando para o chão, e não é defesa de ninguém. É só verdade. Depois pega a minha mão, mais devagar do que costuma, e me leva para fora da roda, pela escada, para o andar de cima. Atrás de nós, a Serena chora mais alto, e a sala cochicha. Metade da festa vai passar a noite achando que eu joguei ponche na Serena. E o Kaito não tem certeza. A Serena conseguiu isso.", proxima: "c4_27" },
-    c4_27: { tipo: "narracao", sprite: "reina", texto: "No corredor de cima, a Reina vem encontrar os dois, com o celular na mão, porque a rede de fofoca chegou no andar de cima antes deles.", proxima: "c4_28" },
+    c4_27: { tipo: "narracao", sprite: "reina", texto: "No corredor de cima, a Reina vem encontrar a gente, com o celular na mão, porque a rede de fofoca chegou no andar de cima antes de nós.", proxima: "c4_28" },
     c4_28: { quem: "reina", texto: "Eu conheço você. E eu conheço ela. Se ela fizer mais uma cena na minha casa, eu mando ela embora de táxi, com testemunha ou sem testemunha.", proxima: "c5_01" },
 
     /* =================== CENA 5 — A VARANDA DE CIMA (Kaito) =================== */
@@ -278,7 +278,7 @@ Roteiro.registrar("capitulo40", {
     c5_09: { quem: "kaito", texto: "Eu odeio não ter visto. Eu sempre vejo tudo. Hoje eu estava de costas, e agora tem uma coisa na minha cabeça que eu não sei de onde veio.", proxima: "c5_10" },
     c5_10: { quem: "eu", texto: "Veio dela. Ela colocou aí.", proxima: "c5_11" },
     c5_11: { quem: "kaito", texto: "...Então eu vou tirar. Devagar. Mas eu vou.", proxima: "c5_12" },
-    c5_12: { tipo: "narracao", texto: "Eles ficam um tempo em silêncio, olhando o jardim lá embaixo. Ele conta da lojinha, que agora são vinte e três dias, e que o tio não fala disso mas fica olhando a parede do aviso de noite.", proxima: "c5_17" },
+    c5_12: { tipo: "narracao", texto: "A gente fica um tempo em silêncio, olhando o jardim lá embaixo. Ele conta da lojinha, que agora são vinte e três dias, e que o tio não fala disso mas fica olhando a parede do aviso de noite.", proxima: "c5_17" },
     c5_17: { tipo: "narracao", texto: "Ele fica olhando para o jardim, e encosta o ombro no meu, e deixa. Depois de um tempo, ele levanta.", proxima: "c5_18" },
     c5_18: { quem: "kaito", texto: "Eu vou pegar água pra você. Da garrafa fechada do Blake. Não sai daqui.", proxima: "c5_19" },
     c5_19: { tipo: "narracao", sprite: null, texto: "Ele vai. Fico sozinha na varanda, sentada no chão, encostada na parede, olhando as luzinhas lá embaixo. Um minuto. E aí ouço a porta de vidro da varanda abrir atrás de mim. Devagar. Sem barulho de chaveiro.", proxima: "rn_01" },
@@ -467,7 +467,7 @@ Roteiro.registrar("capitulo40", {
     rk_kiss12: { tipo: "pensamento", texto: "Muito tempo. Desde o hall? Desde o forno? Ou desde antes? Desde quando, Kaito?", proxima: "rk_kiss13" },
     rk_kiss13: { tipo: "narracao", texto: "Eu não pergunto. Hoje não. Ele senta na grama, encostado no tronco da árvore do jardim, e me puxa pela mão, e eu sento do lado, e depois encosto nele, e ele passa o braço pelos meus ombros. E a gente fica assim, juntos, embaixo das luzinhas tortas, falando baixo de tudo e de nada.", proxima: "rk_kiss14" },
     rk_kiss14: { tipo: "narracao", texto: "Ele não fala nada sobre antes. Nem eu. Ele pergunta, baixinho, se foi ruim. Eu respondo beijando ele de novo. Ele ri contra a minha boca.", proxima: "rk_kiss15" },
-    rk_kiss15: { tipo: "narracao", texto: "Lá de longe, da espreguiçadeira, o Ryuji resmunga dormindo: “dourada de luz”. Os dois riem tanto que têm que tapar a boca um do outro.", proxima: "rk_kiss16" },
+    rk_kiss15: { tipo: "narracao", texto: "Lá de longe, da espreguiçadeira, o Ryuji resmunga dormindo: “dourada de luz”. Nós dois rimos tanto que temos que tapar a boca um do outro.", proxima: "rk_kiss16" },
     rk_kiss16: { tipo: "narracao", texto: "Mais tarde, quando a gente volta para dentro de mão dada, eu vejo, pela janela da varanda dos fundos, a Reina e o Takeo sentados lado a lado no banco, conversando baixo. A Reina sem o queixo alto. O Takeo com o gesso no colo, olhando para ela. Eu não ouço o que eles falam. E não preciso.", proxima: "f_01" },
 
     // ---------- Rota Takeo ----------

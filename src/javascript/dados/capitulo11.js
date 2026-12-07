@@ -314,7 +314,7 @@ Roteiro.registrar("capitulo11", {
     ]},
     c7_5a_1: { tipo: "narracao", texto: "Encosto a cabeça no ombro dele. O Kaito fica rígido. Inteiro. Como uma estátua.", proxima: "c7_5a_2" },
     c7_5a_2: { tipo: "narracao", texto: "Depois, devagar, muito devagar, o ombro dele relaxa. Ele não abraça. Ele não fala nada. Ele só ajeita o próprio corpo um pouco, para o ombro ficar mais confortável para mim.", proxima: "c7_5a_3" },
-    c7_5a_3: { tipo: "narracao", texto: "Eles ficam assim até a primeira gota de chuva cair.", proxima: "c7_18" },
+    c7_5a_3: { tipo: "narracao", texto: "A gente fica assim até a primeira gota de chuva cair.", proxima: "c7_18" },
     c7_5b_1: { tipo: "narracao", texto: "O Kaito fica um tempo em silêncio.", proxima: "c7_5b_2" },
     c7_5b_2: { quem: "kaito", texto: "Uma menina num parquinho. Que me derrubou na areia e depois voltou a pintar. Como se nada tivesse acontecido.", proxima: "c7_5b_3" },
     c7_5b_3: { quem: "kaito", texto: "Eu passei a vida achando que ela não tinha sentido nada. Que ela era forte demais pra sentir. Hoje eu vi que não. Ela sentia. Ela só levantava mesmo assim.", proxima: "c7_5b_4" },

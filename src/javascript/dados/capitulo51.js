@@ -41,8 +41,8 @@ Roteiro.registrar("capitulo51", {
   cenas: {
 
     /* =================== CENA 1 — MANHÃ =================== */
-    c1_01: { tipo: "narracao", cenario: "sala-sn", roupa: "fora", transicao: "tempo", legenda: "Quinta, 6h40 — Cena 1", sprite: null, texto: "De manhã, a sala do 407 cheira a café. O Ren está sentado no sofá, com o cobertor dobrado do lado, do jeito que a mãe ensinou. O olho roxo está menos inchado. Ele já consegue abrir metade.", proxima: "c1_02" },
-    c1_02: { tipo: "narracao", texto: "A mãe passa pela sala de bolsa no ombro, apressada, e para na frente dele.", proxima: "c1_03" },
+    c1_01: { tipo: "narracao", cenario: "sala-sn", roupa: "fora", transicao: "tempo", legenda: "Quinta, 6h40 — Cena 1", sprite: null, texto: "De manhã, a sala do 407 cheira a café. O Ren está sentado no sofá, com o cobertor dobrado do lado, do jeito que a minha mãe ensinou. O olho roxo está menos inchado. Ele já consegue abrir metade.", proxima: "c1_02" },
+    c1_02: { tipo: "narracao", texto: "A minha mãe passa pela sala de bolsa no ombro, apressada, e para na frente dele.", proxima: "c1_03" },
     c1_03: { quem: "mae", texto: "Hoje eu tenho plantão. Saio às seis da tarde, volto amanhã de manhã. A nossa conversa fica pra depois do plantão. Você fica. Não discute. Fica até poder voltar pra casa. Tem comida na geladeira. E você, filha, não cozinha nada. Pelo amor de Deus.", proxima: "c1_04" },
     c1_04: { tipo: "narracao", texto: "A minha mãe sai. A porta fecha. O Ren olha para mim.", proxima: "c1_05" },
     c1_05: { quem: "ren", texto: "Por que você não pode cozinhar?", proxima: "c1_06" },

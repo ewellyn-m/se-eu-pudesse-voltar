@@ -115,7 +115,7 @@ Roteiro.registrar("capitulo46", {
     c3_12: { tipo: "narracao", texto: "O canto da boca dele sobe. Do lado que não está cortado. Pequeno.", proxima: "c3_13" },
     c3_13: { quem: "ren", texto: "Canta mal?", proxima: "c3_14" },
     c3_14: { quem: "eu", texto: "Muito mal.", proxima: "c3_15" },
-    c3_15: { tipo: "narracao", texto: "O sorriso fica. Um segundo a mais. Depois some. Os dois ficam olhando o escorregador descascado.", proxima: "c3_16" },
+    c3_15: { tipo: "narracao", texto: "O sorriso fica. Um segundo a mais. Depois some. Nós dois ficamos olhando o escorregador descascado.", proxima: "c3_16" },
     c3_16: { quem: "eu", texto: "Hoje ele vem me dar uma resposta. Às sete.", proxima: "c3_17" },
     c3_17: { tipo: "narracao", texto: "Eu não sei por que contei. Saiu. O Ren não pergunta quem é “ele”. Ele sabe.", proxima: "c3_18" },
     c3_18: { quem: "ren", texto: "Qual resposta você quer?", proxima: "c3_esc2" },

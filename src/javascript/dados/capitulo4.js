@@ -58,7 +58,7 @@ Roteiro.registrar("capitulo4", {
       { texto: "B. Contar sobre o Jin e a ameaça. Tudo.", proxima: "c1_1b_1", pontos: { desvio: 2 }, flags: ["Mae_sabe_Jin"] },
       { texto: "C. “Não fui eu.” E sustentar a mentira.", proxima: "c1_1c_1", flags: ["Mentiu_Mae"] }
     ]},
-    c1_1a_1: { tipo: "narracao", texto: "A mãe fica um tempo em silêncio. Depois concorda com a cabeça, devagar.", proxima: "c1_1a_2" },
+    c1_1a_1: { tipo: "narracao", texto: "A minha mãe fica um tempo em silêncio. Depois concorda com a cabeça, devagar.", proxima: "c1_1a_2" },
     c1_1a_2: { quem: "mae", texto: "Pra proteger. Então você seguiu a regra.", proxima: "c1_1a_3" },
     c1_1a_3: { quem: "mae", texto: "Só que a regra tem uma segunda parte que a sua avó nunca te contou. Ela achava que você era nova demais.", proxima: "c1_14" },
 
@@ -76,7 +76,7 @@ Roteiro.registrar("capitulo4", {
     c1_1c_4: { quem: "mae", texto: "Só uma coisa. Que a sua avó nunca te contou. E que você vai precisar saber, seja lá o que você não fez.", proxima: "c1_14" },
 
     // (todas as opções continuam aqui)
-    c1_14: { tipo: "narracao", texto: "A mãe se levanta, abre a geladeira e, sem esforço nenhum, levanta a geladeira inteira com uma mão só, alguns centímetros do chão. Embaixo, grudado no piso, um envelope de papel pardo, amarelado de velho.", proxima: "c1_15" },
+    c1_14: { tipo: "narracao", texto: "A minha mãe se levanta, abre a geladeira e, sem esforço nenhum, levanta a geladeira inteira com uma mão só, alguns centímetros do chão. Embaixo, grudado no piso, um envelope de papel pardo, amarelado de velho.", proxima: "c1_15" },
     c1_15: { quem: "eu", texto: "...Esse tempo todo tinha um envelope embaixo da geladeira?", proxima: "c1_16" },
     c1_16: { quem: "mae", texto: "Lugar mais seguro da casa. Ninguém levanta geladeira.", proxima: "c1_17" },
     c1_17: { tipo: "narracao", texto: "Ela coloca a geladeira de volta no lugar, sem barulho, e me entrega o envelope. Dentro, uma folha dobrada, escrita com a letra apertada da vovó.", proxima: "c1_18" },
@@ -194,7 +194,7 @@ Roteiro.registrar("capitulo4", {
     e_t_a2: { quem: "takeo", texto: "Você fala isso como se pudesse impedir.", proxima: "e_t_a3" },
     e_t_a3: { quem: "eu", texto: "Eu posso.", proxima: "e_t_a4" },
     e_t_a4: { quem: "takeo", texto: "...Eu acredito em você. Não sei por quê. Mas eu acredito.", proxima: "e_t_a5" },
-    e_t_a5: { tipo: "narracao", texto: "Eles ficam assim, de mãos dadas em cima do livro de física, até a bibliotecária acordar e tossir alto de propósito.", proxima: "e_t_fim" },
+    e_t_a5: { tipo: "narracao", texto: "A gente fica assim, de mãos dadas em cima do livro de física, até a bibliotecária acordar e tossir alto de propósito.", proxima: "e_t_fim" },
     e_t_b1: { tipo: "narracao", texto: "O rosto do Takeo se ilumina inteiro, como uma criança que ganhou um presente.", proxima: "e_t_b2" },
     e_t_b2: { quem: "takeo", texto: "Sério? Ela vai amar. Ela vai fazer bolinho de arroz. Ela vai te mostrar minhas fotos de bebê. Ah, não. Ela vai te mostrar minhas fotos de bebê.", proxima: "e_t_b3" },
     e_t_b3: { quem: "eu", texto: "Agora eu faço questão.", proxima: "e_t_b4" },
@@ -216,7 +216,7 @@ Roteiro.registrar("capitulo4", {
     e_k_05: { quem: "eu", texto: "Eu não sei lutar.", proxima: "e_k_06" },
     e_k_06: { quem: "kaito", texto: "Então eu te ensino. Quem sabe assim a revanche fica justa.", proxima: "e_k_07" },
     e_k_07: { tipo: "narracao", texto: "Ele ensina. Paciente, surpreendentemente paciente. Como fechar a guarda. Como mexer os pés. Como desviar. Ele segura os meus ombros para corrigir a postura e solta rápido, como se tivesse encostado em fogo.", proxima: "e_k_08" },
-    e_k_08: { tipo: "narracao", texto: "Depois de uma hora, os dois estão sentados no chão do ringue, encharcados de suor, dividindo uma garrafa d'água.", proxima: "e_k_09" },
+    e_k_08: { tipo: "narracao", texto: "Depois de uma hora, nós dois estamos sentados no chão do ringue, encharcados de suor, dividindo uma garrafa d'água.", proxima: "e_k_09" },
     e_k_09: { quem: "kaito", texto: "Sabe por que eu virei líder? Não foi porque eu brigo bem.", proxima: "e_k_10" },
     e_k_10: { quem: "kaito", texto: "Foi porque, no primeiro ano, uns caras do terceiro pegaram o Takeo. E o Blake e eu entramos na frente. E aí veio outro menino pedir proteção. E outro. E de repente eu tinha vinte pessoas olhando pra mim esperando eu saber o que fazer.", proxima: "e_k_11" },
     e_k_11: { quem: "kaito", texto: "Eu nunca sei o que fazer. Eu só finjo muito bem.", proxima: "e_k_12" },

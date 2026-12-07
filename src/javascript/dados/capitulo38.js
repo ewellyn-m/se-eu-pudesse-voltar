@@ -102,7 +102,7 @@ Roteiro.registrar("capitulo38", {
     ]},
     c2_1a_1: { tipo: "narracao", texto: "Solto a colher. Viro a mão, devagar, por baixo da dele, até a minha palma ficar encostada na palma dele. Os meus dedos entre os dedos dele. A colher fica sozinha, em pé, na massa.", proxima: "c2_1a_2" },
     c2_1a_2: { tipo: "narracao", texto: "Ele fica completamente parado. Atrás de mim, eu sinto ele parar de respirar. Depois, bem devagar, os dedos dele fecham em volta dos meus. Seguram. Não soltam.", proxima: "c2_1a_3" },
-    c2_1a_3: { tipo: "narracao", texto: "Nenhum dos dois fala nada. O violino do rádio termina. Começa uma propaganda de colchão. Os dois começam a rir ao mesmo tempo, baixinho, mas ele não solta a mão.", proxima: "c2_28" },
+    c2_1a_3: { tipo: "narracao", texto: "Nenhum dos dois fala nada. O violino do rádio termina. Começa uma propaganda de colchão. Nós dois começamos a rir ao mesmo tempo, baixinho, mas ele não solta a minha mão.", proxima: "c2_28" },
     c2_1b_1: { quem: "eu", texto: "E agora, professor? Ovo?", proxima: "c2_1b_2" },
     c2_1b_2: { tipo: "narracao", texto: "A minha voz sai tremendo. Ele ouve. Eu sinto que ele ouve, porque a mão dele aperta a minha um pouco, uma vez, antes de soltar.", proxima: "c2_1b_3" },
     c2_1b_3: { quem: "kaito", texto: "...Ovo. Com a faca. De longe. Como quem desarma uma bomba.", proxima: "c2_1b_4" },
@@ -135,7 +135,7 @@ Roteiro.registrar("capitulo38", {
     c3_01: { tipo: "narracao", transicao: "tempo", legenda: "Doze minutos — Cena 3", texto: "A gente fica em pé na frente do forno por dois minutos. Depois o Kaito senta no chão, encostado no armário, e eu olho para ele de sobrancelha levantada.", proxima: "c3_02" },
     c3_02: { quem: "kaito", texto: "Eu posso sentar. Eu não durmo na frente do forno.", proxima: "c3_03" },
     c3_03: { tipo: "narracao", texto: "Sento do lado dele, no chão, encostada no mesmo armário. Os ombros se encostam. Pela portinha do forno, dá para ver as bolinhas, as dele e as minhas, começando a derreter e a virar cookie, devagar, todas juntas.", proxima: "c3_04" },
-    c3_04: { tipo: "narracao", texto: "O tique-taque do timer. O cheiro de chocolate começando a subir. O rádio velho tocando outra música lenta. Os dois em silêncio, olhando para o forno como quem assiste televisão.", proxima: "c3_05" },
+    c3_04: { tipo: "narracao", texto: "O tique-taque do timer. O cheiro de chocolate começando a subir. O rádio velho tocando outra música lenta. Nós dois em silêncio, olhando para o forno como quem assiste televisão.", proxima: "c3_05" },
     c3_05: { quem: "kaito", texto: "Eu sentava aqui quando era pequeno. Nesse lugar. Quando o tio fazia pão de queijo pra vender. Eu ficava olhando o forno até ele me mandar ir pra escola.", proxima: "c3_06" },
     c3_06: { quem: "eu", texto: "Sozinho?", proxima: "c3_07" },
     c3_07: { tipo: "narracao", texto: "Ele não responde logo. Fica olhando para o forno, para as bolinhas derretendo.", proxima: "c3_08" },
@@ -397,7 +397,7 @@ Roteiro.registrar("capitulo38", {
     // ---------- Rota Victor ----------
     rv_01: { tipo: "narracao", cenario: "rua-noite", transicao: "tempo", legenda: "Sábado, 19h", sprite: "victor", texto: "Na saída da lan, o Victor aparece do meu lado com dois pirulitos de morango, um em cada mão, e a camisa social com mais dois botões a menos do que de manhã.", proxima: "rv_02" },
     rv_02: { quem: "victor", texto: "Eu curei uma árvore. Na frente da lan house inteira. Isso vai me perseguir pra sempre. Eu preciso de apoio emocional. E de um sorvete. Eu pago. Eu juro que eu pago dessa vez.", proxima: "rv_03" },
-    rv_03: { tipo: "narracao", texto: "Eles vão a pé até a sorveteria da praça. Ele paga. De verdade. Com moeda, contando uma por uma no balcão. Dois sorvetes de chocolate. Eles sentam no banco da praça, e ele fica olhando para o sorvete dele derreter sem comer.", proxima: "rv_04" },
+    rv_03: { tipo: "narracao", texto: "A gente vai a pé até a sorveteria da praça. Ele paga. De verdade. Com moeda, contando uma por uma no balcão. Dois sorvetes de chocolate. A gente senta no banco da praça, e ele fica olhando para o sorvete dele derreter sem comer.", proxima: "rv_04" },
     rv_04: { quem: "victor", texto: "Hoje, na lan. Depois da vitória. O líder ficou olhando pra você, e não pra tela. Eu vi. Eu sempre vejo. É o meu dom.", proxima: "rv_05" },
     rv_05: { quem: "victor", texto: "E eu fiquei feliz por ele. De verdade. Ele merece. E eu fiquei um pouco... eu fiquei curando a árvore de novo. Por dentro.", proxima: "rv_esc" },
     rv_esc: { escolhas: [

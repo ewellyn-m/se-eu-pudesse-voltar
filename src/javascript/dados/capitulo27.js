@@ -151,7 +151,7 @@ Roteiro.registrar("capitulo27", {
     rk_c1: { tipo: "narracao", texto: "Tiro a chave. Coloco na mão dele. Fecho os dedos dele em volta, com a minha mão por cima. Fico assim um segundo.", proxima: "rk_c2" },
     rk_c2: { quem: "eu", texto: "Ela é sua. Você montou. Eu só piloto quando você deixar.", proxima: "rk_c3" },
     rk_c3: { tipo: "narracao", texto: "Ele olha para as duas mãos. A dele embaixo. A minha em cima. A chave no meio. Ele não puxa. Eu também não. O tio, do canto, finge que está olhando o céu.", proxima: "rk_20" },
-    rk_20: { tipo: "narracao", sprite: null, texto: "No fim da tarde, eles arrumam os cones juntos. O tio traz dois lámen. Os três comem sentados nos caixotes, olhando o sol se pôr atrás do estacionamento.", proxima: "fim_01" },
+    rk_20: { tipo: "narracao", sprite: null, texto: "No fim da tarde, a gente arruma os cones junto. O tio traz dois lámen. Nós três comemos sentados nos caixotes, olhando o sol se pôr atrás do estacionamento.", proxima: "fim_01" },
 
     /* =================== ROTA TAKEO — O CAQUIZEIRO =================== */
     // Cenário: quintal da casa da avó do Takeo (usa "apartamento"). Música: violão, tarde quente.
@@ -184,7 +184,7 @@ Roteiro.registrar("capitulo27", {
     rt_b1: { tipo: "narracao", texto: "Eu falo “setenta anos é muito tempo”. Ele responde antes de eu terminar: “Eu sou bom em esperar.” E nós dois falamos juntos, ao mesmo tempo, a mesma frase. E rimos. A escada balança. Ele grita. Seguro a escada com uma mão só.", proxima: "rt_17" },
     rt_c1: { tipo: "narracao", texto: "Desço um degrau. Fico no mesmo degrau dele. Apertados. A escada range. Ele para de tremer.", proxima: "rt_c2" },
     rt_c2: { quem: "takeo", sprite: "takeo", texto: "...Assim dá. Assim não dá medo.", proxima: "rt_c3" },
-    rt_c3: { tipo: "narracao", texto: "Eles ficam lá, os dois no mesmo degrau, olhando a praça longe, até a avó chamar para o chá. Nenhum dos dois quer descer primeiro.", proxima: "rt_17" },
+    rt_c3: { tipo: "narracao", texto: "A gente fica lá, nós dois no mesmo degrau, olhando a praça longe, até a avó chamar para o chá. Nenhum dos dois quer descer primeiro.", proxima: "rt_17" },
     rt_17: { tipo: "narracao", sprite: null, texto: "No fim da tarde, a avó embrulha seis caquis num pano de prato e coloca na minha mão. Um deles está amassado. É o que caiu na cabeça do Takeo. A avó diz que é o mais doce.", proxima: "fim_01" },
 
     /* =================== ROTA BLAKE — SETE ANOS =================== */

@@ -136,7 +136,7 @@ Roteiro.registrar("capitulo9", {
     c3_04: { quem: "eu", texto: "Talvez ele saiba quem é legal.", proxima: "c3_05" },
     c3_05: { quem: "victor", texto: "Talvez ele saiba quem tem cheiro de padaria. Você tem cheiro de pão de queijo.", proxima: "c3_06" },
     c3_06: { tipo: "narracao", texto: "Eu rio. É a Mio. A Mio sempre tem pão de queijo. Deve ter ficado na blusa.", proxima: "c3_07" },
-    c3_07: { tipo: "narracao", texto: "Por um tempo, os dois comem em silêncio. Pombos andando em volta. Um senhor jogando milho. Crianças correndo atrás de uma bola. O Victor, quieto, é uma coisa estranha de ver. Ele parece outra pessoa.", proxima: "c3_08" },
+    c3_07: { tipo: "narracao", texto: "Por um tempo, nós dois comemos em silêncio. Pombos andando em volta. Um senhor jogando milho. Crianças correndo atrás de uma bola. O Victor, quieto, é uma coisa estranha de ver. Ele parece outra pessoa.", proxima: "c3_08" },
     c3_08: { quem: "eu", texto: "Por que você repetiu o terceiro ano? Duas vezes?", proxima: "c3_09" },
     c3_09: { tipo: "narracao", texto: "Ele para de mastigar. Olha para o cachorro-quente. Depois dá de ombros, com um sorriso torto.", proxima: "c3_10" },
     c3_10: { quem: "victor", texto: "Porque eu sou burro, gatinha. Todo mundo sabe.", proxima: "c3_11" },
@@ -228,7 +228,7 @@ Roteiro.registrar("capitulo9", {
 
     /* =================== CENA 5 — A ESTAÇÃO =================== */
     // Cenário: frente da estação, pôr do sol (usa "saida-colegio"). Música: piano e violão, quente.
-    c5_01: { tipo: "narracao", cenario: "estacao-por-do-sol", transicao: "tempo", legenda: "Cena 5 — A estação", sprite: null, texto: "No fim da tarde, eles voltam para a frente da estação. O sol está se pondo atrás dos trilhos, deixando tudo laranja.", proxima: "c5_02" },
+    c5_01: { tipo: "narracao", cenario: "estacao-por-do-sol", transicao: "tempo", legenda: "Cena 5 — A estação", sprite: null, texto: "No fim da tarde, a gente volta para a frente da estação. O sol está se pondo atrás dos trilhos, deixando tudo laranja.", proxima: "c5_02" },
     c5_02: { tipo: "narracao", texto: "Num canto, entre a parede da estação e uma lixeira, tem um pedaço de papelão velho, dobrado, com um cobertor rasgado em cima. Era ali que o Caramelo dormia.", proxima: "c5_03" },
     c5_03: { tipo: "narracao", texto: "O Victor para na frente do papelão. Fica olhando. O Caramelo, de coleira nova, cheira o papelão, abana o rabo e depois volta para o lado do Victor.", proxima: "c5_04" },
     c5_04: { quem: "victor", texto: "Um ano. Eu sentava aqui com ele toda madrugada, depois do caminhão. Às vezes eu dormia aqui também.", proxima: "c5_05" },
@@ -262,7 +262,7 @@ Roteiro.registrar("capitulo9", {
     // (todas as opções continuam aqui)
     c5_15: { tipo: "narracao", texto: "Quando o céu fica roxo, o Victor se levanta e coloca a sacola do pet shop no ombro. O Caramelo levanta junto.", proxima: "c5_16" },
     c5_16: { quem: "victor", texto: "Eu moro do outro lado da linha do trem. Te levo até a metade do caminho? Eu preciso apresentar o Caramelo pro síndico antes que ele descubra sozinho.", proxima: "c5_17" },
-    c5_17: { tipo: "narracao", texto: "Eles andam até a ponte da linha do trem. Na metade, o Victor para.", proxima: "c5_18" },
+    c5_17: { tipo: "narracao", texto: "A gente anda até a ponte da linha do trem. Na metade, o Victor para.", proxima: "c5_18" },
     c5_18: { quem: "victor", texto: "Daqui você conhece o caminho, né? Manda mensagem quando chegar. Senão eu vou até sua casa com o Caramelo e a gente late no seu portão.", proxima: "c5_19" },
     c5_19: { tipo: "narracao", texto: "Ele vai embora de costas, acenando com o pirulito. A ponta do cobertor velho aparece para fora da sacola do pet shop. O Caramelo olha para trás uma vez, para mim, antes de seguir o dono novo.", proxima: "c6_01" },
 

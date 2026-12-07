@@ -361,7 +361,7 @@ Roteiro.registrar("capitulo7", {
     c6_7c_5: { tipo: "narracao", texto: "Ele vai pregar tábua. Assobiando. O Ryuji assobia de volta. O Takeo pinta a mesma letra da placa quatro vezes sem perceber. E o Kaito volta a martelar, mas mais devagar.", proxima: "c6_25" },
 
     // (todas as opções continuam aqui)
-    c6_25: { tipo: "narracao", sprite: null, texto: "Quando o sol começa a se pôr, eles terminam a primeira estrutura. Uma barraca torta, cheia de bandeirinhas, com uma placa pintada pelo Takeo que diz “FESTIVAL” com o V ao contrário.", proxima: "c6_26" },
+    c6_25: { tipo: "narracao", sprite: null, texto: "Quando o sol começa a se pôr, a gente termina a primeira estrutura. Uma barraca torta, cheia de bandeirinhas, com uma placa pintada pelo Takeo que diz “FESTIVAL” com o V ao contrário.", proxima: "c6_26" },
     c6_26: { tipo: "narracao", texto: "Todo mundo senta no chão do pátio, sujo de tinta e serragem, dividindo o refrigerante quente que a Mio trouxe. O Ryuji reclama da bandeirinha. O Takeo pede desculpa pelo V. A Hana anota tudo. O Blake não fala nada, mas está sentado do lado da Mio. E o Victor, que ninguém convidou, senta no meio da roda e rouba o refrigerante do Ryuji.", proxima: "c6_27" },
     c6_27: { tipo: "pensamento", texto: "É tão normal. Tão bobo. Tão escola.", proxima: "c6_28" },
     c6_28: { tipo: "pensamento", texto: "Eu nunca fui a um festival dessa escola. Nenhum dos três anos. Eu ficava em casa e achava que ninguém ia sentir falta.", proxima: "c6_29" },

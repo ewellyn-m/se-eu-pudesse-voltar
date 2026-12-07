@@ -90,7 +90,7 @@ Roteiro.registrar("capitulo39", {
     /* =================== CENA 1 — SEGUNDA =================== */
     // Cenário: hall e portão, segunda cedo. Música: leve, sem graça e feliz.
     c1_01: { roupa: "escolar", tipo: "narracao", cenario: "frente-casa-sn", transicao: "tempo", legenda: "Segunda, 7h — Cena 1", sprite: "kaito", texto: "Segunda-feira. Sete horas. O celular vibra, “Tô embaixo, desce”, e eu desço, e ele está lá, no lugar de sempre, com o capacete vermelho no braço.", proxima: "c1_02" },
-    c1_02: { tipo: "narracao", texto: "Os dois se olham. E os dois sorriem, ao mesmo tempo, sem querer, e desviam o olhar, ao mesmo tempo, sem querer. É a primeira vez que eles se veem desde a lan, desde o forno.", proxima: "c1_03" },
+    c1_02: { tipo: "narracao", texto: "Nós dois nos olhamos. E nós dois sorrimos, ao mesmo tempo, sem querer, e desviamos o olhar, ao mesmo tempo, sem querer. É a primeira vez que a gente se vê desde a lan, desde o forno.", proxima: "c1_03" },
     c1_03: { quem: "kaito", texto: "...Bom dia.", proxima: "c1_04" },
     c1_04: { quem: "eu", texto: "Bom dia.", proxima: "c1_05" },
     c1_05: { tipo: "narracao", texto: "Ele estende o pão de queijo. Eu pego. Os dedos encostam. Ninguém solta rápido dessa vez. Nós dois ficamos segurando o saquinho de papel, cada um de um lado, um segundo, dois, três.", proxima: "c1_06" },
@@ -298,7 +298,7 @@ Roteiro.registrar("capitulo39", {
     /* =================== CENA 6 — A SÓS (Ren) =================== */
     // Cenário: sala de aula vazia, depois da aula. Música: silêncio, depois piano baixo.
     c6_01: { tipo: "narracao", cenario: "sala-de-aula", transicao: "tempo", legenda: "Depois da aula — Cena 6", sprite: null, texto: "Depois da aula, a sala esvazia. A Mio é a última a sair. Ela para na porta, olha para mim, olha para o Ren, e faz um sinal com dois dedos, apontando para os próprios olhos e depois para mim: estou de olho. Do lado de fora, o Takeo fica parado no corredor, encostado na parede, de braços cruzados com o gesso, sem ir embora.", proxima: "c6_02" },
-    c6_02: { tipo: "narracao", texto: "A porta fecha. Agora são só os dois. A sala vazia, com as carteiras tortas, o quadro cheio de soneto, o sol da tarde entrando de lado pela janela, laranja, cheio de pó dançando.", proxima: "c6_03" },
+    c6_02: { tipo: "narracao", texto: "A porta fecha. Agora somos só nós dois. A sala vazia, com as carteiras tortas, o quadro cheio de soneto, o sol da tarde entrando de lado pela janela, laranja, cheio de pó dançando.", proxima: "c6_03" },
     c6_03: { sprite: "ren", tipo: "narracao", texto: "O Ren pega o apagador sem falar nada. Vai até o quadro. Começa a apagar o soneto. Devagar, de cima para baixo, em linhas retas, como faz tudo.", proxima: "c6_04" },
     c6_04: { tipo: "narracao", texto: "Pego o saco de lixo e começo a recolher papel das carteiras. Não falo nada também. Por cinco minutos, nós dois trabalhamos em silêncio. Só o barulho do apagador e do papel.", proxima: "c6_05" },
     c6_05: { quem: "ren", texto: "Suco de uva.", proxima: "c6_06" },
@@ -412,7 +412,7 @@ Roteiro.registrar("capitulo39", {
     rk_c1: { tipo: "narracao", texto: "Abro o zíper do casaco da Mio e mostro a camisa roxa. Da gola até a barra. O Kaito olha. Fica sério. Depois a boca dele treme. Depois ele começa a rir, pelo nariz, sem conseguir parar.", proxima: "rk_c2" },
     rk_c2: { quem: "kaito", texto: "Desculpa. Desculpa. É que parece um polvo explodiu em você.", proxima: "rk_c3" },
     rk_c3: { quem: "eu", texto: "Um polvo de uva.", proxima: "rk_c4" },
-    rk_c4: { tipo: "narracao", texto: "Os dois riem. O tio, da cozinha, grita para eles pararem de rir no meio do expediente. Eles não param.", proxima: "r_fim" },
+    rk_c4: { tipo: "narracao", texto: "Nós dois rimos. O tio, da cozinha, grita para a gente parar de rir no meio do expediente. A gente não para.", proxima: "r_fim" },
 
     // ---------- Rota Takeo ----------
     rt_01: { tipo: "narracao", cenario: "casa-takeo-noite", transicao: "tempo", legenda: "Segunda, 18h", sprite: "takeo:machucado", texto: "Pela rua da padaria, que tem luz. Levo o Takeo até o portão verde descascado. Ele não fala quase nada o caminho inteiro. Mas, na frente do portão, ele para.", proxima: "rt_02" },
@@ -499,7 +499,7 @@ Roteiro.registrar("capitulo39", {
     rv_a2: { tipo: "narracao", texto: "O Victor para de fazer carinho no Caramelo. Olha para mim. O sorriso torto não vem.", proxima: "rv_a3" },
     rv_a3: { quem: "victor", texto: "...Eu estou sendo. Agora. Mas eu sou melhor que ela nisso. Eu não jogo suco em ninguém. Eu só conserto bicicleta.", proxima: "r_fim" },
     rv_b1: { tipo: "narracao", texto: "Sento no chão da garagem, do lado dele, encostada na moto desmontada. Faço carinho no Caramelo também. As nossas mãos se encontram na cabeça do cachorro. Nenhum dos dois tira.", proxima: "rv_b2" },
-    rv_b2: { tipo: "narracao", texto: "Eles ficam assim, no chão sujo de graxa, com o cachorro dormindo entre os dois, o rádio da garagem tocando baixinho, e o Victor sem falar nada por quase meia hora. Um recorde absoluto.", proxima: "r_fim" },
+    rv_b2: { tipo: "narracao", texto: "A gente fica assim, no chão sujo de graxa, com o cachorro dormindo entre nós dois, o rádio da garagem tocando baixinho, e o Victor sem falar nada por quase meia hora. Um recorde absoluto.", proxima: "r_fim" },
     rv_c1: { quem: "eu", texto: "Amanhã eu vou falar com ela. Não pra brigar. Só pra falar.", proxima: "rv_c2" },
     rv_c2: { quem: "victor", texto: "Com a Serena? Depois do suco?", proxima: "rv_c3" },
     rv_c3: { quem: "eu", texto: "Ela foi a primeira dele. Isso merece pelo menos uma conversa.", proxima: "rv_c4" },

@@ -220,7 +220,7 @@ Roteiro.registrar("capitulo13", {
     c4_4a_1: { tipo: "narracao", texto: "O Takeo sorri. Aquele sorriso inteiro, de janela aberta. E não fala nada. Não precisa.", proxima: "c4_23" },
     c4_4b_1: { tipo: "narracao", texto: "Coloco a mão em cima da dele. A mão do Takeo está quente e tem um calo na ponta do dedo, de tanto segurar lápis.", proxima: "c4_4b_2" },
     c4_4b_2: { tipo: "narracao", texto: "Ele vira a mão. Devagar. E segura a minha de volta. Igual na olaria. Igual na foto do cobertor de patinhos.", proxima: "c4_4b_3" },
-    c4_4b_3: { tipo: "narracao", texto: "Da cozinha, a voz da Reina: “Takeo! Onde fica o prato bonito?”. Eles soltam ao mesmo tempo.", proxima: "c4_23" },
+    c4_4b_3: { tipo: "narracao", texto: "Da cozinha, a voz da Reina: “Takeo! Onde fica o prato bonito?”. A gente solta ao mesmo tempo.", proxima: "c4_23" },
     c4_4c_1: { tipo: "narracao", texto: "O Takeo concorda com a cabeça. Sem pressa. Sem tristeza.", proxima: "c4_4c_2" },
     c4_4c_2: { quem: "takeo", texto: "Tudo bem. Eu espero você entender. Eu sou bom em esperar. Eu esperei você voltar por dez anos.", proxima: "c4_4c_3" },
     c4_4c_3: { tipo: "pensamento", texto: "Dez anos. Ele não sabe, mas na outra vida eu também esperei. Do jeito errado. Num lugar onde ele não estava mais.", proxima: "c4_23" },
@@ -381,7 +381,7 @@ Roteiro.registrar("capitulo13", {
     t_6b_2: { tipo: "narracao", texto: "O Takeo vê onde eu guardei. E não fala nada. Mas fica com aquela cara de novo. A de quando alguém coloca uma coisa no lugar certo.", proxima: "t_27" },
     t_6c_1: { quem: "takeo", texto: "Eu sabia! Eu sabia que parecia cachorro!", proxima: "t_6c_2" },
     t_6c_2: { quem: "eu", texto: "É um cachorro-raposa. É melhor que uma raposa normal.", proxima: "t_6c_3" },
-    t_6c_3: { tipo: "narracao", texto: "Os dois riem embaixo do poste. O riso dele é igual ao da foto. Com a boca cheia de bolinho, aos seis anos.", proxima: "t_27" },
+    t_6c_3: { tipo: "narracao", texto: "Nós dois rimos embaixo do poste. O riso dele é igual ao da foto. Com a boca cheia de bolinho, aos seis anos.", proxima: "t_27" },
 
     // (todas as opções continuam aqui)
     t_27: { tipo: "narracao", sprite: "reina", texto: "A Reina volta. Rápido. O rosto já arrumado de novo, o sorriso de capa de revista no lugar. Mas os olhos estão um pouco vermelhos.", proxima: "t_28" },

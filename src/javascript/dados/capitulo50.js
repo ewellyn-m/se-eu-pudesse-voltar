@@ -220,7 +220,7 @@ Roteiro.registrar("capitulo50", {
     c4_2c_1: { tipo: "narracao", texto: "Pego o controle e ligo a TV. Um programa de culinária qualquer. Abaixo o volume. Não falo nada. Ele também não. Nós dois ficamos olhando uma mulher na TV fazendo bolo, e, depois de cinco minutos, eu vejo os ombros dele descerem, um centímetro de cada vez.", proxima: "c4_30" },
 
     // (todas as opções continuam aqui)
-    c4_30: { tipo: "narracao", transicao: "tempo", legenda: "407, 21h", texto: "O jantar é arroz, feijão, ovo frito e a sopa de ontem esquentada. A mãe coloca o prato do Ren em cima da mesinha da sala, para ele não precisar levantar do sofá. O Ren come devagar, do lado da boca que não está cortado. Ele come tudo. Ele come o segundo prato também, sem pedir, porque a mãe coloca sem perguntar.", proxima: "c4_31" },
+    c4_30: { tipo: "narracao", transicao: "tempo", legenda: "407, 21h", texto: "O jantar é arroz, feijão, ovo frito e a sopa de ontem esquentada. A minha mãe coloca o prato do Ren em cima da mesinha da sala, para ele não precisar levantar do sofá. O Ren come devagar, do lado da boca que não está cortado. Ele come tudo. Ele come o segundo prato também, sem pedir, porque a minha mãe coloca sem perguntar.", proxima: "c4_31" },
     c4_31: { caminhos: [
       { flag: "Contou_Kaito_Ren", proxima: "c4_31k" }
     ], proxima: "c4_31m" },
@@ -241,7 +241,7 @@ Roteiro.registrar("capitulo50", {
     c4_31k13: { sprite: "mae", quem: "mae", texto: "“Evidências”? De madrugada? Na casa da Mio? ...E quem é o tal do “poste com capacete”? A dona Cida falou que tem até adesivo.", proxima: "c4_31k14" },
     c4_31k14: { tipo: "narracao", texto: "O Ren olha para o Kaito. O Kaito olha para o prato. Eu olho para o teto e peço para o teto cair.", proxima: "c4_31k15" },
     c4_31k15: { sprite: "kaito", quem: "kaito", texto: "...Sou eu, senhora.", proxima: "c4_31k16" },
-    c4_31k16: { tipo: "narracao", texto: "A mãe fica parada. Olha para o Kaito. Para o capacete vermelho pendurado na cadeira. E começa a rir. Ri tanto que precisa segurar na pia. Ri até chorar, com a mão no peito, dizendo “poste” entre uma risada e outra.", proxima: "c4_esc_j" },
+    c4_31k16: { tipo: "narracao", texto: "A minha mãe fica parada. Olha para o Kaito. Para o capacete vermelho pendurado na cadeira. E começa a rir. Ri tanto que precisa segurar na pia. Ri até chorar, com a mão no peito, dizendo “poste” entre uma risada e outra.", proxima: "c4_esc_j" },
 
     // ▶ ESCOLHA — A mãe e a live
     c4_esc_j: { escolhas: [
@@ -268,7 +268,7 @@ Roteiro.registrar("capitulo50", {
     c4_31m7: { sprite: null, tipo: "pensamento", texto: "Ele mentiu pela minha mãe. Por mim. Com a cara mais séria do mundo. E eu nem pedi.", proxima: "c4_32" },
 
     // (os dois jantares continuam aqui)
-    c4_32: { tipo: "narracao", sprite: null, texto: "Às dez, a mãe arruma o sofá com lençol, travesseiro e o cobertor bom, não o velho que o Ren trouxe. O Ren fica olhando o cobertor bom como quem olha uma coisa que não sabe se pode usar.", proxima: "c4_33" },
+    c4_32: { tipo: "narracao", sprite: null, texto: "Às dez, a minha mãe arruma o sofá com lençol, travesseiro e o cobertor bom, não o velho que o Ren trouxe. O Ren fica olhando o cobertor bom como quem olha uma coisa que não sabe se pode usar.", proxima: "c4_33" },
     c4_33: { caminhos: [
       { flag: "Contou_Kaito_Ren", proxima: "c4_33k" }
     ], proxima: "c4_34" },
@@ -280,7 +280,7 @@ Roteiro.registrar("capitulo50", {
     c4_33k6: { sprite: "ren", quem: "ren", texto: "Tem que gritar quando tem carta. Você grita com quatro de copas. Igual cantar sofrência sem voz.", proxima: "c4_33k7" },
     c4_33k7: { tipo: "narracao", texto: "Eu engasgo de rir. A minha mãe também. O Kaito olha para o Ren com a sobrancelha baixa. O Ren olha de volta, sem expressão. E os dois, ao mesmo tempo, sem querer, viram para mim.", proxima: "c4_33k8" },
     c4_33k8: { sprite: "mae", quem: "mae", texto: "Vocês dois parecem irmão brigando por controle remoto.", proxima: "c4_33k9" },
-    c4_33k9: { tipo: "narracao", texto: "“Não.” Os dois. Ao mesmo tempo. Na mesma voz. Depois se olham, com raiva de ter falado junto. A mãe recolhe as cartas, rindo, e manda todo mundo dormir.", proxima: "c4_33k10" },
+    c4_33k9: { tipo: "narracao", texto: "“Não.” Os dois. Ao mesmo tempo. Na mesma voz. Depois se olham, com raiva de ter falado junto. A minha mãe recolhe as cartas, rindo, e manda todo mundo dormir.", proxima: "c4_33k10" },
     c4_33k10: { quem: "mae", texto: "Eu tenho o sono leve. Muito leve. Eu ouço até pensamento. Boa noite, meninos.", proxima: "c4_34" },
     c4_34: { sprite: "mae", quem: "mae", texto: "E você, filha. Cama. Amanhã a gente conversa. Sobre tudo.", proxima: "c4_35" },
     c4_35: { tipo: "narracao", texto: "“Sobre tudo.” A minha mãe fala olhando para mim, e depois para o Ren no sofá. Eu sei o que “tudo” quer dizer. A minha mãe vai querer saber quem fez aquilo no rosto dele. E eu vou ter que decidir quanto contar.", proxima: "c5_01" },
@@ -338,7 +338,7 @@ Roteiro.registrar("capitulo50", {
     c6_15: { quem: "eu", texto: "...É o Ren. O Ren ronca.", proxima: "c6_16" },
     c6_16: { quem: "kaito", texto: "(de dentro do lençol) O Ren ronca igual trator.", proxima: "c6_17" },
     c6_17: { tipo: "narracao", texto: "Tapo a boca com as duas mãos. Não adianta. A risada sai pelo nariz, pelos olhos, pelo corpo inteiro. Escorrego pelo tanque até sentar no chão frio, chorando de rir sem som. Ele tira o lençol da cabeça, com o cabelo todo em pé, olha para mim no chão, e começa a rir também. Pela primeira vez, eu vejo o Kaito rir com a boca aberta.", proxima: "c6_18" },
-    c6_18: { tipo: "narracao", texto: "O Ren ronca de novo. Os dois riem mais. E aí, do quarto da mãe, a voz. Calma. Muito calma.", proxima: "c6_19" },
+    c6_18: { tipo: "narracao", texto: "O Ren ronca de novo. Nós dois rimos mais. E aí, do quarto da minha mãe, a voz. Calma. Muito calma.", proxima: "c6_19" },
     c6_19: { quem: "mae", texto: "Eu ouço até pensamento.", proxima: "c6_20" },
     c6_20: { tipo: "narracao", texto: "Silêncio absoluto. Nós dois congelamos. Eu no chão. Ele de pé, com o lençol na mão. A gente se olha. Ele pendura o lençol de volta no varal, torto, com muito cuidado, como quem desarma uma bomba.", proxima: "c6_21" },
     c6_21: { quem: "eu", texto: "(sussurrando) Boa noite, poste.", proxima: "c6_22" },

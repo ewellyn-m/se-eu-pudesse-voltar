@@ -408,7 +408,7 @@ Roteiro.registrar("capitulo31", {
     rt_b2: { quem: "takeo", sprite: "takeo:machucado", texto: "Posso?", proxima: "rt_b3" },
     rt_b3: { tipo: "pensamento", texto: "Ontem um cara pegou meu cabelo sem perguntar. Hoje o Takeo pergunta.", proxima: "rt_b4" },
     rt_b4: { quem: "eu", texto: "Pode.", proxima: "rt_b5" },
-    rt_b5: { tipo: "narracao", texto: "Os dois ficam ali. O balanço parado. Um caqui cai no telhado do vizinho. A avó espiando pela janela da cozinha e fingindo que está lavando louça.", proxima: "r_fim" },
+    rt_b5: { tipo: "narracao", texto: "Nós dois ficamos ali. O balanço parado. Um caqui cai no telhado do vizinho. A avó espiando pela janela da cozinha e fingindo que está lavando louça.", proxima: "r_fim" },
     rt_c1: { quem: "takeo", sprite: "takeo:machucado", texto: "Você vai me levar em casa? Eu sou mais alto que você.", proxima: "rt_c2" },
     rt_c2: { quem: "eu", texto: "Você é mais alto. Eu sou mais eficiente.", proxima: "rt_c3" },
     rt_c3: { quem: "takeo", sprite: "takeo:machucado", texto: "Isso vai ser muito ruim pra minha reputação na gangue.", proxima: "rt_c4" },

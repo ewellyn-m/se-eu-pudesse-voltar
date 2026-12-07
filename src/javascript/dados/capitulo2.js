@@ -126,7 +126,7 @@ Roteiro.registrar("capitulo2", {
     c2_t_ryuji2: { quem: "eu", texto: "Ele não vai te matar. Ele pareceu bem feliz, na verdade.", proxima: "c2_t_ryuji3" },
     c2_t_ryuji3: { quem: "takeo", texto: "...Isso é o que me assusta.", proxima: "c2_13" },
 
-    c2_13: { tipo: "narracao", texto: "Eles passam pela padaria. O cheiro de pão quente se mistura com o barulho dos ônibus. Por alguns segundos, parece só uma manhã comum.", proxima: "c2_14" },
+    c2_13: { tipo: "narracao", texto: "A gente passa pela padaria. O cheiro de pão quente se mistura com o barulho dos ônibus. Por alguns segundos, parece só uma manhã comum.", proxima: "c2_14" },
     c2_14: { quem: "eu", texto: "Takeo. Ontem, aquele garoto gritou que você “sabe o que fez”.", proxima: "c2_15" },
     c2_15: { tipo: "narracao", texto: "O Takeo tropeça no próprio pé. De verdade, dessa vez.", proxima: "c2_16" },
     c2_16: { quem: "takeo", texto: "Ah. Aquilo. Eles falam um monte de coisa.", proxima: "c2_17" },
@@ -631,7 +631,7 @@ Roteiro.registrar("capitulo2", {
     c8_9a_5: { quem: "eu", texto: "Eu tenho tempo.", proxima: "c8_9a_6" },
     c8_9a_6: { tipo: "pensamento", texto: "Dessa vez, eu tenho.", proxima: "c8_23" },
 
-    c8_9b_1: { tipo: "narracao", texto: "O balanço dele para. Os dois ficam muito perto, só a corrente entre eles.", proxima: "c8_9b_2" },
+    c8_9b_1: { tipo: "narracao", texto: "O balanço dele para. Nós dois ficamos muito perto, só a corrente entre a gente.", proxima: "c8_9b_2" },
     c8_9b_2: { quem: "takeo", texto: "A gente?", proxima: "c8_9b_3" },
     c8_9b_3: { quem: "eu", texto: "O Kaito, o Blake, o Ryuji, a Mio, a Hana. Eu.", proxima: "c8_9b_4" },
     c8_9b_4: { quem: "takeo", texto: "Você falou você por último.", proxima: "c8_9b_5" },

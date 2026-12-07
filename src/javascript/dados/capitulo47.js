@@ -60,7 +60,7 @@ Roteiro.registrar("capitulo47", {
     c1_t03: { tipo: "narracao", texto: "E, do outro lado da rua, parado na moto desligada, sem buzinar, o Kaito. Com o capacete vermelho no braço. Ele não atravessa. Ele só levanta a mão, um aceno pequeno, e faz que sim para o Takeo.", proxima: "c1_t04" },
     c1_t04: { quem: "takeo", sprite: "takeo:escolar", texto: "...Ele veio mesmo assim. Ele sabia que você ia comigo. Ele veio só pra dar bom dia?", proxima: "c1_t05" },
     c1_t05: { quem: "eu", texto: "Parece que sim.", proxima: "c1_t06" },
-    c1_t06: { tipo: "narracao", sprite: null, texto: "Eles vão a pé. O Takeo conta da avó, do gato do vizinho, do bolo afundado que deu sorte. E, a uma quadra de distância, devagar, em primeira, a moto vai atrás. Não para perto. Não chama. Só vai. Até a frente da escola. Depois estaciona e o Kaito entra sozinho, sem esperar.", proxima: "c1_t07" },
+    c1_t06: { tipo: "narracao", sprite: null, texto: "A gente vai a pé. O Takeo conta da avó, do gato do vizinho, do bolo afundado que deu sorte. E, a uma quadra de distância, devagar, em primeira, a moto vai atrás. Não para perto. Não chama. Só vai. Até a frente da escola. Depois estaciona e o Kaito entra sozinho, sem esperar.", proxima: "c1_t07" },
     c1_t07: { tipo: "pensamento", texto: "Ele não pediu nada. Ele não reclamou. Ele só garantiu que eu cheguei.", proxima: "c1_20" },
 
     // ----- O Kaito vem buscar -----
@@ -163,7 +163,7 @@ Roteiro.registrar("capitulo47", {
     c3_g2: { tipo: "narracao", sprite: "kaito", texto: "O Kaito não para de correr. Não olha para a arquibancada. Ele só levanta a mão, de costas, com o polegar para cima. Os três caem sentados de tanto rir. Na segunda volta, ele passa de novo. Polegar para cima de novo.", proxima: "c3_g3" },
     c3_g3: { tipo: "narracao", sprite: "ryuji", texto: "E o Ryuji, duas posições atrás, correndo com o curativo de dinossauro no nariz, ouve alguém gritar “O PATO!” e para no meio da pista para fazer uma reverência. O professor apita. Ele faz outra.", proxima: "c3_02" },
     c3_02: { tipo: "narracao", texto: "Corro devagar, de propósito, no meio da turma, nem na frente nem atrás. O Kaito me alcança na terceira volta. Não passa. Corre do lado.", proxima: "c3_03" },
-    c3_03: { tipo: "narracao", sprite: "kaito", texto: "Na quinta volta, eles passam pelo Ren, que está correndo sozinho, do lado de dentro da pista, sem pressa. O Kaito olha para ele. Para a bochecha. Para a boca.", proxima: "c3_04" },
+    c3_03: { tipo: "narracao", sprite: "kaito", texto: "Na quinta volta, a gente passa pelo Ren, que está correndo sozinho, do lado de dentro da pista, sem pressa. O Kaito olha para ele. Para a bochecha. Para a boca.", proxima: "c3_04" },
     c3_04: { tipo: "narracao", texto: "Na sexta volta, o Kaito fala, baixo, sem parar de correr.", proxima: "c3_05" },
     c3_05: { quem: "kaito", texto: "O Ren está com a cara machucada.", proxima: "c3_06" },
     c3_06: { quem: "eu", texto: "Estou vendo.", proxima: "c3_07" },
@@ -194,7 +194,7 @@ Roteiro.registrar("capitulo47", {
     c3_14: { tipo: "narracao", sprite: "ren", texto: "Na décima quinta volta, passo do lado do Ren. Ele está correndo devagar. Ele não olha para mim. Mas fala, quando eu passo, sem mudar o ritmo.", proxima: "c3_15" },
     c3_15: { quem: "ren", texto: "Obrigado.", proxima: "c3_16" },
     c3_16: { tipo: "pensamento", texto: "Ele ouviu. De onde ele estava, ele ouviu. Ou ele só leu a cara do Kaito. Com o Ren, nunca dá pra saber.", proxima: "c3_17" },
-    c3_17: {  tipo: "narracao", sprite: "blake", texto: "Na última volta, o Blake passa os dois, sem esforço nenhum, de braço enfaixado, com a cara tranquila. O Ryuji vem atrás, vermelho, ofegante, gritando que está com câimbra na alma. O Victor está andando, não correndo, com o pirulito na boca, cumprimentando todo mundo como se fosse uma parada.", proxima: "c3_18" },
+    c3_17: {  tipo: "narracao", sprite: "blake", texto: "Na última volta, o Blake passa a gente, sem esforço nenhum, de braço enfaixado, com a cara tranquila. O Ryuji vem atrás, vermelho, ofegante, gritando que está com câimbra na alma. O Victor está andando, não correndo, com o pirulito na boca, cumprimentando todo mundo como se fosse uma parada.", proxima: "c3_18" },
     c3_18: { quem: "ryuji", sprite: "ryuji", texto: "Professor! Eu acho que eu morri na volta doze! Eu estou correndo como fantasma! Conta como presença?!", proxima: "c3_19" },
     c3_19: { quem: "desconhecido", rotulo: "Professor de educação física", sprite: null, texto: "Conta. Fantasma também corre. Mais três voltas.", proxima: "c3_20" },
     c3_20: { tipo: "narracao", texto: "Termino as vinte voltas sem nenhum tropeço, sem nenhuma grade torta, sem nada. Quando paro, apoio as mãos nos joelhos para respirar. E percebo. Hoje eu não quebrei nada. Nada. Desde que acordei.", proxima: "c3_21" },

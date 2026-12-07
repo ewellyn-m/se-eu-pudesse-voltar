@@ -417,7 +417,7 @@ Roteiro.registrar("capitulo5", {
 
     /* =================== CENA 6 — DEPOIS DA CHUVA =================== */
     // Cenário: beira do rio, pôr do sol (usa "saida-colegio"). Música: tema romântico, violão e piano.
-    c6_01: { tipo: "narracao", cenario: "beira-rio", transicao: "tempo", legenda: "Cena 6 — Depois da chuva", sprite: null, texto: "Quando eles saem do pronto-socorro, já é quase noite. O céu está pintado de laranja. As poças da rua refletem as nuvens.", proxima: "c6_02" },
+    c6_01: { tipo: "narracao", cenario: "beira-rio", transicao: "tempo", legenda: "Cena 6 — Depois da chuva", sprite: null, texto: "Quando a gente sai do pronto-socorro, já é quase noite. O céu está pintado de laranja. As poças da rua refletem as nuvens.", proxima: "c6_02" },
     c6_02: { tipo: "narracao", texto: "A minha mãe ainda está lá dentro, conversando com a polícia sobre um homem loiro de casaco preto e um carro sem placa. Ela mandou eu ir para casa e prometeu chegar logo.", proxima: "c6_03" },
     c6_03: { quem: "mio", sprite: "mio", texto: "Ninguém sozinho. Regra do líder. Então... quem leva a SN?", proxima: "c6_04" },
     c6_04: { tipo: "narracao", sprite: null, texto: "A Mio já está sorrindo, como quem sabe exatamente o que está fazendo. A Hana esconde o rosto atrás do caderno. E os quatro garotos se olham, cada um sujo de barro e machucado de um jeito diferente.", proxima: "c6_05" },
@@ -450,7 +450,7 @@ Roteiro.registrar("capitulo5", {
     f_t_a3: { quem: "eu", texto: "Isso foi a coisa mais brega que eu já ouvi.", proxima: "f_t_a4" },
     f_t_a4: { quem: "takeo", texto: "Eu sei. Eu ensaiei.", proxima: "ep_01" },
     f_t_b1: { tipo: "narracao", texto: "Seguro a mão dele. Ele vira a mão para os dedos se encaixarem, igual na biblioteca. Igual parece que sempre deviam ter encaixado.", proxima: "f_t_b2" },
-    f_t_b2: { tipo: "narracao", texto: "Eles ficam ali até as luzes da ponte acenderem uma por uma. Ninguém diz nada. Não precisa.", proxima: "ep_01" },
+    f_t_b2: { tipo: "narracao", texto: "A gente fica ali até as luzes da ponte acenderem uma por uma. Ninguém diz nada. Não precisa.", proxima: "ep_01" },
 
     /* ---------- Casa — Kaito ---------- */
     f_k_01: { tipo: "narracao", sprite: "kaito", texto: "O Kaito anda do meu lado com as mãos no bolso, chutando poças de propósito. Ele está mais quieto do que eu jamais vi.", proxima: "f_k_02" },

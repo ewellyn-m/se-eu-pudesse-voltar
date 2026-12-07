@@ -71,7 +71,7 @@ Roteiro.registrar("capitulo12", {
     ]},
     c1_1a_1: { tipo: "narracao", texto: "Eu passo. Falo só com o canto da boca. O Kaito não responde. Não muda de posição. Mas, quando eu já estou na porta da sala, olho para trás e vejo. A orelha dele está vermelha.", proxima: "c1_15" },
     c1_1b_1: { tipo: "narracao", texto: "Paro do lado dele. Encosto no parapeito. Nós dois ficamos olhando para o pátio lá embaixo. Ninguém fala nada.", proxima: "c1_1b_2" },
-    c1_1b_2: { tipo: "narracao", texto: "As pessoas passam pelo corredor. Olham para os dois. Ninguém faz barulho de peixe. Ninguém tapa o nariz.", proxima: "c1_1b_3" },
+    c1_1b_2: { tipo: "narracao", texto: "As pessoas passam pelo corredor. Olham para nós dois. Ninguém faz barulho de peixe. Ninguém tapa o nariz.", proxima: "c1_1b_3" },
     c1_1b_3: { quem: "kaito", texto: "...Você vai se atrasar.", proxima: "c1_1b_4" },
     c1_1b_4: { quem: "eu", texto: "Você também.", proxima: "c1_1b_5" },
     c1_1b_5: { quem: "kaito", texto: "Eu sou o líder. Eu posso me atrasar.", proxima: "c1_1b_6" },

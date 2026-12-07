@@ -297,7 +297,7 @@ Roteiro.registrar("capitulo32", {
     rt_03: { quem: "takeo", sprite: "takeo:machucado", texto: "A Reina segurou a minha tigela a tarde inteira. Ela não falou nada. Só segurou. Eu não sei o que fazer com isso.", proxima: "rt_04" },
     rt_04: { quem: "eu", texto: "Agradece. E come.", proxima: "rt_05" },
     rt_05: { quem: "takeo", sprite: "takeo:machucado", texto: "Eu agradeci. E comi. Ela disse “de nada” como se estivesse brigando comigo.", proxima: "rt_06" },
-    rt_06: { tipo: "narracao", cenario: "casa-takeo-noite", texto: "Eles chegam no portão da casa dele. O caquizeiro aparecendo por cima do muro. O balanço de corda balançando sozinho com o vento.", proxima: "rt_07" },
+    rt_06: { tipo: "narracao", cenario: "casa-takeo-noite", texto: "A gente chega no portão da casa dele. O caquizeiro aparecendo por cima do muro. O balanço de corda balançando sozinho com o vento.", proxima: "rt_07" },
     rt_07: { tipo: "pensamento", texto: "Na outra vida, eu nunca vim até esse portão. Não deu tempo.", proxima: "rt_08" },
     rt_08: { tipo: "pensamento", texto: "Agora eu conheço o caquizeiro. O balanço.", proxima: "rt_09" },
     rt_09: { quem: "takeo", sprite: "takeo:machucado", texto: "Ei. De novo essa cara. A da sexta.", proxima: "rt_esc" },

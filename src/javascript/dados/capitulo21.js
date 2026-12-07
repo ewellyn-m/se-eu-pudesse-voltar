@@ -110,12 +110,12 @@ Roteiro.registrar("capitulo21", {
     c2_20: { tipo: "narracao", texto: "O Blake fala só isso. Olhando para a tela. Com a voz de quem acabou de ver alguém levantar um carro.", proxima: "c2_21" },
     c2_21: { quem: "kaito", sprite: "kaito", texto: "A gente vem aqui todo sábado de manhã. Desde os doze anos. Hoje a livraria dele fechou pra dedetização, então a gente veio cedo. E você está na nossa lan. Na máquina doze. Que é a do melhor mouse.", proxima: "c2_22" },
     c2_22: { quem: "eu", texto: "Eu cheguei primeiro.", proxima: "c2_23" },
-    c2_23: { tipo: "narracao", texto: "O Kaito puxa a cadeira da onze. Senta. O Blake puxa a da dez. Senta. Os três de frente para três telas.", proxima: "c2_24" },
+    c2_23: { tipo: "narracao", texto: "O Kaito puxa a cadeira da onze. Senta. O Blake puxa a da dez. Senta. Nós três de frente para três telas.", proxima: "c2_24" },
     c2_24: { quem: "kaito", texto: "Joga com a gente.", proxima: "c3_01" },
 
     /* =================== CENA 3 — TRÊS NA MESMA LANE =================== */
     // Cenário: lan house. Música: eletrônica, ritmo de partida.
-    c3_01: { roupa: "fora", tipo: "narracao", transicao: "tempo", legenda: "Cena 3 — Três no mesmo time", texto: "Eles entram na fila juntos. Os três mais dois desconhecidos. O Kaito escolhe o Golem de Pedra, um tanque enorme. O Blake escolhe o Monge da Névoa, um suporte que cura. Ninguém precisa perguntar por quê. Faz sentido demais.", proxima: "c3_02" },
+    c3_01: { roupa: "fora", tipo: "narracao", transicao: "tempo", legenda: "Cena 3 — Três no mesmo time", texto: "A gente entra na fila junto. Nós três mais dois desconhecidos. O Kaito escolhe o Golem de Pedra, um tanque enorme. O Blake escolhe o Monge da Névoa, um suporte que cura. Ninguém precisa perguntar por quê. Faz sentido demais.", proxima: "c3_02" },
     c3_02: { quem: "kaito", sprite: "kaito", texto: "Eu vou na frente. Vocês ficam atrás de mim. Eu protejo.", proxima: "c3_03" },
     c3_03: { tipo: "pensamento", texto: "Até no jogo.", proxima: "c3_04" },
     c3_04: { tipo: "narracao", texto: "No minuto quatro, o Kaito entra sozinho no meio de três inimigos. Ele aguenta. Muito. Mas aguenta sozinho. E cai.", proxima: "c3_05" },
@@ -147,13 +147,13 @@ Roteiro.registrar("capitulo21", {
     c3_2b_5: { quem: "kaito", sprite: "kaito", texto: "Você está do lado dela agora?", proxima: "c3_2b_6" },
     c3_2b_6: { quem: "blake", sprite: "blake", texto: "Eu estou do lado de quem ganha.", proxima: "c3_11" },
     c3_2c_1: { tipo: "narracao", texto: "O Blake não responde. Mas o brilho verde aparece em volta do Golem antes de eu terminar a frase. Entro pelo lado. O Kaito, curado, vira na hora certa. Nós três juntos. Quatro inimigos no chão.", proxima: "c3_2c_2" },
-    c3_2c_2: { tipo: "narracao", texto: "Na máquina treze, o garoto de doze anos grita. Os três se olham. Ninguém fala nada. O Blake digita a primeira coisa no chat da partida inteira.", proxima: "c3_2c_3" },
+    c3_2c_2: { tipo: "narracao", texto: "Na máquina treze, o garoto de doze anos grita. Nós três nos olhamos. Ninguém fala nada. O Blake digita a primeira coisa no chat da partida inteira.", proxima: "c3_2c_3" },
     c3_2c_3: { quem: "mensagem", rotulo: "Chat — Monge da Névoa", texto: "gg", proxima: "c3_2c_4" },
     c3_2c_4: { quem: "kaito", sprite: "kaito", texto: "Ainda não acabou a partida.", proxima: "c3_2c_5" },
     c3_2c_5: { quem: "blake", sprite: "blake", texto: "Acabou.", proxima: "c3_11" },
 
     // (todas as opções continuam aqui)
-    c3_11: { tipo: "narracao", sprite: null, texto: "Eles ganham. Depois ganham de novo. Na terceira partida, a lan inteira está assistindo. O dono trouxe uma cadeira de plástico pra ele mesmo e sentou atrás deles.", proxima: "c3_12" },
+    c3_11: { tipo: "narracao", sprite: null, texto: "A gente ganha. Depois ganha de novo. Na terceira partida, a lan inteira está assistindo. O dono trouxe uma cadeira de plástico pra ele mesmo e sentou atrás da gente.", proxima: "c3_12" },
     c3_12: { tipo: "narracao", sprite: "kaito", texto: "Entre uma partida e outra, enquanto o Blake vai buscar refrigerante, o Kaito se inclina um pouco para o lado. Fala baixo. Só pra mim.", proxima: "c3_13" },
     c3_13: { quem: "kaito", texto: "Você quebra barra de ferro e ainda joga assim? Tem alguma coisa que você não faz?", proxima: "c3_14" },
     c3_14: { quem: "eu", texto: "Eu não sei do que você está falando. Que barra?", proxima: "c3_15" },
@@ -208,7 +208,7 @@ Roteiro.registrar("capitulo21", {
 
     /* =================== CENA 5 — A VIRADA =================== */
     // Cenário: lan house, começo da tarde. Música: épica, crescendo.
-    c5_01: { roupa: "fora", tipo: "narracao", transicao: "tempo", legenda: "Cena 5 — A virada", texto: "Duas e meia. A última partida do dia, juntos. Eles caem contra um time de cinco amigos de outra lan, que jogam juntos há meses. Em vinte minutos, eles estão perdendo feio. Três torres a menos. Os dois desconhecidos do time já desistiram.", proxima: "c5_02" },
+    c5_01: { roupa: "fora", tipo: "narracao", transicao: "tempo", legenda: "Cena 5 — A virada", texto: "Duas e meia. A última partida do dia, juntos. A gente cai contra um time de cinco amigos de outra lan, que jogam juntos há meses. Em vinte minutos, a gente está perdendo feio. Três torres a menos. Os dois desconhecidos do time já desistiram.", proxima: "c5_02" },
     c5_02: { quem: "mensagem", rotulo: "Chat — Aliado", texto: "ff 20. acabou. vamos render", proxima: "c5_02a" },
     c5_02a: { quem: "mensagem", rotulo: "Chat — SN", texto: "se você der ff eu descubro onde você mora", proxima: "c5_02b" },
     c5_02b: { quem: "mensagem", rotulo: "Chat — Aliado", texto: "???? calma moça", proxima: "c5_02c" },

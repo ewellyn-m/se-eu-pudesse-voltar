@@ -112,7 +112,7 @@ Roteiro.registrar("capitulo33", {
     c2_1a_1: { tipo: "narracao", texto: "O Blake para com a proveta no ar e fica olhando para mim por cima dos óculos de proteção.", proxima: "c2_1a_2" },
     c2_1a_2: { quem: "blake", texto: "A nuvem da livraria. Eu vou colocar uma plaquinha do lado, explicando.", proxima: "c2_1a_3" },
     c2_1a_3: { quem: "eu", texto: "“Vulcão de bicarbonato, sexta-feira, autores desconhecidos de sete anos.”", proxima: "c2_1a_4" },
-    c2_1a_4: { tipo: "narracao", texto: "Ele ri pelo nariz, baixo, e quase derruba o bicarbonato. A professora olha feio para a bancada do canto, e os dois fingem que estavam muito concentrados na ciência.", proxima: "c2_14" },
+    c2_1a_4: { tipo: "narracao", texto: "Ele ri pelo nariz, baixo, e quase derruba o bicarbonato. A professora olha feio para a bancada do canto, e nós dois fingimos que estávamos muito concentrados na ciência.", proxima: "c2_14" },
     c2_1b_1: { tipo: "narracao", texto: "Pego o tubo da mão dele e misturo tudo de uma vez, com um movimento só, rápido e certo. O líquido sobe, borbulha e para bem na borda, sem derramar uma gota.", proxima: "c2_1b_2" },
     c2_1b_2: { quem: "blake", texto: "...Você fez isso como se já tivesse feito mil vezes.", proxima: "c2_1b_3" },
     c2_1b_3: { tipo: "pensamento", texto: "Eu já fiz isso muitas vezes, numa vida que ainda não aconteceu. Não dá pra falar isso pra ninguém.", proxima: "c2_1b_4" },
@@ -195,7 +195,7 @@ Roteiro.registrar("capitulo33", {
     c3_2c_1: { tipo: "narracao", texto: "Parto o sanduíche no meio, com cuidado para a cenoura não cair, e devolvo uma metade para ele.", proxima: "c3_2c_2" },
     c3_2c_2: { quem: "blake", texto: "Eu tenho mais dois.", proxima: "c3_2c_3" },
     c3_2c_3: { quem: "eu", texto: "Agora você tem dois e meio. Matemática.", proxima: "c3_2c_4" },
-    c3_2c_4: { tipo: "narracao", texto: "Ele pega a metade e come em duas mordidas. Os dois ficam ali comendo frango no banco de concreto, sem falar nada, e é um silêncio bom, desses que não precisam ser preenchidos.", proxima: "c3_22" },
+    c3_2c_4: { tipo: "narracao", texto: "Ele pega a metade e come em duas mordidas. Nós dois ficamos ali comendo frango no banco de concreto, sem falar nada, e é um silêncio bom, desses que não precisam ser preenchidos.", proxima: "c3_22" },
 
     // (todas as opções continuam aqui)
     c3_22: { tipo: "narracao", sprite: null, texto: "O sinal toca. O Blake guarda a lancheira, o caderno e as duas bananas que sobraram, e levanta.", proxima: "c3_23" },
@@ -337,7 +337,7 @@ Roteiro.registrar("capitulo33", {
       { texto: "C. “Me empresta até sexta. Eu devolvo com uma página marcada. A minha favorita.”", proxima: "rt_c1", pontos: { takeo: 2 }, flags: ["Emprestou_quadrinho"] }
     ]},
     rt_a1: { tipo: "narracao", texto: "Puxo a cadeira para perto da dele, ombro com ombro, e nós dois lemos a mesma página. Ele vira quando eu termino, eu percebo que ele espera, e passo a esperar ele também.", proxima: "rt_a2" },
-    rt_a2: { tipo: "narracao", texto: "Na página trinta e dois, tem uma explosão de página inteira, e os dois riem ao mesmo tempo, e a bibliotecária manda os dois fazerem silêncio, e eles riem mais baixo.", proxima: "r_fim" },
+    rt_a2: { tipo: "narracao", texto: "Na página trinta e dois, tem uma explosão de página inteira, e nós dois rimos ao mesmo tempo, e a bibliotecária manda a gente fazer silêncio, e a gente ri mais baixo.", proxima: "r_fim" },
     rt_b1: { quem: "takeo", sprite: "takeo:machucado", texto: "Com as vozes? Aqui? Na biblioteca?", proxima: "rt_b2" },
     rt_b2: { quem: "eu", texto: "Baixinho.", proxima: "rt_b3" },
     rt_b3: { tipo: "narracao", texto: "Ele lê. Baixinho, com uma voz grossa para o vilão, uma voz fina para o robô e uma voz que parece muito a dele mesmo para o herói. Eu fico olhando para ele ler, e não para o livro.", proxima: "rt_b4" },
@@ -377,7 +377,7 @@ Roteiro.registrar("capitulo33", {
     // ---------- Rota Ryuji ----------
     rr_01: { tipo: "narracao", cenario: "saida-colegio", transicao: "tempo", legenda: "Segunda, 16h", sprite: "ryuji", texto: "Depois da aula, o Ryuji me espera no portão com dois capacetes e uma folha impressa na mão, que ele balança como se fosse uma bandeira.", proxima: "rr_02" },
     rr_02: { quem: "ryuji", texto: "Inscrição do curso de bombeiro. Saiu hoje. Eu preciso entregar até as cinco, do outro lado da cidade, e eu não quero ir sozinho, porque se eu for sozinho eu vou desistir na porta.", proxima: "rr_03" },
-    rr_03: { tipo: "narracao", texto: "Eles vão na Relâmpago. No caminho, ele conta a lista de documentos três vezes, em voz alta, por cima do barulho do motor, como quem reza.", proxima: "rr_04" },
+    rr_03: { tipo: "narracao", texto: "A gente vai na Relâmpago. No caminho, ele conta a lista de documentos três vezes, em voz alta, por cima do barulho do motor, como quem reza.", proxima: "rr_04" },
     rr_04: { tipo: "narracao", cenario: "patio-fundos", texto: "Na porta do quartel, ele para. Desliga a moto. Fica sentado com a folha na mão.", proxima: "rr_05" },
     rr_05: { quem: "ryuji", texto: "E se eu não passar? Todo mundo sabe que eu vou ser bombeiro. Se eu não passar, eu vou ser só o cara da moto amarela que falava que ia ser bombeiro.", proxima: "rr_esc" },
 
@@ -406,7 +406,7 @@ Roteiro.registrar("capitulo33", {
     ], proxima: "rv_sem" },
     rv_c12: { quem: "victor", texto: "Cliente número doze. Bicicleta da mãe, pneu furado faz dois anos. Primeiro serviço oficial, de graça, porque é regra. Eu vim antes da doca porque a doca começa às dez e a sua bicicleta merece luz do dia.", proxima: "rv_02" },
     rv_sem: { quem: "victor", texto: "Eu passei na frente do seu prédio e vi uma bicicleta com o pneu murcho no hall. Murcho faz anos, pela cara. Isso é um crime contra a mecânica. Eu vim resolver.", proxima: "rv_02" },
-    rv_02: { tipo: "narracao", texto: "Eles descem até o hall. O Victor senta no chão com a bicicleta de cabeça para baixo, tira o pneu em dois minutos e mergulha a câmara de ar num balde de água, procurando o furo pelas bolhas.", proxima: "rv_03" },
+    rv_02: { tipo: "narracao", texto: "A gente desce até o hall. O Victor senta no chão com a bicicleta de cabeça para baixo, tira o pneu em dois minutos e mergulha a câmara de ar num balde de água, procurando o furo pelas bolhas.", proxima: "rv_03" },
     rv_03: { quem: "victor", texto: "Achei. Olha. Um prego pequenininho. Dois anos sem ninguém achar um prego desse tamanho. A gente vive num mundo sem atenção.", proxima: "rv_04" },
     rv_04: { tipo: "narracao", texto: "Ele trabalha cantarolando, com as mãos pretas de graxa e a língua para fora, e de vez em quando me explica o que está fazendo, como um professor muito orgulhoso de uma matéria que ninguém pediu.", proxima: "rv_esc" },
 
@@ -458,7 +458,7 @@ Roteiro.registrar("capitulo33", {
     c5_10: { quem: "eu", texto: "Pra onde?", proxima: "c5_11" },
     c5_11: { tipo: "narracao", texto: "Ele não responde. Ele vira e começa a andar, devagar, sem olhar para trás, como quem tem certeza de que vai ser seguido.", proxima: "c5_12" },
     c5_12: { tipo: "pensamento", texto: "Eu odeio isso. Eu odeio que ele tenha certeza. E eu vou atrás mesmo assim, porque eu quero saber.", proxima: "c5_13" },
-    c5_13: { tipo: "narracao", cenario: "rua-noite", transicao: "tempo", sprite: null, texto: "Eles andam uns quinze minutos, sem falar, ele sempre uns passos na frente. Passam pela padaria fechada, pela praça, pela avenida, e entram numa rua sem saída, atrás do viaduto, onde os postes estão quebrados.", proxima: "c5_14" },
+    c5_13: { tipo: "narracao", cenario: "rua-noite", transicao: "tempo", sprite: null, texto: "A gente anda uns quinze minutos, sem falar, ele sempre uns passos na frente. Passamos pela padaria fechada, pela praça, pela avenida, e entramos numa rua sem saída, atrás do viaduto, onde os postes estão quebrados.", proxima: "c5_14" },
     c5_14: { tipo: "narracao", cenario: "predio-abandonado", texto: "No fim da rua, tem um prédio que nunca terminaram. Um esqueleto de concreto de oito andares, sem janela, sem parede em metade dos andares, com ferro enferrujado saindo das colunas como ossos. Um tapume de madeira em volta, todo pichado, com uma parte arrancada.", proxima: "c5_15" },
     c5_15: { tipo: "narracao", sprite: "ren", texto: "O Ren passa pelo buraco do tapume como quem passa pela porta da própria casa.", proxima: "c5_16" },
     c5_16: { quem: "ren", texto: "Meu pai ia construir aqui. Desistiu no quinto andar. Ninguém vem.", proxima: "c5_17" },

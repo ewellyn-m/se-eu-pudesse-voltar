@@ -49,7 +49,7 @@ Roteiro.registrar("capitulo18", {
     c0_03: { quem: "avo", texto: "Estourou o cano da cozinha. Às quatro da manhã. A água chegou na sala. O síndico disse que conserta até quinta. Eu vou ficar aqui. Já avisei a sua mãe. Ela disse “mãe, são seis e cinquenta”. Eu disse “eu sei ver as horas”.", proxima: "c0_04" },
     c0_04: { tipo: "narracao", texto: "Ela entra sem esperar resposta. Coloca a plantinha na janela da cozinha, do lado da outra. Olha as duas. Satisfeita.", proxima: "c0_05" },
     c0_05: { quem: "avo", texto: "Pronto. Agora elas têm companhia. Planta sozinha fica triste.", proxima: "c0_06" },
-    c0_06: { tipo: "narracao", sprite: null, texto: "A mãe aparece na porta do quarto, de cabelo em pé, com cara de quem dormiu três horas. Olha para a mala. Para a avó. Suspira.", proxima: "c0_07" },
+    c0_06: { tipo: "narracao", sprite: null, texto: "A minha mãe aparece na porta do quarto, de cabelo em pé, com cara de quem dormiu três horas. Olha para a mala. Para a avó. Suspira.", proxima: "c0_07" },
     c0_07: { quem: "mae", texto: "Ela dorme no seu quarto. No colchão. Eu tenho plantão de noite a semana inteira.", proxima: "c0_08" },
     c0_08: { tipo: "pensamento", texto: "Na outra vida, eu nunca dormi no mesmo quarto que ela. Eu tinha vergonha do meu quarto. Eu tinha vergonha de tudo.", proxima: "c0_09" },
     c0_09: { tipo: "pensamento", texto: "Hoje eu só tenho vergonha de não ter arrumado a cama.", proxima: "c1_01" },

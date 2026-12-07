@@ -202,7 +202,7 @@ Roteiro.registrar("capitulo22", {
     c4_4a_2: { tipo: "narracao", efeito: "tremor", texto: "Ele não fala nada. Não bate no vidro. Só fica ali. E acelera a moto parada. Uma vez. O ronco grave enche a rua inteira e faz os vidros do prédio tremer.", proxima: "c4_09" },
     c4_4b_1: { tipo: "narracao", texto: "Ele vira a cabeça. Olha para mim por cima do ombro. Eu não desço. Ele sabe que eu não vou descer.", proxima: "c4_4b_2" },
     c4_4b_2: { quem: "kaito", texto: "...Segura firme.", proxima: "c4_4b_3" },
-    c4_4b_3: { tipo: "narracao", efeito: "tremor", texto: "A moto anda até o carro. Para do lado da janela do motorista. Os dois em cima da moto, olhando para o vidro escuro. Sem falar nada. O Kaito acelera parado. O ronco faz os vidros do prédio tremerem.", proxima: "c4_09" },
+    c4_4b_3: { tipo: "narracao", efeito: "tremor", texto: "A moto anda até o carro. Para do lado da janela do motorista. Nós dois em cima da moto, olhando para o vidro escuro. Sem falar nada. O Kaito acelera parado. O ronco faz os vidros do prédio tremerem.", proxima: "c4_09" },
     c4_4c_1: { tipo: "narracao", texto: "Eu desço. Tiro o capacete. E ando. Pela calçada. Do lado do carro. Bem do lado. Devagar. Sem olhar para o vidro. Como quem passa por um poste.", proxima: "c4_4c_2" },
     c4_4c_2: { tipo: "narracao", texto: "Atrás de mim, ouço a moto do Kaito andando junto, no meio da rua, no mesmo ritmo dos meus passos. Ele não fala nada. Ele só acompanha.", proxima: "c4_09" },
 

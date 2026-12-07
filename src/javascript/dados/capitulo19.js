@@ -61,7 +61,7 @@ Roteiro.registrar("capitulo19", {
     c1_17: { quem: "eu", texto: "Então: os donos das fábricas são a gangue grande. Os operários são a gangue pequena. Eles trabalham dezesseis horas por dia, até criança. Aí a gangue pequena se junta e faz...", proxima: "c1_18" },
     c1_18: { quem: "victor", texto: "...greve! Sindicato! Eles param a máquina e falam “ou melhora ou ninguém trabalha”! Gatinha, isso é genial. Isso é a coisa mais genial que eu já ouvi. Por que a professora não fala assim?", proxima: "c1_19" },
     c1_19: { quem: "eu", texto: "Porque ela não sabe que você entende tudo quando é briga.", proxima: "c1_20" },
-    c1_20: { tipo: "narracao", texto: "Ele ri. Alto. O coordenador abre a porta, olha os dois, fecha de novo sem falar nada.", proxima: "c1_21" },
+    c1_20: { tipo: "narracao", texto: "Ele ri. Alto. O coordenador abre a porta, olha para nós dois, fecha de novo sem falar nada.", proxima: "c1_21" },
     c1_21: { tipo: "narracao", texto: "Depois, quando a apostila está fechada, ele fica quieto um tempo. Coisa rara no Victor.", proxima: "c1_22" },
     c1_22: { quem: "victor", texto: "Sabe por que eu repeti? Não foi porque eu sou burro. Todo mundo acha que é. Eu deixo acharem.", proxima: "c1_23" },
     c1_23: { quem: "victor", texto: "Ano passado a minha mãe ficou três meses sem conseguir trabalhar. Problema na coluna. Eu peguei o turno da noite descarregando caminhão no mercado. Das dez às três. Aí eu chegava aqui às sete e dormia em cima da carteira.", proxima: "c1_24" },
