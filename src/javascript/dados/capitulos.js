@@ -496,18 +496,27 @@ const Capitulos = [
   {
     id: "capitulo53",
     numero: 53,
-    titulo: "Fogo baixo",
+    titulo: "Sábado livre",
     subtitulo: "",
     pagina: "src/html/capitulo53.html",
     capa: "src/imagens/cenarios/cozinha.png",
-    descricao: "Um ovo no fogo baixo, um pote de lámen que ninguém deixa pagar e um tanque de moto no ferro-velho."
+    descricao: "Um ovo no fogo baixo, uma tarde com convite de todo lado e uma foto de madrugada que o Kaito diz que era ele."
+  },
+  {
+    id: "capitulo54",
+    numero: 54,
+    titulo: "Quem estava de capuz",
+    subtitulo: "",
+    pagina: "src/html/capitulo54.html",
+    capa: "src/imagens/cenarios/sala-de-estar.jpg",
+    descricao: "Um saco de coxinha no corredor, cinco meninos na porta e uma conversa no escuro da escada."
   }
 ];
 
 /* Próximo capítulo, ainda não escrito: aparece bloqueado */
 const CapituloEmBreve = {
-  numero: 54,
-  titulo: "Capítulo 54",
+  numero: 55,
+  titulo: "Capítulo 55",
   capa: "src/imagens/cenarios/sala-de-estar.jpg",
   descricao: "Em breve."
 };
