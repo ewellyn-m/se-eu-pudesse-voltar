@@ -21,7 +21,7 @@
  *      A mãe manda mensagem: vai dobrar o plantão e o Ren não pode chegar perto do fogão.
  *    • Escola (sexta): o Kaito, o Victor e os outros. O Victor chama a SN pro ferro-velho e pro pastel no sábado, fingindo casual.
  *      O Victor tem oficina de moto (a SN sabe). A moto que ele monta pra ele é do mesmo modelo da do pai, que vendeu a dele e foi embora.
- *      O Victor imita o Kaito ("Sobe.") e o Kaito devolve com a voz do Victor. O Kaito leva ela na escola e de volta pra casa.
+ *      O Kaito leva ela na escola e de volta pra casa.
  *      O Kaito também está cansado e queimou a mão na loja do tio. Ela repara.
  *    • Noite: conversando no sofá, ela descobre que o Ren NUNCA FOI numa lan house (não por falta de dinheiro, por falta de
  *      chance). Às 22h, depois do remédio, ela arrasta ele até lá. O Kaito não sabe (fechando a loja com o tio). Ela só conta no dia seguinte.
@@ -39,7 +39,7 @@
  *    Com imagem: Ren e Victor (roupa de fora da escola em casa e na lan). Sem imagem / rótulo: Dono da lan house.
  *
  *  CENÁRIOS
- *    cozinha · frente-casa-sn · rua · saida-colegio · sala-de-aula · patio-fundos · sala-sn-noite · lan-house · beco-noite · quarto-sn-noite
+ *    cozinha · frente-casa-sn · rua · saida-colegio · sala-de-aula · patio-fundos · sala-sn-noite · rua-noite · lan-house · beco-noite · quarto-sn-noite
  *
  *  Crie a entrada "capitulo52" em dados/capitulos.js.
  */
@@ -140,19 +140,19 @@ Roteiro.registrar("capitulo52", {
     c2_20: { quem: "kaito", texto: "Você está com cheiro de cebolinha.", proxima: "c2_21" },
     c2_21: { quem: "eu", texto: "Não muda de assunto.", proxima: "c2_22" },
     c2_22: { quem: "kaito", texto: "Sobe.", proxima: "c2_23" },
-    c2_23: { tipo: "narracao", cenario: "rua", transicao: "tempo", legenda: "7h10", texto: "A cidade passa do meu lado em pedaços. Um ônibus vazio. Um senhor varrendo a calçada. O cheiro de pão saindo de outra padaria. Na lombada da avenida, o Kaito vai tão devagar que o carro de trás buzina duas vezes. Eu estou comendo o último bolinho com uma mão e segurando na jaqueta dele com a outra.", proxima: "c2_24" },
+    c2_23: { tipo: "narracao", cenario: "rua", transicao: "tempo", legenda: "7h10", texto: "A cidade passa do meu lado em pedaços. Um ônibus vazio. Um senhor varrendo a calçada. O cheiro de pão saindo de outra padaria. Na lombada da avenida, o Kaito vai tão devagar que o carro de trás buzina duas vezes. Eu estou comendo o último bolinho com uma mão e segurando na camisa dele com a outra.", proxima: "c2_24" },
     c2_24: { quem: "eu", texto: "O carro buzinou pra você.", proxima: "c2_25" },
     c2_25: { quem: "kaito", texto: "Eu ouvi.", proxima: "c2_26" },
     c2_26: { quem: "eu", texto: "Você podia ter passado.", proxima: "c2_27" },
     c2_27: { quem: "kaito", texto: "Você estava comendo.", proxima: "c2_27b" },
     c2_27b: { tipo: "narracao", texto: "Eu não respondo. Termino o bolinho. O vento bate frio no rosto e, pela primeira vez na semana, eu não estou pensando em nada. Só no caminho.", proxima: "c2_28" },
-    c2_28: { cenario: "saida-colegio", quem: "kaito", texto: "Você dormiu? Tá com olheira.", proxima: "c2_29" },
+    c2_28: { quem: "kaito", texto: "Você dormiu? Tá com olheira.", proxima: "c2_29" },
     c2_29: { quem: "eu", texto: "Pouco. Tá tudo bem.", proxima: "c2_30" },
     c2_30: { quem: "kaito", texto: "Dorme no intervalo, então. Eu seguro a Mio longe.", proxima: "c2_31" },
     c2_31: { quem: "kaito", texto: "Saída. Aqui.", proxima: "c2_32" },
     c2_32: { quem: "eu", texto: "Eu sei onde é a saída, Kaito.", proxima: "c2_33" },
     c2_33: { quem: "kaito", texto: "Eu sei. Falei mesmo assim.", proxima: "c2_34" },
-    c2_34: { tipo: "narracao", sprite: "mio", texto: "Na frente da escola, a calçada já está cheia. Ele para no meio-fio, do lado do portão, e eu desço. Metade das pessoas olha para a moto. A outra metade finge que não olha. No portão, encostada na grade, a Mio, de braços cruzados, com a cara de quem está esperando faz dez minutos e vai cobrar cada um deles.", proxima: "c2_35" },
+    c2_34: { cenario: "saida-colegio", tipo: "narracao", sprite: "mio", texto: "Na frente da escola, a calçada já está cheia. Ele para no meio-fio, do lado do portão, e eu desço. Metade das pessoas olha para a moto. A outra metade finge que não olha. No portão, encostada na grade, a Mio, de braços cruzados, com a cara de quem está esperando faz dez minutos e vai cobrar cada um deles.", proxima: "c2_35" },
     c2_35: { quem: "mio", texto: "Você está com cheiro de cebolinha.", proxima: "c2_36" },
     c2_36: { quem: "eu", texto: "Por que todo mundo sente cheiro de cebolinha?", proxima: "c2_37" },
     c2_37: { quem: "mio", texto: "Porque é cebolinha. Quem fez ovo pra você? A sua mãe não usa cebolinha. Eu conheço a sua mãe.", proxima: "c2_38" },
@@ -173,27 +173,13 @@ Roteiro.registrar("capitulo52", {
     c3_06: { quem: "eu", texto: "...A Hana tem razão numa coisa. Eu também não consigo ficar feliz.", proxima: "c3_07" },
     c3_07: { quem: "hana", sprite: "hana", texto: "Eu não falei que é a mesma coisa.", proxima: "c3_08" },
     c3_08: { quem: "mio", sprite: "mio", texto: "Vocês duas são boas demais. Eu fico com o bem feito por nós três.", proxima: "c3_08b" },
-    c3_08b: { tipo: "narracao", texto: "A professora entra. A conversa morre. Eu abro o caderno e fico olhando para a página em branco, pensando na Serena sozinha no fundo de uma sala que eu nem conheço. Eu não sinto pena. Mas também não consigo sentir mais nada.", proxima: "c3_09" },
-    c3_09: { tipo: "narracao", sprite: "takeo", texto: "Atrás de mim, o Takeo olha para a carteira vazia do Ren. Não pergunta nada. Empurra o caderno de química por cima do meu ombro.", proxima: "c3_10" },
-    c3_10: { quem: "takeo", texto: "Balanceamento. Eu não entendo. Me explica no intervalo? ...Se você não estiver cansada.", proxima: "c3_11" },
-    c3_11: { quem: "eu", texto: "Eu estou sempre cansada.", proxima: "c3_12" },
-    c3_12: { quem: "takeo", texto: "Então explica cansada. Você explica mais devagar quando está cansada. Eu entendo melhor.", proxima: "c3_13" },
-    c3_13: { quem: "takeo", texto: "Ah, e segunda eu volto de moto. O médico liberou o braço. Se quiser carona algum dia, a garupa está vazia.", proxima: "c4_01" },
-
-    /* =================== CENA 4 — O INTERVALO =================== */
-    c4_01: { tipo: "narracao", cenario: "patio-fundos", transicao: "tempo", legenda: "Intervalo — Cena 4", sprite: "takeo", texto: "O intervalo é barulhento do jeito de sempre: fila na cantina, gente gritando na quadra, alguém rindo alto perto do bebedouro. No banco da árvore torta, com o encosto novo, eu pego um graveto do chão e, em vez de dormir como o Kaito mandou, desenho equações na terra para o Takeo.", proxima: "c4_01b" },
-    c4_01b: { quem: "takeo", texto: "Por que o dois vai na frente?", proxima: "c4_01c" },
-    c4_01c: { quem: "eu", texto: "Porque do outro lado tem dois.", proxima: "c4_01d" },
-    c4_01d: { quem: "takeo", texto: "...Só isso?", proxima: "c4_01e" },
-    c4_01e: { quem: "eu", texto: "Só isso.", proxima: "c4_01f" },
-    c4_01f: { quem: "takeo", texto: "AH!", proxima: "c4_02" },
+    c3_08b: { tipo: "narracao", texto: "A professora entra. A conversa morre. Eu abro o caderno e fico olhando para a página em branco, pensando na Serena sozinha no fundo de uma sala que eu nem conheço. Eu não sinto pena. Mas também não consigo sentir mais nada.", proxima: "c4_01" },
+    c4_01: { tipo: "narracao", cenario: "patio-fundos", transicao: "tempo", legenda: "Intervalo — Cena 4", sprite: null, texto: "O intervalo é barulhento do jeito de sempre: fila na cantina, gente gritando na quadra, alguém rindo alto perto do bebedouro. Eu sento no banco da árvore torta, encosto a cabeça no tronco e fecho os olhos. Cinco minutos. Só cinco.", proxima: "c4_02" },
     c4_02: { tipo: "narracao", sprite: "victor", texto: "O Victor senta do meu outro lado, de pirulito na boca. Ele passou a primeira aula no banco do castigo.", proxima: "c4_02b" },
     c4_02b: { quem: "eu", texto: "O que foi dessa vez?", proxima: "c4_02c" },
     c4_02c: { quem: "victor", texto: "Cheguei atrasado.", proxima: "c4_02d" },
     c4_02d: { quem: "eu", texto: "Por onde?", proxima: "c4_02e" },
-    c4_02e: { quem: "victor", texto: "Pela janela.", proxima: "c4_02f" },
-    c4_02f: { quem: "takeo", sprite: "takeo", texto: "Por que pela janela?", proxima: "c4_02g" },
-    c4_02g: { quem: "victor", sprite: null, texto: "A porta estava longe.", proxima: "c4_04" },
+    c4_02e: { quem: "victor", texto: "Pela janela. A porta estava longe.", proxima: "c4_04" },
     c4_04: { quem: "victor", texto: "Sábado eu vou no ferro-velho da avenida.", proxima: "c4_04b" },
     c4_04b: { quem: "eu", texto: "Peça pra oficina?", proxima: "c4_04c" },
     c4_04c: { quem: "victor", texto: "Pra mim. Uma moto minha. Do zero.", proxima: "c4_04d" },
@@ -216,22 +202,14 @@ Roteiro.registrar("capitulo52", {
     c4_2a_2: { quem: "victor", texto: "...Dez horas. No portão.", proxima: "c4_2a_3" },
     c4_2a_3: { quem: "eu", texto: "Você já tinha o horário pronto.", proxima: "c4_2a_4" },
     c4_2a_4: { quem: "victor", texto: "Eu tinha tudo pronto.", proxima: "c4_08" },
-    c4_2b_1: { quem: "eu", texto: "Eu vou. Mas o Takeo vai junto. Ele quer aprender.", proxima: "c4_2b_2" },
-    c4_2b_2: { quem: "takeo", sprite: "takeo", texto: "Eu quero! Eu levo a caixa de ferramenta!", proxima: "c4_2b_3" },
-    c4_2b_3: { quem: "victor", sprite: null, texto: "...Tá. Ele carrega as peças.", proxima: "c4_08" },
+    c4_2b_1: { quem: "eu", texto: "Eu vou. Mas eu chamo o Takeo. Ele vai querer aprender.", proxima: "c4_2b_2" },
+    c4_2b_2: { quem: "victor", texto: "...Tá. Ele carrega as peças.", proxima: "c4_08" },
     c4_2c_1: { quem: "eu", texto: "Esse sábado não dá, Victor. Outro.", proxima: "c4_2c_2" },
     c4_2c_2: { quem: "victor", texto: "Tá. O ferro-velho não sai do lugar.", proxima: "c4_2c_3" },
     c4_2c_3: { quem: "eu", texto: "Você tinha essa resposta pronta também?", proxima: "c4_2c_4" },
     c4_2c_4: { quem: "victor", texto: "Eu tenho resposta pronta pra tudo. Principalmente pra não.", proxima: "c4_08" },
 
-    c4_08: { tipo: "narracao", sprite: "kaito", texto: "O Kaito chega com a marmita do tio. Para na frente do banco. O Victor está no lugar dele.", proxima: "c4_09" },
-    c4_09: { quem: "kaito", texto: "Victor.", proxima: "c4_10" },
-    c4_10: { tipo: "narracao", texto: "O Victor faz a cara de tédio do Kaito, igualzinha, e fala com a voz dele.", proxima: "c4_11" },
-    c4_11: { quem: "victor", texto: "Sobe.", proxima: "c4_12" },
-    c4_12: { quem: "takeo", sprite: "takeo", texto: "Ele fez igual. Ele fez muito igual.", proxima: "c4_13" },
-    c4_13: { quem: "kaito", sprite: "kaito", texto: "Sai.", proxima: "c4_14" },
-    c4_14: { quem: "victor", texto: "(com a voz dele) Sai.", proxima: "c4_15" },
-    c4_15: { tipo: "narracao", texto: "O Kaito suspira, longo, como quem desiste de uma briga que nem começou. E senta no chão, encostado no tronco da árvore, com a marmita no colo. O Victor fica olhando para ele, sem graça por não ter levado bronca. Depois desce do banco e senta no chão do lado dele. Os dois ali, lado a lado, sem falar, como dois gatos que decidiram não brigar hoje.", proxima: "c4_16" },
+    c4_08: { tipo: "narracao", sprite: null, texto: "O sinal da metade do intervalo toca. O Victor levanta, coloca as mãos no bolso e vai embora sem tchau, do jeito que ele sempre vai. Eu fico olhando ele atravessar o pátio. O joelho dele voltou a balançar enquanto anda.", proxima: "c4_16" },
     c4_16: { tipo: "narracao", sprite: "ryuji", texto: "O Ryuji desce a escada da diretoria com um papel dobrado no bolso. O Blake vem atrás, balançando a cabeça.", proxima: "c4_16b" },
     c4_16b: { quem: "eu", texto: "Terceira advertência do mês, Ryuji?", proxima: "c4_17" },
     c4_17: { quem: "blake", sprite: "blake", texto: "Um do primeiro ano chamou a Hana de “a menina do microfone desligado”. Na fila da cantina.", proxima: "c4_18" },
@@ -240,25 +218,19 @@ Roteiro.registrar("capitulo52", {
     c4_18c: { quem: "ryuji", sprite: "ryuji", texto: "Vinte minutos. O inspetor achou que era ameaça.", proxima: "c4_19" },
     c4_19: { quem: "blake", sprite: "blake", texto: "Era ameaça.", proxima: "c4_19b" },
     c4_19b: { quem: "ryuji", sprite: "ryuji", texto: "Era educação. Com bandeja.", proxima: "c4_20" },
-    c4_20: { tipo: "narracao", sprite: "kaito", texto: "O pátio vai esvaziando aos poucos. O Ryuji e o Blake vão para a quadra, o Takeo vai devolver o caderno, o Victor some do jeito que sempre some, sem tchau. No fim, só ficamos eu e o Kaito, ele de volta no banco, do meu lado. Ele termina a marmita em silêncio. Depois empurra a tampa para o meu lado. Tem um onigiri guardado ali.", proxima: "c4_20a" },
+    c4_20: { tipo: "narracao", sprite: "kaito", texto: "O Ryuji e o Blake vão para a quadra. O pátio vai esvaziando. E aí o Kaito chega, com a marmita do tio, e senta do meu lado no banco sem falar nada. Termina a marmita em silêncio. Depois empurra a tampa para o meu lado. Tem um onigiri guardado ali.", proxima: "c4_20a" },
     c4_20a: { quem: "kaito", texto: "Era pra você dormir.", proxima: "c4_20a2" },
-    c4_20a2: { quem: "eu", texto: "O Takeo precisava.", proxima: "c4_20b" },
+    c4_20a2: { quem: "eu", texto: "Eu tentei. O Victor sentou do lado.", proxima: "c4_20b" },
     c4_20b: { quem: "kaito", texto: "Come, então. Você comeu cedo.", proxima: "c4_20c" },
     c4_20c: { quem: "eu", texto: "Como você sabe que eu comi cedo?", proxima: "c4_20d" },
     c4_20d: { quem: "kaito", texto: "Cebolinha às sete da manhã.", proxima: "c4_20e" },
     c4_20e: { quem: "eu", texto: "...É de salmão. O tio faz de ameixa.", proxima: "c4_20f" },
     c4_20f: { quem: "kaito", texto: "Hoje fez de salmão.", proxima: "c4_20g" },
     c4_20g: { quem: "eu", texto: "Hoje.", proxima: "c4_20h" },
-    c4_20h: { quem: "kaito", texto: "Come.", proxima: "c4_29" },
-    c4_29: { tipo: "narracao", sprite: null, texto: "O sinal toca. O Kaito levanta e, quando passa pelo Victor, fala com a voz dele, arrastada e sonolenta.", proxima: "c4_30" },
-    c4_30: { quem: "kaito", sprite: "kaito", texto: "Cheguei atrasado. Pela janela.", proxima: "c4_31" },
-    c4_31: { quem: "ryuji", sprite: "ryuji", texto: "Ele te pegou, Victor.", proxima: "c4_32" },
-    c4_32: { quem: "victor", sprite: null, texto: "...Eu vi.", proxima: "c5_01" },
-
-    /* =================== CENA 5 — A SAÍDA =================== */
+    c4_20h: { quem: "kaito", texto: "Come.", proxima: "c5_01" },
     c5_01: { tipo: "narracao", cenario: "saida-colegio", transicao: "tempo", legenda: "Saída — Cena 5", sprite: "kaito", texto: "Na saída, o Kaito não joga o capacete. Espera eu chegar e me entrega na mão.", proxima: "c5_02" },
     c5_02: { quem: "kaito", texto: "Como foi o dia?", proxima: "c5_02c" },
-    c5_02c: { quem: "eu", texto: "Foi bom. O Takeo aprendeu balanceamento. O Ryuji levou advertência. O Victor perdeu pra você na imitação.", proxima: "c5_02d" },
+    c5_02c: { quem: "eu", texto: "Foi bom. O Ryuji levou advertência de novo. A Serena sumiu das redes.", proxima: "c5_02d" },
     c5_02d: { quem: "eu", texto: "E a mão?", proxima: "c5_02e" },
     c5_02e: { quem: "kaito", texto: "Que mão?", proxima: "c5_02f" },
     c5_02f: { quem: "eu", texto: "Kaito. Passa pomada antes de fechar a loja hoje.", proxima: "c5_02g" },
@@ -297,12 +269,12 @@ Roteiro.registrar("capitulo52", {
     c6_07e: { quem: "ren", texto: "Você está falando sério.", proxima: "c6_08" },
     c6_08: { quem: "eu", texto: "Eu estou te chamando. Coloca o capuz. Ninguém vai te reconhecer de olho roxo e capuz.", proxima: "c6_08b" },
     c6_08b: { tipo: "narracao", texto: "Ele fica me olhando por muito tempo. Depois, devagar, segurando a costela, ele levanta. Pega o casaco. Puxa o capuz. Na porta, ele para e olha para trás, para a sala, como quem confere se não esqueceu nada. Ele não está acostumado a sair sem motivo.", proxima: "c6_08c" },
-    c6_08c: { tipo: "narracao", texto: "Lá fora, a rua está quase vazia. A gente anda devagar, no ritmo da costela dele, passando pela padaria fechada, pelo poste que pisca, pelo cachorro do mercadinho que levanta a cabeça e deita de novo. Ele não fala nada o caminho inteiro. Mas olha para tudo.", proxima: "c6_09" },
+    c6_08c: { cenario: "rua-noite", tipo: "narracao", texto: "Lá fora, a rua está quase vazia. A gente anda devagar, no ritmo da costela dele, passando pela padaria fechada, pelo poste que pisca, pelo cachorro do mercadinho que levanta a cabeça e deita de novo. Ele não fala nada o caminho inteiro. Mas olha para tudo.", proxima: "c6_09" },
     c6_09: { tipo: "narracao", cenario: "lan-house", transicao: "tempo", legenda: "Lan house, 22h", texto: "A lan house às dez da noite é outro mundo. A luz azul das telas, o ventilador quente girando no teto, o barulho de tecla que nunca para. Gente mais velha, de fone, em silêncio, cada um no seu canto. O Ren para na porta, com a mão na costela, e fica olhando tudo como se precisasse de autorização para entrar.", proxima: "c6_10" },
     c6_10: { quem: "desconhecido", rotulo: "Dono da lan house", texto: "A menina do torneio! A essa hora? E trouxe... quem é esse?", proxima: "c6_11" },
     c6_11: { quem: "eu", texto: "Meu primo. Ele está gripado. Não chega perto. Máquina sete e oito.", proxima: "c6_12" },
     c6_12: { quem: "desconhecido", rotulo: "Dono da lan house", texto: "Primo. Com olho roxo de gripe. Eu não quero saber. Fecho à meia-noite.", proxima: "c6_12b" },
-    c6_12b: { tipo: "narracao", texto: "A máquina sete fica no canto, do lado da janela. Ele senta devagar, com uma careta, e fica olhando para o teclado do mesmo jeito que olha para uma questão de física difícil. Eu sento na oito, do lado dele, e coloco o fone num ouvido só.", proxima: "c6_20" },
+    c6_12b: { sprite: "ren", tipo: "narracao", texto: "A máquina sete fica no canto, do lado da janela. Ele senta devagar, com uma careta, e fica olhando para o teclado do mesmo jeito que olha para uma questão de física difícil. Eu sento na oito, do lado dele, e coloco o fone num ouvido só.", proxima: "c6_20" },
     c6_20: { quem: "eu", texto: "WASD anda. O mouse mira. Clique esquerdo ataca. Q, W, E, R são as habilidades. Não aperta tudo ao mesmo tempo.", proxima: "c6_21" },
     c6_21: { tipo: "narracao", texto: "Ele aperta tudo ao mesmo tempo. O cavaleiro dele morre sozinho, numa parede, em onze segundos.", proxima: "c6_23" },
     c6_23: { quem: "eu", texto: "Você morreu pra uma parede.", proxima: "c6_23b" },
@@ -352,7 +324,7 @@ Roteiro.registrar("capitulo52", {
 
     c7_01: { tipo: "narracao", transicao: "tempo", legenda: "23h20 — Cena 7", sprite: null, texto: "Faltando pouco para a meia-noite, o sininho da porta toca. Eu olho por cima da tela e o meu coração para. O Victor. No balcão, com o fone no pescoço.", proxima: "c7_02" },
     c7_02: { quem: "desconhecido", rotulo: "Dono da lan house", texto: "Que cara é essa, Victor?", proxima: "c7_03" },
-    c7_03: { quem: "victor", texto: "O Kaito me imitou hoje. Com a minha voz. ...Uma hora. Qualquer máquina.", proxima: "c7_04" },
+    c7_03: { quem: "victor", texto: "Nada. Uma hora. Qualquer máquina.", proxima: "c7_04" },
     c7_04: { tipo: "pensamento", texto: "O Victor não conta nada pra ninguém. Mas se ele vir o Ren, ele vai saber. E vai ficar olhando até entender o resto.", proxima: "c7_esc3" },
 
     // ▶ ESCOLHA 3 — O Victor na lan
@@ -361,13 +333,23 @@ Roteiro.registrar("capitulo52", {
       { texto: "B. Puxar o capuz do Ren até o nariz. “Não fala nada. Você é meu primo. Você está gripado.”", proxima: "c7_3b_1", pontos: {}, flags: ["Primo_gripado"] },
       { texto: "C. Ficar onde está. Se o Victor vir, ele viu.", proxima: "c7_3c_1", pontos: {}, flags: ["Deixou_ver"] }
     ]},
-    c7_3a_1: { quem: "eu", texto: "Victor.", proxima: "c7_3a_2" },
-    c7_3a_2: { quem: "victor", texto: "...Você aqui.", proxima: "c7_3a_3" },
-    c7_3a_3: { quem: "eu", texto: "A moto. A do seu pai. O que falta?", proxima: "c7_3a_4" },
-    c7_3a_4: { quem: "victor", texto: "O tanque. O carburador eu faço na oficina. Mas o tanque tem que ser o original. Senão não é a mesma moto.", proxima: "c7_3a_5" },
-    c7_3a_5: { quem: "eu", texto: "E se não achar?", proxima: "c7_3a_6" },
-    c7_3a_6: { quem: "victor", texto: "Eu acho.", proxima: "c7_3a_7" },
-    c7_3a_7: { tipo: "narracao", texto: "Ele fala por oito minutos, de costas para o fundo da lan. Lá atrás, a máquina sete apaga. O Ren abaixa a cabeça na mesa, fingindo dormir.", proxima: "c7_05" },
+    c7_3a_1: { tipo: "narracao", texto: "Eu levanto antes que ele vire para o fundo da lan. Chego no balcão quando ele está pegando o troco.", proxima: "c7_3a_2" },
+    c7_3a_2: { quem: "eu", texto: "Victor.", proxima: "c7_3a_3" },
+    c7_3a_3: { quem: "victor", texto: "...Ué. O que você está fazendo aqui a essa hora?", proxima: "c7_3a_4" },
+    c7_3a_4: { quem: "eu", texto: "Jogando. E a moto? Você achou o tanque já?", proxima: "c7_3a_5" },
+    c7_3a_5: { quem: "victor", texto: "Amanhã. Sozinha? Sexta, meia-noite, sozinha na lan?", proxima: "c7_3a_6" },
+    c7_3a_6: { quem: "eu", texto: "O tanque tem que ser o original, né? Senão não é a mesma moto.", proxima: "c7_3a_7" },
+    c7_3a_7: { tipo: "narracao", texto: "Ele estreita os olhos. Olha por cima do meu ombro, para o fundo da lan.", proxima: "c7_3a_8" },
+    c7_3a_8: { quem: "victor", texto: "Quem é aquele do lado da sua máquina? De capuz?", proxima: "c7_3a_9" },
+    c7_3a_9: { quem: "eu", texto: "Ninguém. E a cor? Você falou que era verde. Verde escuro ou verde claro?", proxima: "c7_3a_10" },
+    c7_3a_10: { quem: "victor", texto: "Escuro. ...Ninguém de capuz às onze da noite, do seu lado, na máquina sete.", proxima: "c7_3a_11" },
+    c7_3a_11: { quem: "eu", texto: "E se o tanque do ferro-velho estiver amassado? Dá pra desamassar ou tem que trocar?", proxima: "c7_3a_12" },
+    c7_3a_12: { quem: "victor", texto: "Dá pra desamassar. Demora. ...Você está mudando de assunto.", proxima: "c7_3a_13" },
+    c7_3a_13: { quem: "eu", texto: "Eu estou perguntando da moto do seu pai. Você quer falar dela ou não quer?", proxima: "c7_3a_14" },
+    c7_3a_14: { tipo: "narracao", texto: "Ele fica quieto. Eu acertei onde não devia. Ele olha para o fundo da lan mais uma vez. Depois para mim.", proxima: "c7_3a_15" },
+    c7_3a_15: { quem: "victor", texto: "...Quero.", proxima: "c7_3a_16" },
+    c7_3a_16: { tipo: "narracao", texto: "E ele fala. Do carburador, do banco que ele vai refazer, do barulho que o motor fazia quando o pai chegava em casa. Oito minutos, de costas para o fundo da lan. Eu escuto de verdade. Lá atrás, a máquina sete apaga, e o Ren abaixa a cabeça na mesa, fingindo dormir.", proxima: "c7_3a_17" },
+    c7_3a_17: { quem: "victor", texto: "Amanhã, dez horas. ...E fala pro seu “ninguém” que ele segura a costela quando levanta.", proxima: "c7_05" },
     c7_3b_1: { quem: "eu", texto: "Não fala nada. Você é meu primo. Você está gripado.", proxima: "c7_3b_2" },
     c7_3b_2: { tipo: "narracao", texto: "Ele puxa o capuz e tosse. Uma tosse falsa que dói na costela de verdade. O Victor para atrás da cadeira dele.", proxima: "c7_3b_3" },
     c7_3b_3: { quem: "victor", texto: "Quem é?", proxima: "c7_3b_4" },
@@ -384,12 +366,12 @@ Roteiro.registrar("capitulo52", {
 
     // (todas as opções continuam aqui)
     c7_05: { sprite: "ren", tipo: "narracao", cenario: "beco-noite", texto: "Lá fora, a noite está fria e quieta. Eu solto o ar que estava segurando desde o sininho. O Ren está do meu lado, de capuz, com a mão na costela, respirando devagar.", proxima: "c7_06" },
-    c7_06: { quem: "ren", texto: "O Kaito imitou ele hoje.", proxima: "c7_07" },
-    c7_07: { quem: "eu", texto: "Como você sabe?", proxima: "c7_08" },
-    c7_08: { quem: "ren", texto: "Ele contou no balcão. Eu ouvi.", proxima: "c7_09" },
-    c7_09: { quem: "eu", texto: "O Victor imitou o Kaito primeiro. O Kaito devolveu. Com a voz dele.", proxima: "c7_10" },
-    c7_10: { quem: "ren", texto: "O Kaito. Fazendo voz.", proxima: "c7_10b" },
-    c7_10b: { quem: "eu", texto: "Fazendo voz.", proxima: "c7_11" },
+    c7_06: { quem: "ren", texto: "Ele quase me viu.", proxima: "c7_07" },
+    c7_07: { quem: "eu", texto: "Quase.", proxima: "c7_08" },
+    c7_08: { quem: "ren", texto: "Ele é seu amigo.", proxima: "c7_09" },
+    c7_09: { quem: "eu", texto: "É.", proxima: "c7_10" },
+    c7_10: { quem: "ren", texto: "E mesmo assim você mentiu pra ele. Por mim.", proxima: "c7_10b" },
+    c7_10b: { quem: "eu", texto: "Eu não menti. Eu só não falei.", proxima: "c7_11" },
     c7_11: { quem: "ren", texto: "Vocês são todos muito estranhos.", proxima: "c7_12" },
     c7_12: { quem: "eu", texto: "Você morreu pra uma parede hoje.", proxima: "c7_13" },
     c7_13: { quem: "ren", texto: "Uma vez.", proxima: "c7_14" },
@@ -429,18 +411,17 @@ Roteiro.registrar("capitulo52", {
     rk_c3: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Tá. Dorme.", proxima: "r_fim" },
 
     // ---------- Rota Takeo ----------
-    rt_01: { tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Sábado, 0h40", sprite: null, texto: "Meia-noite e quarenta. O Takeo me manda a foto de uma equação balanceada, circulada três vezes.", proxima: "rt_02" },
-    rt_02: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "Eu fiz sozinho. Depois do graveto. Eu entendi. Amanhã eu faço mais dez só porque eu consigo.", proxima: "rt_esc" },
+    rt_01: { tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Sábado, 0h40", sprite: null, texto: "Meia-noite e quarenta. O Takeo me manda uma foto: a moto dele, na garagem, coberta com uma capa. Do lado, a chave, em cima de um pano dobrado.", proxima: "rt_02" },
+    rt_02: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "O médico liberou o braço. Segunda eu volto de moto. Eu passei a tarde limpando ela. Se quiser carona algum dia, a garupa está vazia.", proxima: "rt_esc" },
     rt_esc: { escolhas: [
-      { texto: "A. “Eu falei que você entendia.”", proxima: "rt_a1", pontos: { takeo: 3 }, flags: ["Falei_entendia"] },
-      { texto: "B. “Faz cinco. Dez é exagero.”", proxima: "rt_b1", pontos: { takeo: 3 }, flags: ["Cinco_takeo"] },
+      { texto: "A. “Eu quero ver você subindo nela de novo.”", proxima: "rt_a1", pontos: { takeo: 3 }, flags: ["Ver_Takeo_moto"] },
+      { texto: "B. “Vai devagar no começo, Takeo.”", proxima: "rt_b1", pontos: { takeo: 3 }, flags: ["Devagar_Takeo"] },
       { texto: "C. “Obrigada por não perguntar da carteira vazia.”", proxima: "rt_c1", pontos: { takeo: 3 }, flags: ["Nao_perguntou_Takeo"] }
     ]},
-    rt_a1: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "Você explica com graveto. O professor explica com fórmula. O graveto ganha.", proxima: "r_fim" },
-    rt_b1: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "Tá. Cinco. Mas eu vou escrever com a mão do braço que quebrou. Pra treinar os dois.", proxima: "r_fim" },
-    rt_c1: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "Eu não pergunto. Quando você quiser contar, eu escuto. Eu sou bom em escutar. Era péssimo em balanceamento. Agora não sou.", proxima: "r_fim" },
+    rt_a1: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "Segunda, na frente da escola. Eu vou fingir que é normal. Não vai ser.", proxima: "r_fim" },
+    rt_b1: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "Devagar. Eu prometo. O braço ainda lembra do chão.", proxima: "r_fim" },
+    rt_c1: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "Eu não pergunto. Quando você quiser contar, eu escuto. Eu sou bom em escutar.", proxima: "r_fim" },
 
-    // ---------- Rota Blake ----------
     rb_01: { tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Sábado, 0h40", sprite: null, texto: "Meia-noite e quarenta. O Blake.", proxima: "rb_02" },
     rb_02: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "Eu passei de moto na frente da lan às onze. Vi você pela vitrine, com alguém de capuz na máquina do lado. A carteira do Ren está vazia desde quinta. Eu não sou o Victor. Eu pergunto.", proxima: "rb_esc" },
     rb_esc: { escolhas: [
@@ -469,14 +450,14 @@ Roteiro.registrar("capitulo52", {
       { flag: "Primo_gripado", proxima: "rv_02p" }
     ], proxima: "rv_02" },
     rv_02p: { tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Sábado, 0h40", sprite: null, texto: "Meia-noite e quarenta. O Victor, que quase nunca manda mensagem.", proxima: "rv_03p" },
-    rv_03p: { quem: "mensagem", rotulo: "Mensagem — Victor", texto: "O Kaito fez a minha voz hoje. E eu perdi pro seu primo em quarenta segundos. Amanhã eu vou no ferro-velho de qualquer jeito.", proxima: "rv_esc_p" },
+    rv_03p: { quem: "mensagem", rotulo: "Mensagem — Victor", texto: "Eu perdi pro seu primo em quarenta segundos. Amanhã eu vou no ferro-velho de qualquer jeito.", proxima: "rv_esc_p" },
     rv_esc_p: { escolhas: [
       { texto: "A. “O meu primo mandou dizer que quer revanche.”", proxima: "rv_a1", pontos: { victor: 3 }, flags: ["Revanche_primo"] },
       { texto: "B. “Eu vou no ferro-velho. Me espera no portão.”", proxima: "rv_b1", pontos: { victor: 3 }, flags: ["Espera_portao"] },
       { texto: "C. “Você fez o dia de muita gente hoje, Victor.”", proxima: "rv_c1", pontos: { victor: 3 }, flags: ["Fez_o_dia"] }
     ]},
     rv_02: { tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Sábado, 0h40", sprite: null, texto: "Meia-noite e quarenta. O Victor, que quase nunca manda mensagem.", proxima: "rv_03" },
-    rv_03: { quem: "mensagem", rotulo: "Mensagem — Victor", texto: "O Kaito fez a minha voz hoje. Amanhã eu vou no ferro-velho de qualquer jeito.", proxima: "rv_esc" },
+    rv_03: { quem: "mensagem", rotulo: "Mensagem — Victor", texto: "Amanhã eu vou no ferro-velho de qualquer jeito. Só falando.", proxima: "rv_esc" },
     rv_esc: { escolhas: [
       { texto: "A. “Me mostra a moto quando ela ligar.”", proxima: "rv_a2", pontos: { victor: 3 }, flags: ["Mostra_moto"] },
       { texto: "B. “Eu vou no ferro-velho. Me espera no portão.”", proxima: "rv_b1", pontos: { victor: 3 }, flags: ["Espera_portao"] },
@@ -508,8 +489,7 @@ Roteiro.registrar("capitulo52", {
  *    Na saída ela manda ele passar pomada; na Rota Kaito ele avisa: "Passei a pomada." Onigiri de salmão (o tio faz de ameixa).
  *    Caminho mais comprido na volta (ele não quer chegar na loja ainda). "Qualquer coisa, liga." / "Liga mesmo assim."
  *  • ESCOLA: a Hana não comemora a Serena sentando sozinha ("é ruim pra qualquer um"); a Mio fica com o "bem feito" pelas três.
- *    O Takeo e o balanceamento (graveto no chão). O VICTOR IMITOU O KAITO ("Sobe." / "Sai.") e o KAITO DEVOLVEU
- *    COM A VOZ DO VICTOR ("Cheguei atrasado. Pela janela.").
+ *    (Cortados: o Takeo e o balanceamento; o Victor imitando o Kaito.)
  *    O VICTOR chamou a SN pro sábado: ferro-velho da avenida + barraca de pastel. Não é peça pra oficina: é uma moto pra ele, do mesmo modelo da do pai, que vendeu a dele antes de ir embora. Falta o tanque original.
  *    (Vai_ferro_velho: 10h no portão / Ferro_velho_Takeo: o Takeo vai pra aprender e carregar peça / Outro_sabado).
  *    O RYUJI: 3ª advertência do mês (segurou a bandeja de um do 1º ano até ele pedir desculpa pra Hana). O VICTOR: banco do
@@ -519,7 +499,8 @@ Roteiro.registrar("capitulo52", {
  *    Entre as partidas: "Aqui eu sei exatamente quanta força eu tenho." + a regra da família ("a força existe pra proteger").
  *    (Lugar_inutil: praia fora de temporada, com chuva / Sexta_antes: "mesa comprida, ninguém fala" / Troca_Ren: ele ensina ovo).
  *    "Por que você me trouxe aqui?" / "Porque ninguém nunca te chamou." Na décima, ganhou um duelo. Sorriu no reflexo da tela.
- *    O VICTOR APARECEU e não descobriu (Distraiu_Victor: ele falou do pai de novo / Primo_gripado: o Ren ganhou do Victor no duelo,
+ *    O VICTOR APARECEU e não descobriu (Distraiu_Victor: ele faz pergunta atrás de pergunta, ela responde com a moto do pai;
+ *    no fim ele fala, mas avisa: "fala pro seu ninguém que ele segura a costela quando levanta" / Primo_gripado: o Ren ganhou do Victor no duelo,
  *    e o Victor ficou olhando o capuz um segundo a mais / Deixou_ver: a mãe do Victor ligou e ele saiu).
  *    "A gente pode voltar? Outro dia?" — o Ren pedindo sem oferecer nada em troca. "A máquina sete é sua."
  *  • Rota Blake: o Blake passou de moto na frente da lan, viu a SN pela vitrine com alguém de capuz e ligou isso à carteira vazia do Ren.
@@ -532,6 +513,6 @@ Roteiro.registrar("capitulo52", {
  *  Onde_aprendeu · Amanha_faco_eu · Obrigada_cafe · Lugar_inutil · Sexta_antes · Troca_Ren
  *  · Vai_ferro_velho · Ferro_velho_Takeo · Outro_sabado
  *  Distraiu_Victor · Primo_gripado · Deixou_ver · Tio_tem_fa · Ainda_acordado · Conto_amanha_lan
- *  Falei_entendia · Cinco_takeo · Nao_perguntou_Takeo · Confia_mais_Blake · Gripe_forte · Nao_conta_Blake
+ *  Ver_Takeo_moto · Devagar_Takeo · Nao_perguntou_Takeo · Confia_mais_Blake · Gripe_forte · Nao_conta_Blake
  *  Hana_sabe_Ryuji · Chama_antes · Mae_Ryuji_mata · Revanche_primo · Mostra_moto · Espera_portao · Fez_o_dia
  */
