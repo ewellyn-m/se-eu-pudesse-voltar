@@ -500,7 +500,7 @@ const Capitulos = [
     subtitulo: "",
     pagina: "src/html/capitulo53.html",
     capa: "src/imagens/cenarios/cozinha.png",
-    descricao: "Um ovo no fogo baixo, uma tarde com convite de todo lado e uma foto de madrugada que o Kaito diz que era ele."
+    descricao: "Um ovo no fogo baixo, um tanque verde no ferro-velho e uma foto de madrugada que o Kaito diz que era ele."
   },
   {
     id: "capitulo54",

@@ -5,7 +5,7 @@
  * =====================================================================
  *
  *  ROTAS: usa a flag do Cap. 27 (Rota_Kaito · Rota_Takeo · Rota_Blake · Rota_Ryuji · Rota_Victor).
- *    Nenhum menino é "o escolhido" no roteiro principal: a SN escolhe onde passar a tarde.
+ *    O dia é com o Victor (combinado no Cap. 52: ferro-velho às 10h + pastel). Os outros aparecem por mensagem.
  *
  *  NARRAÇÃO: primeira pessoa, na voz da SN, no presente. Narração com respiro.
  *
@@ -13,8 +13,8 @@
  *    • A mãe está no plantão (fora de cena). O Ren continua no sofá do 407.
  *    • Sexta à noite, a SN levou o Ren na lan. Na volta, um carro parado na esquina da padaria, vidro meio aberto.
  *    • O Kaito sabe do Ren se Contou_Kaito_Ren / Contou_depois / Conta_amanha / Avisou_Kaito_lan.
- *    • Convites pra tarde: oficina do Victor · treino aberto do Blake no dojô · o Takeo vai ligar o motor da moto ·
- *      o Ryuji precisa escrever a carta pro diretor · a loja do tio do Kaito.
+ *    • O Victor chamou a SN pro ferro-velho da avenida (Vai_ferro_velho / Ferro_velho_Takeo / Outro_sabado).
+ *      É uma moto pra ele, do mesmo modelo da do pai, que vendeu a dele e foi embora. Falta o tanque original.
  *
  *  ACONTECIMENTO PRINCIPAL: à noite, a Serena posta a foto da SN de madrugada com um garoto de capuz.
  *    NINGUÉM SABE QUE É O REN (o rosto não aparece). E O KAITO ASSUME: "Era eu." — e a Serena responde que sabe que não era.
@@ -26,12 +26,12 @@
  *      Ryuji: valentão de diretoria, protetor. Blake: sério, judô. Takeo: gentil, moto azul.
  *
  *  PERSONAGENS
- *    Ren, Kaito, Victor, Ryuji, Blake, Takeo, Tio do Kaito, Serena (só mensagem/comentário).
- *    Ren, Victor e Tio do Kaito aparecem com imagem (quem: "ren" / "victor" / "tio_kaito").
+ *    Ren, Kaito, Victor, Takeo, Mãe do Victor, Dono do ferro-velho. Ryuji, Blake e Serena só por mensagem/comentário.
+ *    Ren e Victor aparecem com imagem (quem: "ren" / "victor"). Sem imagem: Mãe do Victor, Dono do ferro-velho.
  *
  *  CENÁRIOS
- *    quarto-sn · cozinha · sala-sn · frente-casa-sn · oficina · dojo · garagem-takeo · rua-padaria ·
- *    loja-lamen · cozinha-sn-noite · quarto-sn-noite · sala-sn-noite. Fim de semana: roupa "fora".
+ *    quarto-sn · cozinha · sala-sn · frente-casa-sn · rua (ônibus, pastel) · galpao (ferro-velho) · quintal-victor (oficina) ·
+ *    frente-casa-sn-tarde · cozinha-sn-noite · quarto-sn-noite · sala-sn-noite. Fim de semana: roupa "fora".
  *
  */
 Roteiro.registrar("capitulo53", {
@@ -146,160 +146,290 @@ Roteiro.registrar("capitulo53", {
     c2_nc1: { tipo: "narracao", texto: "Ele me olha por um tempo longo. Eu sei que ele não acredita. Ele também sabe que eu sei.", proxima: "c2_nc2" },
     c2_nc2: { quem: "kaito", texto: "Tá. Sozinha. ...Liga da próxima vez.", proxima: "c3_01" },
 
-    /* =================== CENA 3 — A TARDE (onde ir?) =================== */
-    c3_01: { tipo: "narracao", cenario: "sala-sn", transicao: "tempo", legenda: "13h — Cena 3", sprite: "ren", texto: "Depois do almoço, eu fico parada no meio da sala, com o celular na mão. Sábado. A tarde inteira livre. Tem convite de todo lado.", proxima: "c3_02" },
-    c3_02: { tipo: "narracao", texto: "O Victor vai estar na oficina com uma moto de cliente que ninguém descobre o barulho. O Blake tem treino aberto no dojô às três. O Takeo vai ligar o motor da moto azul pela primeira vez desde o braço. O Ryuji mandou uma mensagem que só dizia “socorro. carta. diretor.” E a loja do tio do Kaito enche no sábado à tarde.", proxima: "c3_03" },
-    c3_03: { quem: "ren", texto: "Vai. Eu fico bem. Eu tenho o tutorial do cavaleiro.", proxima: "c3_esc2" },
+    /* =================== CENA 3 — O COMBINADO =================== */
+    c3_01: { tipo: "narracao", cenario: "cozinha", transicao: "tempo", legenda: "9h40 — Cena 3", sprite: "ren", texto: "Eu lavo as tigelas devagar, uma de cada vez. Quando eu olho o relógio da cozinha, faltam vinte para as dez. O Victor. O ferro-velho. O pastel. Eu não tinha esquecido. Eu só tinha deixado para depois.", proxima: "c3_02" },
+    c3_02: { caminhos: [
+      { flag: "Outro_sabado", proxima: "c3_o01" }
+    ], proxima: "c3_03" },
+    c3_o01: { tipo: "pensamento", texto: "Eu falei pra ele que esse sábado não dava. Ele respondeu que o ferro-velho não sai do lugar. Ele estava pronto pro não. Ele sempre está.", proxima: "c3_o02" },
+    c3_o02: { tipo: "narracao", texto: "Eu pego o celular. Escrevo. Apago. Escrevo de novo.", proxima: "c3_o03" },
+    c3_o03: { quem: "mensagem", rotulo: "Mensagem — SN", texto: "mudei de ideia. o pastel ainda tá de pé?", proxima: "c3_o04" },
+    c3_o04: { tipo: "narracao", texto: "Um minuto inteiro sem resposta. Depois, os três pontinhos aparecem e somem. Aparecem de novo.", proxima: "c3_o05" },
+    c3_o05: { quem: "mensagem", rotulo: "Mensagem — Victor", texto: "Dez horas. No portão. Eu ia mesmo assim.", proxima: "c3_03" },
+    c3_03: { quem: "eu", texto: "Ren. Eu combinei com o Victor. O ferro-velho da avenida. Às dez.", proxima: "c3_04" },
+    c3_04: { quem: "ren", texto: "Vai.", proxima: "c3_05" },
+    c3_05: { quem: "eu", texto: "Você vai ficar bem sozinho?", proxima: "c3_06" },
+    c3_06: { quem: "ren", texto: "Eu fiquei sozinho a vida inteira. Vai. Leva o celular.", proxima: "c3_07" },
+    c3_07: { tipo: "narracao", texto: "Ele fala isso olhando para o teto, como quem fala do tempo. Eu fico parada no meio da sala um segundo a mais do que devia.", proxima: "c3_esc" },
 
-    // ▶ ESCOLHA 2 — Onde passar a tarde
-    c3_esc2: { sugerir: true, escolhas: [
-      { texto: "A. Ir na oficina do Victor.", proxima: "c4_v01", personagem: "victor", pontos: { victor: 3 }, flags: ["Tarde_Victor"] },
-      { texto: "B. Ir no treino aberto do Blake.", proxima: "c4_b01", personagem: "blake", pontos: { blake: 3 }, flags: ["Tarde_Blake"] },
-      { texto: "C. Ir ver o Takeo ligar a moto.", proxima: "c4_t01", personagem: "takeo", pontos: { takeo: 3 }, flags: ["Tarde_Takeo"] },
-      { texto: "D. Responder o “socorro” do Ryuji.", proxima: "c4_r01", personagem: "ryuji", pontos: { ryuji: 3 }, flags: ["Tarde_Ryuji"] },
-      { texto: "E. Ir ajudar na loja do tio do Kaito.", proxima: "c4_k01", personagem: "kaito", pontos: { kaito: 3 }, flags: ["Tarde_Kaito"] },
-      { texto: "F. Ficar em casa com o Ren.", proxima: "c4_ren01", pontos: {}, flags: ["Tarde_Ren"] }
+    // ▶ ESCOLHA 2 — Antes de sair
+    c3_esc: { escolhas: [
+      { texto: "A. Deixar o remédio separado, com um bilhete.", proxima: "c3_a1", pontos: {}, flags: ["Bilhete_remedio"] },
+      { texto: "B. Deixar o meu celular velho carregando do lado dele.", proxima: "c3_b1", pontos: {}, flags: ["Celular_Ren"] },
+      { texto: "C. “Eu volto antes de escurecer.”", proxima: "c3_c1", pontos: {}, flags: ["Volto_cedo"] }
     ]},
+    c3_a1: { tipo: "narracao", texto: "Eu deixo o remédio das duas em cima da mesa, do lado de um copo d'água, com um bilhete em letra grande: “DUAS HORAS. NÃO ESQUECE.” Ele lê de longe.", proxima: "c3_a2" },
+    c3_a2: { quem: "ren", texto: "Eu sei ler relógio.", proxima: "c3_a3" },
+    c3_a3: { quem: "eu", texto: "Eu sei. O bilhete é pra mim. Pra eu parar de pensar nisso lá.", proxima: "c3_10" },
+    c3_b1: { tipo: "narracao", texto: "Eu coloco o meu celular velho no carregador, do lado do sofá, com o meu número no topo da lista.", proxima: "c3_b2" },
+    c3_b2: { quem: "ren", texto: "Eu não ligo pra ninguém.", proxima: "c3_b3" },
+    c3_b3: { quem: "eu", texto: "Eu não estou pedindo pra você ligar pra ninguém. Estou pedindo pra ligar pra mim.", proxima: "c3_b4" },
+    c3_b4: { tipo: "narracao", texto: "Ele não responde. Mas puxa o carregador um pouco mais para perto do travesseiro.", proxima: "c3_10" },
+    c3_c1: { quem: "eu", texto: "Eu volto antes de escurecer.", proxima: "c3_c2" },
+    c3_c2: { quem: "ren", texto: "Você não me deve horário.", proxima: "c3_c3" },
+    c3_c3: { quem: "eu", texto: "Não é dever. É aviso.", proxima: "c3_c4" },
+    c3_c4: { quem: "ren", texto: "...Antes de escurecer, então.", proxima: "c3_10" },
+    c3_10: { caminhos: [
+      { flag: "Ferro_velho_Takeo", proxima: "c3_t01" }
+    ], proxima: "c3_11" },
+    c3_t01: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "Eu estou indo também! Com a caixa de ferramenta! Ela é pesada! Mas meio-dia eu tenho que voltar, a minha avó vai fazer bolo pra eu ligar a moto!", proxima: "c3_11" },
+    c3_11: { tipo: "narracao", cenario: "rua", transicao: "tempo", legenda: "10h05", sprite: null, texto: "Eu pego o ônibus da esquina. Sábado de manhã, ônibus quase vazio, um senhor dormindo no banco da frente com a cabeça encostada no vidro. A avenida passa devagar: borracharia, igreja, uma loja de colchão com faixa de liquidação desde o ano passado. Eu fico pensando no pote de lámen ainda quente nas minhas mãos. No Ren sozinho no sofá.", proxima: "c3_12" },
+    c3_12: { quem: "mensagem", rotulo: "Mensagem — SN", texto: "tô no ônibus. atrasada uns dez minutos.", proxima: "c3_13" },
+    c3_13: { quem: "mensagem", rotulo: "Mensagem — Victor", texto: "Eu já estou aqui. Eu espero.", proxima: "c3_14" },
+    c3_14: { tipo: "pensamento", texto: "“Eu espero.” O Victor escreve como fala: o mínimo. Mas ele nunca escreve nada que não seja verdade.", proxima: "fv_01" },
 
-    // ---------- Victor: a oficina ----------
-    c4_v01: { tipo: "narracao", cenario: "oficina", transicao: "tempo", legenda: "14h — Oficina", sprite: "victor", texto: "A oficina da mãe do Victor tem cheiro de óleo e de rádio velho tocando baixinho. A placa azul que eu pintei está lá em cima, um pouco torta no final. O Victor está deitado no chão, embaixo de uma moto vermelha, só com as pernas de fora.", proxima: "c4_v02" },
-    c4_v02: { quem: "victor", texto: "Você veio.", proxima: "c4_v03" },
-    c4_v03: { quem: "eu", texto: "Você falou que a porta ficava aberta.", proxima: "c4_v04" },
-    c4_v04: { quem: "victor", texto: "Eu falo isso pra todo mundo. Ninguém vem.", proxima: "c4_v05" },
-    c4_v05: { tipo: "narracao", texto: "Ele sai de baixo da moto, com graxa na bochecha, e liga o motor. Um ronco. E, no meio do ronco, um estalo pequeno, irregular, quase escondido.", proxima: "c4_v06" },
-    c4_v06: { quem: "victor", texto: "Ouviu?", proxima: "c4_vesc" },
-    c4_vesc: { escolhas: [
-      { texto: "A. Fechar os olhos e escutar de verdade. “Vem lá de trás. Do lado esquerdo.”", proxima: "c4_va1", pontos: { victor: 3 }, flags: ["Achou_barulho"] },
-      { texto: "B. “Eu não ouço nada além de moto.”", proxima: "c4_vb1", pontos: { victor: 1 }, flags: [] },
-      { texto: "C. “Você tem graxa na cara.”", proxima: "c4_vc1", pontos: { victor: 2 }, flags: ["Graxa_Victor"] }
+    /* =================== CENA 4 — O FERRO-VELHO =================== */
+    fv_01: { tipo: "narracao", cenario: "galpao", transicao: "tempo", legenda: "10h12 — Cena 4", sprite: "victor", texto: "Eu desço dois pontos depois. O ferro-velho da avenida é um galpão sem parede de um lado, com pilhas de lata, roda empilhada até o teto e um cachorro magro dormindo no sol. Tem cheiro de ferrugem e óleo velho. O Victor está no portão, de pirulito na boca, as mãos no bolso.", proxima: "fv_02" },
+    fv_02: { quem: "victor", texto: "Doze minutos.", proxima: "fv_03" },
+    fv_03: { quem: "eu", texto: "Eu avisei dez.", proxima: "fv_04" },
+    fv_04: { quem: "victor", texto: "Eu sei. Eu contei os dois a mais.", proxima: "fv_05" },
+    fv_05: { quem: "eu", texto: "Você contou?", proxima: "fv_06" },
+    fv_06: { quem: "victor", texto: "Não tinha mais nada pra fazer no portão. Tinha o cachorro. Ele dormiu na metade.", proxima: "fv_07" },
+    fv_07: { caminhos: [
+      { flag: "Ferro_velho_Takeo", proxima: "fv_t01" }
+    ], proxima: "fv_10" },
+    fv_t01: { tipo: "narracao", sprite: "takeo", texto: "Dois minutos depois, o Takeo, correndo pela calçada, com uma caixa de ferramenta vermelha maior que o braço que acabou de sarar.", proxima: "fv_t02" },
+    fv_t02: { quem: "victor", texto: "...Você trouxe lixa.", proxima: "fv_t03" },
+    fv_t03: { quem: "takeo", texto: "Sempre precisa de lixa.", proxima: "fv_t04" },
+    fv_t04: { quem: "victor", texto: "Ninguém lixa nada em ferro-velho, Takeo.", proxima: "fv_t05" },
+    fv_t05: { quem: "takeo", texto: "Então eu carrego. Eu vim pra aprender. E pra carregar.", proxima: "fv_10" },
+    fv_10: { tipo: "narracao", sprite: "victor", texto: "O dono do ferro-velho está numa cadeira de praia, debaixo de um guarda-sol furado, ouvindo jogo num rádio de pilha. Ele levanta o boné quando vê o Victor.", proxima: "fv_11" },
+    fv_11: { quem: "desconhecido", rotulo: "Dono do ferro-velho", texto: "O menino da oficina. Hoje veio com ajudante?", proxima: "fv_12" },
+    fv_12: { quem: "victor", texto: "Ela não é ajudante. Ela é a que escuta.", proxima: "fv_13" },
+    fv_13: { quem: "eu", texto: "A que escuta?", proxima: "fv_14" },
+    fv_14: { quem: "victor", texto: "Você escuta motor. Pouca gente escuta. Hoje eu preciso de alguém que escute lata.", proxima: "fv_15" },
+    fv_15: { tipo: "narracao", texto: "Ele anda pelo ferro-velho como quem conhece o lugar de cor. Passa reto pelos motores, pelos para-choques, pelas rodas. Em cada tanque que encontra, ele bate de leve com o nó do dedo, encosta a orelha, e segue.", proxima: "fv_16" },
+    fv_16: { quem: "eu", texto: "O que você está fazendo?", proxima: "fv_17" },
+    fv_17: { quem: "victor", texto: "Tanque bom tem som de sino. Tanque podre tem som de lata de biscoito. ...Bate nesse.", proxima: "fv_esc" },
+
+    // ▶ ESCOLHA 3 — O som do tanque
+    fv_esc: { escolhas: [
+      { texto: "A. Bater com o nó do dedo e escutar de verdade.", proxima: "fv_a1", pontos: { victor: 3 }, flags: ["Escutou_tanque"] },
+      { texto: "B. Bater com vontade.", proxima: "fv_b1", pontos: { victor: 2 }, flags: ["Amassou_tanque"] },
+      { texto: "C. “Isso é sério ou você está me zoando?”", proxima: "fv_c1", pontos: { victor: 2 }, flags: ["Zoando_Victor"] }
     ]},
-    c4_va1: { tipo: "narracao", texto: "Ele me olha. Desliga o motor. Vai até o lado esquerdo, lá atrás, e passa a mão por baixo do para-lama. Volta com um parafuso solto entre os dedos.", proxima: "c4_va2" },
-    c4_va2: { quem: "victor", texto: "...Três dias. Três dias eu procurei isso. Você achou em dez segundos.", proxima: "c4_va3" },
-    c4_va3: { quem: "eu", texto: "Eu escutei. Você mesmo falou que pouca gente escuta.", proxima: "c4_va4" },
-    c4_va4: { quem: "victor", texto: "Eu não vou contar pra ninguém que você achou. Vou dizer que fui eu. Você vai deixar.", proxima: "c4_v10" },
-    c4_vb1: { quem: "victor", texto: "Normal. Demora. Senta. Me passa a chave dez. A que está com fita vermelha.", proxima: "c4_v10" },
-    c4_vc1: { quem: "victor", texto: "Eu sei. Eu deixo. Cliente confia mais em mecânico sujo.", proxima: "c4_v10" },
-    c4_v10: { tipo: "narracao", texto: "A tarde passa assim. Ele trabalhando, eu passando ferramenta, o rádio tocando música velha. Ele fala pouco. Quando fala, é exato.", proxima: "c4_v11" },
-    c4_v11: { caminhos: [
-      { flag: "Distraiu_Victor", proxima: "c4_v12" },
-      { flag: "Primo_gripado", proxima: "c4_v12" },
-      { flag: "Deixou_ver", proxima: "c4_v12" }
-    ], proxima: "c4_v14" },
-    c4_v12: { quem: "victor", texto: "O cara de ontem. Na lan. Ele está melhor?", proxima: "c4_v13" },
-    c4_v13: { tipo: "narracao", texto: "Eu paro com a chave na mão. Ele não olha para mim. Continua apertando um parafuso, como se tivesse perguntado do tempo.", proxima: "c4_v13b" },
-    c4_v13b: { quem: "victor", texto: "Não precisa falar quem é. Eu só perguntei se ele está melhor.", proxima: "c4_v13c" },
-    c4_v13c: { quem: "eu", texto: "...Está. Um pouco.", proxima: "c4_v13d" },
-    c4_v13d: { quem: "victor", texto: "Bom.", proxima: "c4_v14" },
-    c4_v14: { tipo: "narracao", texto: "Quando eu vou embora, ele está de novo embaixo da moto. Só as pernas de fora. Ele levanta a mão, sem sair, e dá tchau assim.", proxima: "c5_01" },
+    fv_a1: { tipo: "narracao", texto: "Eu bato. Uma vez. Fecho os olhos. O som sai curto, chocho, e morre antes de terminar.", proxima: "fv_a2" },
+    fv_a2: { quem: "eu", texto: "Lata de biscoito.", proxima: "fv_a3" },
+    fv_a3: { quem: "victor", texto: "...É. Lata de biscoito.", proxima: "fv_a4" },
+    fv_a4: { tipo: "narracao", texto: "Ele tira o pirulito da boca e me olha como se eu tivesse acertado de cabeça uma conta difícil.", proxima: "fv_20" },
+    fv_b1: { tipo: "narracao", texto: "Eu bato. Forte demais. O tanque afunda com um barulho seco e fica lá, com a marca do meu dedo no meio.", proxima: "fv_b2" },
+    fv_b2: { quem: "victor", texto: "...Esse não era o que a gente ia levar. Felizmente.", proxima: "fv_b3" },
+    fv_b3: { quem: "eu", texto: "Desculpa. Às vezes eu não sei a minha força.", proxima: "fv_b4" },
+    fv_b4: { quem: "victor", texto: "Eu sei. Bate com o dedo mindinho. Ele é mais fraco.", proxima: "fv_20" },
+    fv_c1: { quem: "victor", texto: "Sério. O meu pai fazia isso. Eu achava que era mágica. Depois eu descobri que era só ouvido.", proxima: "fv_c2" },
+    fv_c2: { tipo: "narracao", texto: "Ele fala do pai como quem fala de uma ferramenta que perdeu: sem drama, mas sabendo exatamente em que gaveta ela ficava.", proxima: "fv_20" },
+    fv_20: { caminhos: [
+      { flag: "Ferro_velho_Takeo", proxima: "fv_t10" }
+    ], proxima: "fv_21" },
+    fv_t10: { tipo: "narracao", sprite: "takeo", texto: "O Takeo bate em todos os tanques do corredor, um por um, com a orelha encostada, muito sério. Depois do décimo, ele levanta a cabeça.", proxima: "fv_t11" },
+    fv_t11: { quem: "takeo", texto: "Todos parecem sino pra mim.", proxima: "fv_t12" },
+    fv_t12: { quem: "victor", texto: "Porque você bate com carinho. Tanque não quer carinho.", proxima: "fv_21" },
+    fv_21: { tipo: "narracao", sprite: "victor", transicao: "tempo", legenda: "11h", texto: "Quase uma hora depois, no fundo do galpão, embaixo de uma pilha de porta de geladeira, ele para. Abaixa. Puxa com as duas mãos. Um tanque amassado, com ferrugem na borda e a tinta quase toda descascada. Dá para ver que um dia foi verde-escuro.", proxima: "fv_22" },
+    fv_22: { tipo: "narracao", texto: "Ele bate com o nó do dedo. O som demora para morrer. Parece sino.", proxima: "fv_23" },
+    fv_23: { tipo: "narracao", texto: "Ele fica agachado, com a mão em cima do tanque, por muito tempo. O pirulito parado na boca. O barulho da avenida lá fora parece longe.", proxima: "fv_24" },
+    fv_24: { quem: "victor", texto: "Era dessa cor.", proxima: "fv_esc2" },
 
-    // ---------- Blake: o dojô ----------
-    c4_b01: { tipo: "narracao", cenario: "dojo", transicao: "tempo", legenda: "15h — Dojô", sprite: "blake", texto: "O dojô fica em cima de uma padaria, no fim da avenida. Tatame verde, janela aberta, cheiro de pão subindo pela escada. Tem oito pessoas, quase todas do primeiro ano. E o Blake, no meio, descalço, sério, com a faixa amarrada.", proxima: "c4_b02" },
-    c4_b02: { quem: "blake", texto: "Você veio. Tira o sapato. Pisa só no tatame.", proxima: "c4_b03" },
-    c4_b03: { tipo: "narracao", texto: "Ele ensina a cair. Uma vez, duas, dez. O braço bate primeiro, o corpo rola, a cabeça não encosta. Eu caio certo na primeira vez. O tatame faz um barulho que não devia fazer. O Blake olha para o tatame. Para mim.", proxima: "c4_b04" },
-    c4_b04: { quem: "blake", texto: "Mais leve. O tatame é novo.", proxima: "c4_b05" },
-    c4_b05: { tipo: "narracao", texto: "No fim do treino, ele chama alguém para fazer dupla de demonstração. Ninguém levanta a mão. Ele olha para mim.", proxima: "c4_besc" },
-    c4_besc: { escolhas: [
-      { texto: "A. Levantar. “Eu faço.”", proxima: "c4_ba1", pontos: { blake: 3 }, flags: ["Dupla_Blake"] },
-      { texto: "B. “Escolhe um deles. Eles vieram pra aprender.”", proxima: "c4_bb1", pontos: { blake: 2 }, flags: ["Escolhe_eles"] },
-      { texto: "C. “Se eu derrubar você na frente deles, você não vai gostar.”", proxima: "c4_bc1", pontos: { blake: 2 }, flags: ["Derrubar_Blake"] }
+    // ▶ ESCOLHA 4 — O tanque
+    fv_esc2: { escolhas: [
+      { texto: "A. “Quando ela ligar, você vai mostrar pra ele?”", proxima: "fv_2a1", pontos: { victor: 2 }, flags: ["Mostrar_pai"] },
+      { texto: "B. “Ela não precisa ser pra ninguém. Pode ser só sua.”", proxima: "fv_2b1", pontos: { victor: 3 }, flags: ["So_sua"] },
+      { texto: "C. Pegar o outro lado do tanque e ajudar a carregar.", proxima: "fv_2c1", pontos: { victor: 3 }, flags: ["Carregou_tanque"] }
     ]},
-    c4_ba1: { tipo: "narracao", texto: "Ele segura a minha manga. Eu seguro a dele. Ele me mostra a entrada, devagar, para todo mundo ver. Eu deixo ele me derrubar. Eu caio certo, leve, do jeito que ele ensinou. Quando eu levanto, ele faz que sim uma vez.", proxima: "c4_ba2" },
-    c4_ba2: { quem: "blake", texto: "Você deixou. Eu senti. ...Obrigado por deixar.", proxima: "c4_b10" },
-    c4_bb1: { tipo: "narracao", texto: "Ele olha para mim. Depois escolhe um menino do primeiro ano, o menor, que levanta tremendo. Ele derruba o menino devagar, com tanto cuidado que parece que está colocando ele no chão.", proxima: "c4_bb2" },
-    c4_bb2: { quem: "blake", texto: "Viu? Você caiu. E levantou. É só isso.", proxima: "c4_b10" },
-    c4_bc1: { quem: "blake", texto: "Eu já caí na frente de muita gente. Mas você tem razão. Hoje não.", proxima: "c4_b10" },
-    c4_b10: { cenario: "rua-padaria", tipo: "narracao", texto: "Na escada, descendo para a padaria, ele compra dois pães de queijo e me dá um sem perguntar.", proxima: "c4_b11" },
-    c4_b11: { quem: "blake", texto: "Você bateu o braço forte demais de novo. Você sempre bate forte quando está com a cabeça em outro lugar.", proxima: "c5_01" },
+    fv_2a1: { quem: "victor", texto: "Eu não sei onde ele mora. Mas eu sei o barulho do motor. Se ele passar perto, ele vai saber.", proxima: "fv_2a2" },
+    fv_2a2: { quem: "eu", texto: "E você quer que ele saiba?", proxima: "fv_2a3" },
+    fv_2a3: { quem: "victor", texto: "...Eu quero que ele escute. Só isso. Depois ele pode ir embora de novo. Ele é bom nisso.", proxima: "fv_30" },
+    fv_2b1: { quem: "victor", texto: "...Ninguém nunca falou isso.", proxima: "fv_2b2" },
+    fv_2b2: { tipo: "narracao", texto: "Ele fica olhando o tanque. Depois limpa a ferrugem da borda com a manga, devagar, como quem tira poeira de foto velha.", proxima: "fv_30" },
+    fv_2c1: { tipo: "narracao", texto: "A gente levanta junto. Eu tomo cuidado para levantar só a minha metade.", proxima: "fv_2c2" },
+    fv_2c2: { quem: "victor", texto: "...Obrigado. Você podia ter levantado sozinha.", proxima: "fv_2c3" },
+    fv_2c3: { quem: "eu", texto: "Podia. Mas o tanque é seu. Eu só ajudo a carregar.", proxima: "fv_30" },
+    fv_30: { tipo: "narracao", texto: "Na saída, o dono do ferro-velho pede oitenta. O Victor oferece trinta. O dono ri. O Victor não ri. Os dois ficam se olhando enquanto o jogo do rádio vai para o intervalo.", proxima: "fv_31" },
+    fv_31: { quem: "desconhecido", rotulo: "Dono do ferro-velho", texto: "Sessenta. É tanque original. Ninguém tem mais isso.", proxima: "fv_32" },
+    fv_32: { quem: "victor", texto: "Por isso ninguém compra. Quarenta.", proxima: "fv_33" },
+    fv_33: { tipo: "narracao", texto: "O dono olha para mim, como se eu fosse a juíza.", proxima: "fv_esc3" },
 
-    // ---------- Takeo: o motor ----------
-    c4_t01: { tipo: "narracao", cenario: "garagem-takeo", transicao: "tempo", legenda: "14h — Garagem do Takeo", sprite: "takeo", texto: "A garagem do Takeo tem cheiro de gasolina e de bolo saindo do forno da cozinha. A moto azul está no meio, sem capa, brilhando. O Takeo está sentado nela, com as duas mãos no guidão, sem ligar.", proxima: "c4_t02" },
-    c4_t02: { quem: "takeo", texto: "Você veio. Eu estou sentado aqui faz vinte minutos.", proxima: "c4_t03" },
-    c4_t03: { quem: "eu", texto: "Sem ligar?", proxima: "c4_t04" },
-    c4_t04: { quem: "takeo", texto: "Sem ligar. A mão fecha no guidão e o braço lembra. Eu solto. Fecho de novo. Lembra de novo.", proxima: "c4_tesc" },
-    c4_tesc: { escolhas: [
-      { texto: "A. Colocar a mão em cima da dele, no guidão. “Liga. Eu estou aqui.”", proxima: "c4_ta1", pontos: { takeo: 3 }, flags: ["Mao_guidao"] },
-      { texto: "B. “Não precisa ser hoje, Takeo.”", proxima: "c4_tb1", pontos: { takeo: 2 }, flags: ["Nao_hoje"] },
-      { texto: "C. “Conta até três. No três você liga.”", proxima: "c4_tc1", pontos: { takeo: 2 }, flags: ["Conta_tres"] }
+    // ▶ ESCOLHA 5 — A pechincha
+    fv_esc3: { escolhas: [
+      { texto: "A. Ficar quieta. O Victor sabe o que está fazendo.", proxima: "fv_3a1", pontos: { victor: 2 }, flags: ["Quieta_pechincha"] },
+      { texto: "B. “Moço, olha a ferrugem na borda. Vai precisar de solda.”", proxima: "fv_3b1", pontos: { victor: 3 }, flags: ["Ferrugem_borda"] },
+      { texto: "C. Tirar dez reais da mochila e completar.", proxima: "fv_3c1", pontos: { victor: 2 }, flags: ["Completou_dez"] }
     ]},
-    c4_ta1: { tipo: "narracao", texto: "Eu coloco a mão em cima da dele, no guidão, só para ele saber que tem alguém ali. Ele respira fundo. Gira a chave. O motor pega. Ronca. A garagem inteira treme. Ele não solta.", proxima: "c4_t10" },
-    c4_tb1: { tipo: "narracao", texto: "Ele fica quieto. Depois balança a cabeça, devagar.", proxima: "c4_tb2" },
-    c4_tb2: { quem: "takeo", texto: "Precisa. Se não for hoje, vai ser nunca. Eu me conheço.", proxima: "c4_tb3" },
-    c4_tb3: { tipo: "narracao", texto: "Ele gira a chave. O motor pega. Ronca. Ele não solta.", proxima: "c4_t10" },
-    c4_tc1: { quem: "eu", texto: "Um. Dois...", proxima: "c4_tc2" },
-    c4_tc2: { tipo: "narracao", texto: "No dois, ele liga. Sem esperar o três. O motor pega e ronca, e ele ri de nervoso.", proxima: "c4_tc3" },
-    c4_tc3: { quem: "takeo", texto: "Eu não ia aguentar o três.", proxima: "c4_t10" },
-    c4_t10: { tipo: "narracao", texto: "Ele deixa o motor ligado um minuto inteiro, de olho fechado, com as duas mãos no guidão. Quando desliga, o braço está tremendo. Mas ele está sorrindo. Da cozinha, uma voz de senhora grita que o bolo saiu.", proxima: "c4_t11" },
-    c4_t11: { quem: "takeo", texto: "A minha avó fez bolo pra comemorar. Ela fez antes de eu ligar. Ela sabia que eu ia ligar. Fica pro bolo. Ele vai estar afundado no meio. Ele sempre afunda.", proxima: "c5_01" },
+    fv_3a1: { tipo: "narracao", texto: "Eu fico quieta. O Victor também. O silêncio dura até o rádio voltar do intervalo. O dono suspira.", proxima: "fv_3a2" },
+    fv_3a2: { quem: "desconhecido", rotulo: "Dono do ferro-velho", texto: "Quarenta e cinco. E leva esse menino daqui antes que ele me deixe sem nada.", proxima: "fv_40" },
+    fv_3b1: { quem: "eu", texto: "Moço, olha a ferrugem na borda. Vai precisar de solda.", proxima: "fv_3b2" },
+    fv_3b2: { tipo: "narracao", texto: "O Victor me olha de lado. O canto da boca dele sobe meio milímetro.", proxima: "fv_3b3" },
+    fv_3b3: { quem: "desconhecido", rotulo: "Dono do ferro-velho", texto: "...Quarenta. Vocês dois juntos são piores que fiscal.", proxima: "fv_40" },
+    fv_3c1: { tipo: "narracao", texto: "Eu tiro dez reais da mochila e coloco na mão do Victor. Ele olha o dinheiro como se fosse uma peça que ele não sabe onde encaixa.", proxima: "fv_3c2" },
+    fv_3c2: { quem: "victor", texto: "Não precisa.", proxima: "fv_3c3" },
+    fv_3c3: { quem: "eu", texto: "Eu sei. É pelo pastel que você vai pagar sem me deixar pagar.", proxima: "fv_3c4" },
+    fv_3c4: { quem: "victor", texto: "...Você está aprendendo rápido.", proxima: "fv_40" },
+    fv_40: { caminhos: [
+      { flag: "Ferro_velho_Takeo", proxima: "fv_t20" }
+    ], proxima: "ps_01" },
+    fv_t20: { tipo: "narracao", sprite: "takeo", texto: "O Takeo olha o celular e arregala os olhos.", proxima: "fv_t21" },
+    fv_t21: { quem: "takeo", texto: "É meio-dia! A minha avó! Eu tenho que ligar a moto antes do bolo, ela já fez o bolo pra comemorar!", proxima: "fv_t22" },
+    fv_t22: { tipo: "narracao", texto: "Ele deixa a caixa de ferramenta no chão, faz uma reverência rápida para o dono do ferro-velho, que não entende nada, e sai correndo pela calçada.", proxima: "fv_t23" },
+    fv_t23: { quem: "victor", sprite: "victor", texto: "...Ele esqueceu a caixa.", proxima: "fv_t24" },
+    fv_t24: { quem: "eu", texto: "Ele vai lembrar no meio do caminho.", proxima: "fv_t25" },
+    fv_t25: { tipo: "narracao", texto: "Ele lembra no meio do quarteirão. Volta correndo. Pega a caixa. Vai de novo.", proxima: "ps_01" },
 
-    // ---------- Ryuji: a carta ----------
-    c4_r01: { tipo: "narracao", cenario: "rua-padaria", transicao: "tempo", legenda: "14h — Padaria da esquina", sprite: "ryuji", texto: "O Ryuji está na mesa do fundo da padaria, com a Relâmpago estacionada na calçada, uma folha de caderno amassada na frente dele e três canetas mordidas.", proxima: "c4_r02" },
-    c4_r02: { quem: "ryuji", texto: "O diretor quer uma carta. Explicando. Por escrito. Eu sei explicar com a mão. Com caneta eu não sei.", proxima: "c4_r03" },
-    c4_r03: { tipo: "narracao", texto: "Eu leio o que ele escreveu. Uma linha só: “Ele mereceu.”", proxima: "c4_r04" },
-    c4_r04: { quem: "eu", texto: "Ryuji. Você não pode escrever “ele mereceu”.", proxima: "c4_r05" },
-    c4_r05: { quem: "ryuji", texto: "Mas ele mereceu.", proxima: "c4_resc" },
-    c4_resc: { escolhas: [
-      { texto: "A. Escrever junto. “Começa contando o que ele falou da Hana.”", proxima: "c4_ra1", pontos: { ryuji: 3 }, flags: ["Carta_junto"] },
-      { texto: "B. “Escreve a verdade. Que você não encostou nele.”", proxima: "c4_rb1", pontos: { ryuji: 2 }, flags: ["Carta_verdade"] },
-      { texto: "C. “Deixa eu escrever e você assina.”", proxima: "c4_rc1", pontos: { ryuji: 1 }, flags: ["Carta_eu"] }
+    /* =================== CENA 5 — O PASTEL =================== */
+    ps_01: { tipo: "narracao", cenario: "rua", transicao: "tempo", legenda: "12h20 — Cena 5", sprite: "victor", texto: "Na barraca de pastel do lado do portão: banco de plástico, toldo listrado, óleo chiando. O tanque fica no chão, entre os nossos pés, como um terceiro cliente. O Victor pede carne com queijo sem perguntar o que eu quero. É o que eu ia pedir. Quando eu vou pegar o dinheiro, ele já pagou.", proxima: "ps_02" },
+    ps_02: { quem: "eu", texto: "Como você sabia que eu ia pedir carne com queijo?", proxima: "ps_03" },
+    ps_03: { quem: "victor", texto: "Na cantina, toda quinta, você olha o de frango, pensa, e pega o de carne com queijo. Eu fico na fila atrás de você.", proxima: "ps_04" },
+    ps_04: { quem: "eu", texto: "Você presta atenção em tudo?", proxima: "ps_05" },
+    ps_05: { quem: "victor", texto: "Não. Só no que faz barulho diferente.", proxima: "ps_06" },
+    ps_06: { tipo: "pensamento", texto: "Eu não sei se isso é um elogio. Com o Victor, quase nunca dá pra saber. Eu decido que é.", proxima: "ps_07" },
+    ps_07: { tipo: "narracao", texto: "A gente come olhando a avenida. O óleo do pastel escorre pelo pulso dele e ele limpa na calça sem cerimônia. O cachorro magro do ferro-velho acorda, atravessa a calçada e senta do lado do tanque, olhando para o pastel do Victor.", proxima: "ps_08" },
+    ps_08: { quem: "victor", texto: "Não. ...Não. Você já comeu hoje, eu vi o pote.", proxima: "ps_09" },
+    ps_09: { tipo: "narracao", texto: "Ele dá a borda inteira para o cachorro mesmo assim.", proxima: "ps_10" },
+    ps_10: { quem: "eu", texto: "Você é mole com cachorro.", proxima: "ps_11" },
+    ps_11: { quem: "victor", texto: "Eu sou mole com quem fica esperando no portão. Eu sei como é.", proxima: "ps_12" },
+    ps_12: { tipo: "narracao", texto: "Ele fala isso e muda de assunto na mesma hora, apontando o tanque com o queixo.", proxima: "ps_13" },
+    ps_13: { quem: "victor", texto: "Ela vai ser verde. Igual era. Eu tenho o nome da tinta anotado faz dois anos.", proxima: "ps_esc" },
+
+    // ▶ ESCOLHA 6 — No pastel
+    ps_esc: { escolhas: [
+      { texto: "A. “Ela vai ter nome? Moto tem que ter nome.”", proxima: "ps_a1", pontos: { victor: 3 }, flags: ["Nome_moto"] },
+      { texto: "B. “Me conta do seu pai. Só se você quiser.”", proxima: "ps_b1", pontos: { victor: 2 }, flags: ["Pai_Victor"] },
+      { texto: "C. “Quando ela ligar, eu quero estar lá.”", proxima: "ps_c1", pontos: { victor: 3 }, flags: ["Estar_la"] }
     ]},
-    c4_ra1: { tipo: "narracao", texto: "A gente escreve junto. Ele fala, eu ajudo a colocar em frase. Quando ele fala da Hana, a voz dele muda. Fica baixa. Ele escreve essa parte sozinho, devagar, com a letra torta, apertando a caneta.", proxima: "c4_ra2" },
-    c4_ra2: { quem: "ryuji", texto: "...Ficou bom. Ficou parecendo que eu sou uma pessoa.", proxima: "c4_ra3" },
-    c4_ra3: { quem: "eu", texto: "Você é uma pessoa, Ryuji.", proxima: "c4_ra4" },
-    c4_ra4: { quem: "ryuji", texto: "Não conta pra ninguém.", proxima: "c4_r10" },
-    c4_rb1: { quem: "ryuji", texto: "Ninguém vai acreditar. Eu sou o Ryuji. Ninguém acredita no Ryuji.", proxima: "c4_rb2" },
-    c4_rb2: { quem: "eu", texto: "Eu acredito. Escreve.", proxima: "c4_rb3" },
-    c4_rb3: { tipo: "narracao", texto: "Ele me olha por um tempo. Depois pega a caneta menos mordida e escreve. Três linhas. Sem nenhum palavrão. É um recorde.", proxima: "c4_r10" },
-    c4_rc1: { quem: "ryuji", texto: "Não. O diretor conhece a minha letra. Ela é horrível. Se vier bonita, ele vai saber que não fui eu. ...Mas fica do lado. Me fala as palavras.", proxima: "c4_r10" },
-    c4_r10: { tipo: "narracao", texto: "Na saída da padaria, ele dobra a carta em quatro e guarda no bolso de dentro da jaqueta, como quem guarda dinheiro.", proxima: "c4_r11" },
-    c4_r11: { quem: "ryuji", texto: "Se a Hana perguntar, eu tava aqui comendo pão. Sozinho. Te devo uma.", proxima: "c5_01" },
+    ps_a1: { quem: "victor", texto: "A do meu pai não tinha. Ele chamava de “ela”.", proxima: "ps_a2" },
+    ps_a2: { quem: "eu", texto: "Então a sua vai ter.", proxima: "ps_a3" },
+    ps_a3: { quem: "victor", texto: "...Você escolhe. Mas não pode ser nome de gente. Nem de comida. Nem Relâmpago, porque o Ryuji processa.", proxima: "ps_a4" },
+    ps_a4: { quem: "eu", texto: "Caramelo.", proxima: "ps_a5" },
+    ps_a5: { quem: "victor", texto: "Já é do cachorro.", proxima: "ps_a6" },
+    ps_a6: { quem: "eu", texto: "Sino. Porque ela é o único tanque que tocou.", proxima: "ps_a7" },
+    ps_a7: { tipo: "narracao", texto: "Ele para de mastigar. Fica um tempo olhando o tanque no chão.", proxima: "ps_a8" },
+    ps_a8: { quem: "victor", texto: "...Sino. Tá. Mas eu não vou falar isso em voz alta na frente do Ryuji.", proxima: "ps_a9" },
+    ps_a9: { tipo: "narracao", texto: "E ele ri. Baixinho, pelo nariz, com o pastel na mão. É raro o Victor rir. Eu guardo.", proxima: "ps_20" },
+    ps_b1: { tipo: "narracao", texto: "Ele fica quieto muito tempo. Mastiga. Engole.", proxima: "ps_b2" },
+    ps_b2: { quem: "victor", texto: "Ele consertava tudo. Rádio, ventilador, a moto dos vizinhos. Menos o que estava dentro de casa.", proxima: "ps_b3" },
+    ps_b3: { quem: "victor", texto: "Um dia ele vendeu a moto. Eu achei que era pra pagar conta. Na semana seguinte, ele foi embora. Eu fiquei olhando o lugar na garagem onde ela ficava. Tinha uma mancha de óleo no chão. A minha mãe nunca lavou.", proxima: "ps_b4" },
+    ps_b4: { quem: "eu", texto: "Victor...", proxima: "ps_b5" },
+    ps_b5: { quem: "victor", texto: "Por isso eu quero ela de volta. Não ele. Ela. Pra mancha ter dona de novo.", proxima: "ps_20" },
+    ps_c1: { quem: "victor", texto: "...Vai demorar. Meses. Falta carburador, falta banco, falta quase tudo.", proxima: "ps_c2" },
+    ps_c2: { quem: "eu", texto: "Eu espero.", proxima: "ps_c3" },
+    ps_c3: { tipo: "narracao", texto: "Ele para de mastigar.", proxima: "ps_c4" },
+    ps_c4: { quem: "victor", texto: "Ninguém espera nada meu.", proxima: "ps_c5" },
+    ps_c5: { quem: "eu", texto: "Eu espero. Eu tenho tempo.", proxima: "ps_c6" },
+    ps_c6: { quem: "victor", texto: "...Então você vai ser a primeira a ouvir. Antes da minha mãe. Ela vai brigar. Eu aguento.", proxima: "ps_20" },
+    ps_20: { caminhos: [
+      { flag: "Distraiu_Victor", proxima: "ps_21" },
+      { flag: "Primo_gripado", proxima: "ps_21" },
+      { flag: "Deixou_ver", proxima: "ps_21" }
+    ], proxima: "ps_30" },
+    ps_21: { quem: "victor", texto: "O cara de ontem. Na lan. Ele está melhor?", proxima: "ps_22" },
+    ps_22: { tipo: "narracao", texto: "Eu paro com o pastel na mão. Ele não olha para mim. Continua olhando a avenida, como se tivesse perguntado do tempo.", proxima: "ps_23" },
+    ps_23: { quem: "victor", texto: "Não precisa falar quem é. Eu só perguntei se ele está melhor.", proxima: "ps_24" },
+    ps_24: { quem: "eu", texto: "...Está. Um pouco.", proxima: "ps_25" },
+    ps_25: { quem: "victor", texto: "Bom.", proxima: "ps_26" },
+    ps_26: { tipo: "pensamento", texto: "Ele sabe. Eu não sei quanto. Mas ele não pergunta mais nada, e isso diz mais do que qualquer pergunta.", proxima: "ps_30" },
+    ps_30: { tipo: "narracao", texto: "Quando o pastel acaba, ele levanta, pega o tanque e coloca debaixo do braço.", proxima: "ps_31" },
+    ps_31: { quem: "victor", texto: "Eu vou levar pra oficina. A minha mãe quer te ver. Ela falou que, se eu fosse no ferro-velho com você e não te levasse lá, eu não entrava em casa.", proxima: "ps_32" },
+    ps_32: { quem: "eu", texto: "Ela falou isso?", proxima: "ps_33" },
+    ps_33: { quem: "victor", texto: "Ela falou pior. Eu traduzi.", proxima: "of_01" },
 
-    // ---------- Kaito: a loja ----------
-    c4_k01: { tipo: "narracao", cenario: "loja-lamen", transicao: "tempo", legenda: "14h — Loja de lámen", sprite: "kaito", texto: "A loja de lámen do tio do Kaito no sábado à tarde é vapor, barulho de panela e cliente esperando na calçada. O tio está no balcão, cantando. O Kaito está na cozinha, de toalha no ombro, com cara de quem não dormiu.", proxima: "c4_k02" },
-    c4_k02: { quem: "tio_kaito", texto: "A MENINA DO LÁMEN! Kaito, olha quem veio! Avental! Dá um avental pra ela!", proxima: "c4_k03" },
-    c4_k03: { quem: "kaito", texto: "Ela não veio trabalhar, tio.", proxima: "c4_k04" },
-    c4_k04: { quem: "eu", texto: "Eu vim trabalhar, sim.", proxima: "c4_k05" },
-    c4_k05: { tipo: "narracao", texto: "O Kaito me olha. Depois tira a toalha do próprio ombro e coloca no meu. O tio grita de alegria.", proxima: "c4_kesc" },
-    c4_kesc: { escolhas: [
-      { texto: "A. Ficar no balcão anotando pedido com o tio.", proxima: "c4_ka1", pontos: { kaito: 2 }, flags: ["Balcao_tio"] },
-      { texto: "B. Ficar na cozinha lavando tigela do lado do Kaito.", proxima: "c4_kb1", pontos: { kaito: 3 }, flags: ["Cozinha_Kaito"] },
-      { texto: "C. Mandar o Kaito dormir dez minutos e cobrir ele.", proxima: "c4_kc1", pontos: { kaito: 3 }, flags: ["Cobriu_Kaito"] }
+    /* =================== CENA 6 — A OFICINA =================== */
+    of_01: { tipo: "narracao", cenario: "quintal-victor", transicao: "tempo", legenda: "13h30 — Cena 6", sprite: null, texto: "A rua das oficinas está do mesmo jeito: asfalto manchado de óleo, a loja de chaveiros do outro lado, o cachorro de pelúcia pendurado na porta. A placa azul está lá em cima. Um pouco torta no final. Eu sei exatamente qual letra.", proxima: "of_02" },
+    of_02: { tipo: "narracao", foto: "caramelo", texto: "O Caramelo me vê da calçada e vem correndo, com o rabo batendo em tudo. Ele pula em mim, depois no tanque, depois em mim de novo.", proxima: "of_03" },
+    of_03: { quem: "victor", texto: "Ele gosta mais de você do que de mim.", proxima: "of_04" },
+    of_04: { quem: "eu", texto: "Ele gosta de todo mundo.", proxima: "of_05" },
+    of_05: { quem: "victor", texto: "Não. Ele rosnou pro Ryuji.", proxima: "of_06" },
+    of_06: { quem: "desconhecido", rotulo: "Mãe do Victor", texto: "É ELA! A PADROEIRA! Victor, por que você não avisou que ela vinha? Eu estou de macacão!", proxima: "of_07" },
+    of_07: { quem: "victor", texto: "Você sempre está de macacão.", proxima: "of_08" },
+    of_08: { quem: "desconhecido", rotulo: "Mãe do Victor", texto: "Exatamente por isso! Entra, minha filha. Senta. Já almoçou? Pastel não é almoço. Pastel é lanche. Eu tenho arroz.", proxima: "of_09" },
+    of_09: { tipo: "narracao", texto: "Na parede da oficina, do lado do quadro de ferramentas, tem uma foto minha. Do dia da placa: eu com a manga azul, olhando para cima. Alguém colocou uma moldura de plástico dourado.", proxima: "of_10" },
+    of_10: { quem: "eu", texto: "Victor. Tem uma foto minha na parede.", proxima: "of_11" },
+    of_11: { quem: "victor", texto: "Eu avisei.", proxima: "of_12" },
+    of_12: { quem: "desconhecido", rotulo: "Mãe do Victor", texto: "Desde a placa, a oficina não parou. Três carros na semana. Duas motos. Um cortador de grama, que eu não sei consertar, mas consertei. Você dá sorte.", proxima: "of_13" },
+    of_13: { tipo: "narracao", texto: "Ela me dá um prato de arroz com feijão que eu não pedi, e eu como inteiro, porque não tem como dizer não para essa mulher. O Victor encosta na bancada e come uma colherada direto da panela. Ela bate na mão dele com o pano de prato sem nem olhar.", proxima: "of_14" },
+    of_14: { quem: "desconhecido", rotulo: "Mãe do Victor", texto: "E já que você está aqui: aquela vermelha está com um estalo que ninguém acha. Três dias. O Victor já deitou embaixo dela tantas vezes que eu vou cobrar aluguel.", proxima: "of_15" },
+    of_15: { tipo: "narracao", sprite: "victor", texto: "O Victor deita no chão, embaixo da moto vermelha, só com as pernas de fora. Depois sai, com graxa na bochecha, e liga o motor. Um ronco. E, no meio do ronco, um estalo pequeno, irregular, quase escondido.", proxima: "of_16" },
+    of_16: { quem: "victor", texto: "Ouviu?", proxima: "of_esc" },
+
+    // ▶ ESCOLHA 7 — O estalo
+    of_esc: { escolhas: [
+      { texto: "A. Fechar os olhos e escutar de verdade. “Vem lá de trás. Do lado esquerdo.”", proxima: "of_a1", pontos: { victor: 3 }, flags: ["Achou_barulho"] },
+      { texto: "B. “Eu não ouço nada além de moto.”", proxima: "of_b1", pontos: { victor: 1 }, flags: [] },
+      { texto: "C. “Você tem graxa na cara.”", proxima: "of_c1", pontos: { victor: 2 }, flags: ["Graxa_Victor"] }
     ]},
-    c4_ka1: { tipo: "narracao", texto: "O tio me ensina a anotar pedido com abreviação que só ele entende. Eu erro três. Ele canta mais alto para os clientes não perceberem. Da cozinha, eu ouço o Kaito rindo pelo nariz.", proxima: "c4_k10" },
-    c4_kb1: { tipo: "narracao", texto: "A gente lava tigela lado a lado, sem falar, com o vapor subindo. Ele lava, eu enxáguo. Em uma hora, a pilha some. Ele olha para a pia vazia como se fosse um milagre.", proxima: "c4_kb2" },
-    c4_kb2: { quem: "kaito", texto: "Sábado nunca fica vazio assim. Nunca.", proxima: "c4_k10" },
-    c4_kc1: { quem: "eu", texto: "Dorme dez minutos. No banquinho. Eu lavo.", proxima: "c4_kc2" },
-    c4_kc2: { quem: "kaito", texto: "Eu não durmo em banquinho.", proxima: "c4_kc3" },
-    c4_kc3: { tipo: "narracao", texto: "Dois minutos depois, ele está dormindo no banquinho, encostado na parede, de braço cruzado. O tio passa, vê, olha para mim e coloca o dedo na frente da boca. Ele canta mais baixo o resto da tarde.", proxima: "c4_k10" },
-    c4_k10: { quem: "tio_kaito", texto: "Volta sempre, menina! O Kaito fica menos emburrado quando você está aqui!", proxima: "c4_k11" },
-    c4_k11: { quem: "kaito", texto: "Tio.", proxima: "c5_01" },
+    of_a1: { tipo: "narracao", texto: "Ele me olha. Desliga o motor. Vai até o lado esquerdo, lá atrás, e passa a mão por baixo do para-lama. Volta com um parafuso solto entre os dedos.", proxima: "of_a2" },
+    of_a2: { quem: "victor", texto: "...Três dias. Três dias eu procurei isso. Você achou em dez segundos.", proxima: "of_a3" },
+    of_a3: { quem: "eu", texto: "Eu escutei. Você mesmo falou que pouca gente escuta.", proxima: "of_a4" },
+    of_a4: { quem: "victor", texto: "Eu não vou contar pra ninguém que você achou. Vou dizer que fui eu. Você vai deixar.", proxima: "of_a5" },
+    of_a5: { quem: "desconhecido", rotulo: "Mãe do Victor", texto: "EU OUVI, VICTOR.", proxima: "of_20" },
+    of_b1: { quem: "victor", texto: "Normal. Demora. Senta. Me passa a chave dez. A que está com fita vermelha.", proxima: "of_20" },
+    of_c1: { quem: "victor", texto: "Eu sei. Eu deixo. Cliente confia mais em mecânico sujo.", proxima: "of_20" },
+    of_20: { tipo: "narracao", transicao: "tempo", legenda: "15h30", texto: "Depois, a gente lixa o tanque no quintal da oficina, sentados em dois baldes virados. Eu de um lado, ele do outro. A ferrugem sai em pó laranja e gruda no meu braço até o cotovelo. Embaixo, aparece um pedaço do verde-escuro antigo, do tamanho de uma moeda.", proxima: "of_21" },
+    of_21: { quem: "victor", texto: "Ali. Viu? A cor de verdade.", proxima: "of_22" },
+    of_22: { tipo: "narracao", texto: "Ele passa o dedo em cima do verde, devagar. O rádio toca música velha. A mãe dele canta junto do outro lado da oficina, errando a letra de propósito.", proxima: "of_23" },
+    of_23: { tipo: "narracao", texto: "A tarde passa assim. Ele trabalhando, eu passando ferramenta, o rádio tocando. Ele fala pouco. Quando fala, é exato.", proxima: "of_24" },
+    of_24: { quem: "victor", texto: "Você está com ferrugem no nariz.", proxima: "of_25" },
+    of_25: { quem: "eu", texto: "E você está com graxa na cara desde as duas, e eu não falei nada.", proxima: "of_26" },
+    of_26: { quem: "victor", texto: "Faz parte do uniforme.", proxima: "of_esc2" },
 
-    // ---------- Ren: em casa ----------
-    c4_ren01: { tipo: "narracao", cenario: "sala-sn", transicao: "tempo", legenda: "14h — 407", sprite: "ren", texto: "Eu sento no chão da sala, encostada no sofá. O Ren abaixa o celular com o tutorial do cavaleiro e me olha como quem não esperava companhia.", proxima: "c4_ren02" },
-    c4_ren02: { quem: "ren", texto: "Você tinha convite de todo mundo.", proxima: "c4_ren03" },
-    c4_ren03: { quem: "eu", texto: "Eu sei.", proxima: "c4_ren04" },
-    c4_ren04: { quem: "ren", texto: "E ficou aqui.", proxima: "c4_ren05" },
-    c4_ren05: { quem: "eu", texto: "Fiquei. Me ensina o cavaleiro. Eu jogo de arqueira. Nunca joguei de cavaleiro.", proxima: "c4_renesc" },
-    c4_renesc: { escolhas: [
-      { texto: "A. Jogar no celular, um de cada vez, até ele ganhar dela.", proxima: "c4_rena1", pontos: {}, flags: ["Ren_ganhou_dela"] },
-      { texto: "B. Perguntar da casa dele. “Quem é a gente da sua casa?”", proxima: "c4_renb1", pontos: {}, flags: ["Casa_Ren"] },
-      { texto: "C. Não jogar nada. Ver um filme qualquer na TV, sem som, com legenda.", proxima: "c4_renc1", pontos: {}, flags: ["Filme_Ren"] }
+    // ▶ ESCOLHA 8 — No fim da tarde
+    of_esc2: { escolhas: [
+      { texto: "A. “Me ensina a trocar uma vela de motor.”", proxima: "of_2a1", pontos: { victor: 3 }, flags: ["Aprendeu_vela"] },
+      { texto: "B. Tirar uma foto do tanque com o pedaço verde. “Pra comparar depois.”", proxima: "of_2b1", pontos: { victor: 2 }, flags: ["Foto_tanque"] },
+      { texto: "C. Ficar com o Caramelo enquanto o Victor termina.", proxima: "of_2c1", pontos: { victor: 2 }, flags: ["Caramelo_tarde"] }
     ]},
-    c4_rena1: { tipo: "narracao", texto: "A gente passa o celular de mão em mão a tarde inteira. Ele morre muito. Eu morro pouco. Lá pelas cinco, ele me ganha numa partida. Ele não comemora. Só devolve o celular, muito sério.", proxima: "c4_rena2" },
-    c4_rena2: { quem: "ren", texto: "Você deixou.", proxima: "c4_rena3" },
-    c4_rena3: { quem: "eu", texto: "Eu não deixei.", proxima: "c4_rena4" },
-    c4_rena4: { quem: "ren", texto: "...Então eu ganhei de você. Eu vou lembrar disso.", proxima: "c5_01" },
-    c4_renb1: { tipo: "narracao", texto: "Ele fica quieto muito tempo. A TV sem som pisca na cara dele.", proxima: "c4_renb2" },
-    c4_renb2: { quem: "ren", texto: "Gente que trabalha pro meu pai. Ele não bate. Ele manda. É diferente. É pior.", proxima: "c4_renb3" },
-    c4_renb3: { quem: "eu", texto: "Por quê?", proxima: "c4_renb4" },
-    c4_renb4: { quem: "ren", texto: "Porque eu falei não pra ele. Uma vez. Foi a primeira.", proxima: "c4_renb5" },
-    c4_renb5: { tipo: "narracao", texto: "Ele não fala mais nada. Eu também não pergunto. Mas a tarde inteira, ele fica sentado mais perto da ponta do sofá onde eu estou encostada.", proxima: "c5_01" },
-    c4_renc1: { tipo: "narracao", texto: "Um filme antigo, de detetive, com legenda. Sem som. A gente não sabe o nome. Na metade, ele começa a adivinhar quem é o culpado. Erra. Eu erro também. No fim, era o mordomo.", proxima: "c4_renc2" },
-    c4_renc2: { quem: "ren", texto: "Sempre é o mordomo.", proxima: "c4_renc3" },
-    c4_renc3: { quem: "eu", texto: "Você falou que era a mulher de chapéu.", proxima: "c4_renc4" },
-    c4_renc4: { quem: "ren", texto: "Ela era suspeita. Ninguém usa chapéu sem motivo.", proxima: "c5_01" },
+    of_2a1: { tipo: "narracao", texto: "Ele me ensina sem pressa. Onde encaixa a chave, para que lado gira, quanto aperta. “Quando parar de girar fácil, mais um quarto. Só um quarto.” Eu aperto um quarto. Ele confere com a mão e não mexe em nada.", proxima: "of_2a2" },
+    of_2a2: { quem: "victor", texto: "Primeira vela. Agora você é perigosa.", proxima: "of_2a3" },
+    of_2a3: { quem: "desconhecido", rotulo: "Mãe do Victor", texto: "Eu sempre soube que ela era perigosa! Desde a placa!", proxima: "vt_01" },
+    of_2b1: { tipo: "narracao", texto: "Eu tiro a foto. O tanque laranja de ferrugem, com o círculo verde no meio, como um olho.", proxima: "of_2b2" },
+    of_2b2: { quem: "victor", texto: "Me manda.", proxima: "of_2b3" },
+    of_2b3: { quem: "eu", texto: "Pra quê?", proxima: "of_2b4" },
+    of_2b4: { quem: "victor", texto: "Pra eu lembrar como ela era quando ninguém acreditava nela.", proxima: "vt_01" },
+    of_2c1: { tipo: "narracao", texto: "Eu sento no chão da garagem e o Caramelo deita em cima dos meus pés, com o peso inteiro, como quem decide que eu não vou mais a lugar nenhum. Em dez minutos ele está roncando.", proxima: "of_2c2" },
+    of_2c2: { quem: "victor", texto: "Agora ele não deixa você ir embora. Problema seu.", proxima: "of_2c3" },
+    of_2c3: { quem: "eu", texto: "Ele ronca.", proxima: "of_2c4" },
+    of_2c4: { quem: "victor", texto: "Puxou a minha mãe. Não conta pra ela.", proxima: "vt_01" },
 
-    /* =================== CENA 5 — A NOITE =================== */
-    c5_01: { tipo: "narracao", cenario: "cozinha-sn-noite", transicao: "tempo", legenda: "Sábado, 21h — Cena 5", sprite: "ren", texto: "À noite, a casa está quieta. Eu e o Ren na cozinha, com dois copos de leite morno. Lá fora, uma moto passa longe.", proxima: "c5_02" },
+    /* =================== A VOLTA =================== */
+    vt_01: { tipo: "narracao", cenario: "rua", transicao: "tempo", legenda: "17h40", sprite: "victor", texto: "Ele me leva até o ponto a pé, empurrando a moto vermelha do cliente com o motor desligado, porque precisa testar o freio na descida. A rua das oficinas vai fechando as portas, uma por uma. O céu fica cor de ferrugem também.", proxima: "vt_02" },
+    vt_02: { quem: "victor", texto: "Obrigado. Pelo tanque.", proxima: "vt_03" },
+    vt_03: { quem: "eu", texto: "Eu só bati numa lata.", proxima: "vt_04" },
+    vt_04: { quem: "victor", texto: "Você veio. O resto é lata.", proxima: "vt_05" },
+    vt_05: { tipo: "narracao", texto: "O ônibus aparece na esquina. Ele levanta a mão antes de mim, para o motorista ver. Quando eu subo, ele já está virando a moto para voltar, sem tchau, do jeito que ele sempre vai. Mas, pela janela, eu vejo ele parar na esquina e olhar para trás. Uma vez. Só uma.", proxima: "vt_06" },
+    vt_06: { tipo: "narracao", sprite: null, texto: "No ônibus, eu abro o celular. A tarde de todo mundo chegou de uma vez.", proxima: "vt_07" },
+    vt_07: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "[áudio de 40 segundos: um motor ligando, alguém gritando, e uma senhora dizendo que o bolo afundou] ELA LIGOU.", proxima: "vt_08" },
+    vt_08: { quem: "mensagem", rotulo: "Mensagem — Ryuji", texto: "socorro. carta. diretor. ...deixa. o Blake me ajudou. ficou parecendo que eu sou uma pessoa. não conta pra ninguém.", proxima: "vt_09" },
+    vt_09: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "Treino aberto hoje. Um menino do primeiro ano caiu certo na primeira vez. Lembrei de você.", proxima: "vt_10" },
+    vt_10: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Sábado lotado. O tio cantou a tarde inteira. Eu lavei cento e quarenta tigelas.", proxima: "vt_esc" },
+
+    // ▶ ESCOLHA 9 — Quem responder primeiro
+    vt_esc: { escolhas: [
+      { texto: "A. O Takeo. “Eu ouvi o motor daqui. Parabéns.”", proxima: "vt_a1", pontos: { takeo: 2 }, flags: ["Respondeu_Takeo_53"] },
+      { texto: "B. O Ryuji. “Eu sempre soube que você era uma pessoa.”", proxima: "vt_b1", pontos: { ryuji: 2 }, flags: ["Respondeu_Ryuji_53"] },
+      { texto: "C. O Kaito. “Cento e quarenta?? Dorme.”", proxima: "vt_c1", pontos: { kaito: 2 }, flags: ["Respondeu_Kaito_53"] },
+      { texto: "D. O Blake. “Eu caio certo até hoje.”", proxima: "vt_d1", pontos: { blake: 2 }, flags: ["Respondeu_Blake_53"] }
+    ]},
+    vt_a1: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "Eu chorei um pouco. Foi o cheiro de gasolina. E o bolo.", proxima: "vt_20" },
+    vt_b1: { quem: "mensagem", rotulo: "Mensagem — Ryuji", texto: "NÃO CONTA.", proxima: "vt_20" },
+    vt_c1: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Depois. O tio começou a cantar de novo.", proxima: "vt_20" },
+    vt_d1: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "Eu sei. Você bate o braço forte demais.", proxima: "vt_20" },
+    vt_20: { tipo: "narracao", cenario: "frente-casa-sn-tarde", transicao: "tempo", legenda: "18h20", sprite: null, texto: "Eu desço na esquina quando o sol já está quase indo. Subo a escada devagar, com ferrugem no braço e cheiro de óleo no cabelo.", proxima: "vt_20b" },
+    vt_20b: { tipo: "narracao", cenario: "sala-sn", sprite: "ren", texto: "Lá dentro, o Ren está acordado. Ele olha para o meu nariz.", proxima: "vt_21" },
+    vt_21: { quem: "ren", texto: "Você está laranja.", proxima: "vt_22" },
+    vt_22: { quem: "eu", texto: "É ferrugem. É uma longa história.", proxima: "vt_23" },
+    vt_23: { quem: "ren", texto: "...Lava antes de sentar no meu sofá.", proxima: "vt_24" },
+    vt_24: { quem: "eu", texto: "O sofá é meu.", proxima: "vt_25" },
+    vt_25: { quem: "ren", texto: "Esta semana não.", proxima: "c5_01" },
+
+    /* =================== CENA 7 — A NOITE =================== */
+    c5_01: { tipo: "narracao", cenario: "cozinha-sn-noite", transicao: "tempo", legenda: "Sábado, 21h — Cena 7", sprite: "ren", texto: "À noite, a casa está quieta. Eu e o Ren na cozinha, com dois copos de leite morno. Lá fora, uma moto passa longe.", proxima: "c5_02" },
     c5_02: { quem: "ren", texto: "Como foi a sua tarde?", proxima: "c5_03" },
     c5_03: { tipo: "narracao", texto: "Ele pergunta como quem não sabe se pode perguntar. É a primeira vez que ele me pergunta alguma coisa sobre mim.", proxima: "c5_04" },
     c5_04: { quem: "eu", texto: "Foi boa. ...Ninguém nunca te pergunta como foi a sua tarde, né?", proxima: "c5_05" },
@@ -307,8 +437,8 @@ Roteiro.registrar("capitulo53", {
     c5_06: { quem: "eu", texto: "E como é?", proxima: "c5_07" },
     c5_07: { quem: "ren", texto: "...Estranho. Bom. Estranho.", proxima: "c6_01" },
 
-    /* =================== CENA 6 — A FOTO =================== */
-    c6_01: { tipo: "narracao", transicao: "tempo", legenda: "22h40 — Cena 6", texto: "O meu celular vibra em cima da mesa. Depois de novo. Depois sem parar.", proxima: "c6_02" },
+    /* =================== CENA 8 — A FOTO =================== */
+    c6_01: { tipo: "narracao", transicao: "tempo", legenda: "22h40 — Cena 8", texto: "O meu celular vibra em cima da mesa. Depois de novo. Depois sem parar.", proxima: "c6_02" },
     c6_02: { tipo: "narracao", texto: "Uma conta nova. Sem foto. Uma publicação só.", proxima: "c6_03" },
     c6_03: { tipo: "narracao", efeito: "eco", texto: "Eu, ontem, de madrugada, embaixo do poste da esquina da padaria. Do meu lado, um garoto de capuz. Tirada de longe, de dentro de um carro, pelo vidro meio aberto. O rosto dele não aparece. Só o capuz, a mão no lado do corpo, e eu olhando para ele.", proxima: "c6_04" },
     c6_04: { quem: "mensagem", rotulo: "Legenda", texto: "a menina do capacete vermelho trocou de garupa? 👀 meia-noite, sexta, sozinha com um encapuzado. quem será?", proxima: "c6_05" },
@@ -324,7 +454,7 @@ Roteiro.registrar("capitulo53", {
     c6_14: { quem: "mensagem", rotulo: "Mensagem — Ryuji (grupo dos meninos)", texto: "eu não ligo pra conta. eu ligo pra quem tá do lado dela de madrugada sem a gente saber.", proxima: "c6_15" },
     c6_15: { tipo: "narracao", texto: "O Victor não escreve nada. O Takeo não escreve nada. O “visualizado” dos dois aparece embaixo, um do lado do outro.", proxima: "c6_esc3" },
 
-    // ▶ ESCOLHA 3 — O que fazer
+    // ▶ ESCOLHA 10 — O que fazer
     c6_esc3: { escolhas: [
       { texto: "A. Escrever no grupo. “É um amigo. Ele estava passando mal. Eu levei pra casa.”", proxima: "c6_a01", pontos: {}, flags: ["Amigo_mal"] },
       { texto: "B. Não responder no grupo. Ligar pro Kaito.", proxima: "c6_b01", pontos: { kaito: 2 }, flags: ["Ligou_Kaito_foto"] },
@@ -448,10 +578,16 @@ Roteiro.registrar("capitulo53", {
  *  • MANHÃ: (Amanha_faco_eu: ela queimou o ovo, "Está salgado." / Troca_Ren: "Não precisa de força." / nenhum: "Você ronca.").
  *  • LÁMEN: o Kaito trouxe o pote do tio. Se sabia do Ren: Kaito_subiu (Kaito e Ren no mesmo cômodo: "Ele não é o que eu achava.")
  *    Se não sabia: Contou_hoje / Um_amigo / Mentiu_sozinha.
- *  • A TARDE (escolha livre): Victor na oficina (Achou_barulho: ela achou o parafuso; ele perguntou se "o cara de ontem" está melhor) ·
- *    Blake no dojô (Dupla_Blake: "Obrigado por deixar.") · Takeo ligou a moto azul (bolo da avó) · Ryuji e a carta pro diretor
- *    ("Ficou parecendo que eu sou uma pessoa.") · Loja de lámen com o Kaito e o tio (Cobriu_Kaito: ele dormiu no banquinho) ·
- *    Tarde com o Ren (Ren_ganhou_dela / Casa_Ren: "Gente que trabalha pro meu pai. Eu falei não pra ele." / Filme_Ren).
+ *  • ANTES DE SAIR: (Bilhete_remedio / Celular_Ren / Volto_cedo). Se Outro_sabado, ela muda de ideia e vai mesmo assim.
+ *  • FERRO-VELHO com o Victor (e o Takeo, se Ferro_velho_Takeo; ele sai ao meio-dia pra ligar a moto).
+ *    "Tanque bom tem som de sino." (Escutou_tanque / Amassou_tanque / Zoando_Victor). O tanque verde-escuro: "Era dessa cor."
+ *    (Mostrar_pai / So_sua / Carregou_tanque). Pechincha (Quieta_pechincha / Ferrugem_borda / Completou_dez).
+ *  • PASTEL: "Só no que faz barulho diferente." (Nome_moto: a moto se chama Sino / Pai_Victor: a mancha de óleo / Estar_la).
+ *    Se ele viu o Ren na lan: "O cara de ontem. Ele está melhor?"
+ *  • OFICINA: a mãe do Victor ("A PADROEIRA!"), a foto da SN na parede. O estalo da moto vermelha (Achou_barulho / Graxa_Victor).
+ *    Lixando o tanque: um pedaço do verde antigo. (Aprendeu_vela / Foto_tanque / Caramelo_tarde).
+ *  • VOLTA: "Você veio. O resto é lata." Mensagens: Takeo ligou a moto · Ryuji e a carta (o Blake ajudou) · Blake no treino ·
+ *    Kaito lavou 140 tigelas. (Respondeu_Takeo_53 / Respondeu_Ryuji_53 / Respondeu_Kaito_53 / Respondeu_Blake_53).
  *  • NOITE: o Ren pergunta "Como foi a sua tarde?" pela primeira vez.
  *  • A FOTO (22h40): conta fake, SN de madrugada com um encapuzado na esquina da padaria. NINGUÉM SABE QUE É O REN.
  *    (Amigo_mal / Ligou_Kaito_foto / Desligou_foto). O KAITO NO GRUPO: "Era eu." — passou na lan depois da loja, de capuz.
@@ -463,14 +599,15 @@ Roteiro.registrar("capitulo53", {
  *  • → NO 54: segunda-feira. A escola inteira leu o comentário da Serena. O Kaito foi pego mentindo.
  *
  * ESCOLHAS DO CAPÍTULO
- *  1 O lámen (subir / contar) · 2 A tarde (6 opções, cada uma com escolha interna) · 3 A foto · Rota
+ *  1 O lámen (subir / contar) · 2 Antes de sair · 3 O som do tanque · 4 O tanque · 5 A pechincha · 6 No pastel ·
+ *  7 O estalo · 8 No fim da tarde · 9 Quem responder · 10 A foto · Rota
  *
  * FLAGS NOVAS
  *  Kaito_subiu · Manda_dormir · Contou_hoje · Um_amigo · Mentiu_sozinha
- *  Tarde_Victor · Tarde_Blake · Tarde_Takeo · Tarde_Ryuji · Tarde_Kaito · Tarde_Ren
- *  Achou_barulho · Graxa_Victor · Dupla_Blake · Escolhe_eles · Derrubar_Blake · Mao_guidao · Nao_hoje · Conta_tres
- *  Carta_junto · Carta_verdade · Carta_eu · Balcao_tio · Cozinha_Kaito · Cobriu_Kaito
- *  Ren_ganhou_dela · Casa_Ren · Filme_Ren · Amigo_mal · Ligou_Kaito_foto · Desligou_foto
+ *  Bilhete_remedio · Celular_Ren · Volto_cedo · Escutou_tanque · Amassou_tanque · Zoando_Victor
+ *  Mostrar_pai · So_sua · Carregou_tanque · Quieta_pechincha · Ferrugem_borda · Completou_dez
+ *  Nome_moto · Pai_Victor · Estar_la · Achou_barulho · Graxa_Victor · Aprendeu_vela · Foto_tanque · Caramelo_tarde
+ *  Respondeu_Takeo_53 · Respondeu_Ryuji_53 · Respondeu_Kaito_53 · Respondeu_Blake_53 · Amigo_mal · Ligou_Kaito_foto · Desligou_foto
  *  Nao_devia_mentir · Obrigada_mentira · Faz_agora · Acredita_Takeo · Conta_segunda_Takeo · Ligou_moto
  *  Conta_segunda_Blake · Confia_mais_Blake · Conta_Ryuji_Blake · Segura_Ryuji · Precisava_ajuda · Serena_mente
  *  Obrigada_Victor_53 · Como_sabe_Victor · Serena_sabe
