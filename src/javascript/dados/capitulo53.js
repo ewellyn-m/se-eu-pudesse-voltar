@@ -87,11 +87,11 @@ Roteiro.registrar("capitulo53", {
 
     // (todas as opções continuam aqui)
     c1_20: { tipo: "narracao", transicao: "tempo", legenda: "9h", texto: "O celular vibra em cima da mesa. Uma palavra só.", proxima: "c1_21" },
-    c1_21: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Embaixo.", proxima: "c2_01" },
+    c1_21: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Tô aqui embaixo. Desce quando puder.", proxima: "c2_01" },
 
     /* =================== CENA 2 — O LÁMEN =================== */
     c2_01: { tipo: "narracao", cenario: "frente-casa-sn", transicao: "tempo", legenda: "9h05 — Cena 2", sprite: "kaito", texto: "Lá embaixo, o sábado ainda está acordando. O Kaito está encostado na moto, segurando um pote embrulhado num pano de prato listrado, amarrado com um nó em cima. Ainda sai vapor pelo canto.", proxima: "c2_02" },
-    c2_02: { quem: "kaito", texto: "O tio mandou. Ele falou que se esfriasse a culpa era minha.", proxima: "c2_03" },
+    c2_02: { quem: "kaito", texto: "Meu tio fez cedo. Disse que você anda comendo mal e que eu não saía da loja sem trazer isso.", proxima: "c2_03" },
     c2_03: { tipo: "narracao", texto: "Eu pego o pote. Está quente. Ele está com olheira de quem fechou a loja à uma da manhã.", proxima: "c2_04" },
     c2_04: { caminhos: [
       { flag: "Contou_Kaito_Ren", proxima: "c2_k01" },
@@ -101,8 +101,25 @@ Roteiro.registrar("capitulo53", {
     ], proxima: "c2_n01" },
 
     // --- o Kaito sabe do Ren ---
-    c2_k01: { quem: "kaito", texto: "Ele está bem?", proxima: "c2_k02" },
-    c2_k02: { quem: "eu", texto: "Ele fez ovo ontem. Hoje ele me mandou fazer. Está bem.", proxima: "c2_esc1" },
+    c2_k01: { quem: "kaito", texto: "E ele? Como passou a noite?", proxima: "c2_k02" },
+    c2_k02: { quem: "eu", texto: "Ele fez ovo ontem. Hoje ele me mandou fazer. Está bem.", proxima: "c2_L01" },
+    c2_L01: { quem: "eu", texto: "Kaito. Tem uma coisa que eu preciso te contar antes que você saiba de outro jeito.", proxima: "c2_L01c" },
+    c2_L01c: { caminhos: [
+      { flag: "Conto_amanha_lan", proxima: "c2_L02c" }
+    ], proxima: "c2_L02" },
+    c2_L02c: { quem: "kaito", texto: "A coisa que você ia me contar pessoalmente. Passei a noite lavando panela pensando no que era.", proxima: "c2_L03" },
+    c2_L02: { quem: "kaito", texto: "Fala.", proxima: "c2_L03" },
+    c2_L03: { quem: "eu", texto: "Ontem eu levei o Ren na lan. Às dez da noite. A pé. Só eu e ele. A gente ficou até meia-noite.", proxima: "c2_L04" },
+    c2_L04: { tipo: "narracao", texto: "Ele não fala nada. Olha para a rua, depois para o pote na minha mão. O maxilar dele trava uma vez.", proxima: "c2_L05" },
+    c2_L05: { quem: "kaito", texto: "Ele mal consegue subir uma escada. E tem gente procurando ele.", proxima: "c2_L06" },
+    c2_L06: { quem: "kaito", texto: "Se alguém aparecesse naquela esquina, você ia brigar e segurar ele em pé ao mesmo tempo?", proxima: "c2_L07" },
+    c2_L07: { quem: "eu", texto: "Ele estava há dias olhando pro teto. Eu achei que...", proxima: "c2_L08" },
+    c2_L08: { quem: "kaito", texto: "Eu sei o que você achou. Não foi errado. Errado foi não me avisar. Eu estava a dez minutos de lá.", proxima: "c2_L09" },
+    c2_L09: { tipo: "narracao", texto: "Ele não levanta a voz. O Kaito nunca levanta a voz. É pior assim.", proxima: "c2_L10" },
+    c2_L10: { tipo: "pensamento", texto: "Ele tem razão. Eu sei que ele tem razão. Eu só não queria que ninguém precisasse cuidar da gente.", proxima: "c2_L11" },
+    c2_L11: { quem: "kaito", texto: "Da próxima vez que sair de noite com ele, me manda uma mensagem. Só o lugar. Eu fico por perto, e ninguém precisa saber que eu estou lá.", proxima: "c2_L12" },
+    c2_L12: { quem: "eu", texto: "Tá. Eu mando.", proxima: "c2_L13" },
+    c2_L13: { tipo: "narracao", texto: "Ele faz que sim. O maxilar solta. Ele aponta o pote na minha mão com o queixo, como se a conversa tivesse sido sobre o lámen o tempo todo.", proxima: "c2_esc1" },
 
     // ▶ ESCOLHA 1 — Subir?
     c2_esc1: { escolhas: [
@@ -110,24 +127,24 @@ Roteiro.registrar("capitulo53", {
       { texto: "B. “Obrigada. Fala pro tio que eu agradeço.”", proxima: "c2_kb1", pontos: { kaito: 1 }, flags: [] },
       { texto: "C. “Você dormiu quanto? Vai pra casa dormir, Kaito.”", proxima: "c2_kc1", pontos: { kaito: 2 }, flags: ["Manda_dormir"] }
     ]},
-    c2_ka1: { quem: "kaito", texto: "...Ele está lá.", proxima: "c2_ka2" },
-    c2_ka2: { quem: "eu", texto: "Está. No sofá. Ele não morde. Ele mal consegue levantar.", proxima: "c2_ka3" },
-    c2_ka3: { quem: "kaito", texto: "Cinco minutos. Eu abro a loja às dez.", proxima: "c2_ka4" },
+    c2_ka1: { quem: "kaito", texto: "Ele não vai gostar de me ver na sala.", proxima: "c2_ka2" },
+    c2_ka2: { quem: "eu", texto: "A sala é minha. E ele mal consegue levantar do sofá.", proxima: "c2_ka3" },
+    c2_ka3: { quem: "kaito", texto: "Cinco minutos, então. Preciso abrir a loja às dez.", proxima: "c2_ka4" },
     c2_ka4: { sprite: "ren", cenario: "sala-sn", tipo: "narracao", texto: "Lá em cima, o Ren está sentado no sofá, de costas retas, como se tivesse ouvido a moto e se preparado. Os dois se olham. O Kaito na porta, com o capacete na mão. O Ren, com a mão na costela. Ninguém fala.", proxima: "c2_ka5" },
     c2_ka5: { quem: "kaito", texto: "...Bom dia.", proxima: "c2_ka6" },
     c2_ka6: { quem: "ren", texto: "...Bom dia.", proxima: "c2_ka7" },
     c2_ka7: { cenario: "cozinha", tipo: "narracao", texto: "Eu divido o lámen em três tigelas. O Kaito come de pé, encostado na pia. O Ren olha para a tigela antes de olhar para qualquer um.", proxima: "c2_ka8" },
     c2_ka8: { quem: "ren", texto: "Quanto eu devo?", proxima: "c2_ka9" },
-    c2_ka9: { quem: "kaito", texto: "Nada. O meu tio quer que você coma. É só isso que ele quer de qualquer pessoa.", proxima: "c2_ka10" },
+    c2_ka9: { quem: "kaito", texto: "Nada. Meu tio não cobra comida de quem está machucado. Nunca cobrou de ninguém.", proxima: "c2_ka10" },
     c2_ka10: { quem: "ren", texto: "O tio da loja que eu...", proxima: "c2_ka11" },
-    c2_ka11: { quem: "kaito", texto: "Ele sabe quem você é. Ele colocou ovo a mais mesmo assim. Come.", proxima: "c2_ka12" },
+    c2_ka11: { quem: "kaito", texto: "Ele sabe quem você é. Colocou ovo a mais mesmo assim. Come enquanto está quente.", proxima: "c2_ka12" },
     c2_ka12: { tipo: "narracao", texto: "O Ren come. Devagar, até o caldo. O Kaito lava a própria tigela sem ninguém pedir. Na porta, ele vira para mim.", proxima: "c2_ka13" },
-    c2_ka13: { quem: "kaito", texto: "Ele não é o que eu achava. Eu ainda não gosto dele. Mas ele não é o que eu achava.", proxima: "c3_01" },
-    c2_kb1: { quem: "kaito", texto: "Ele vai falar que não precisa agradecer. Depois vai contar pra todos os clientes.", proxima: "c3_01" },
-    c2_kc1: { quem: "kaito", texto: "Eu durmo depois do almoço. Se o tio deixar. Ele nunca deixa.", proxima: "c3_01" },
+    c2_ka13: { quem: "kaito", texto: "Ele não é quem eu achava. Continuo não gostando dele. Mas não é quem eu achava.", proxima: "c3_01" },
+    c2_kb1: { quem: "kaito", texto: "Ele vai dizer que não precisa. Depois vai contar pra metade dos clientes que você agradeceu.", proxima: "c3_01" },
+    c2_kc1: { quem: "kaito", texto: "Durmo depois do almoço, se o movimento deixar. No sábado nunca deixa.", proxima: "c3_01" },
 
     // --- o Kaito não sabe do Ren ---
-    c2_n01: { quem: "kaito", texto: "Você está com cara de quem não dormiu.", proxima: "c2_n02" },
+    c2_n01: { quem: "kaito", texto: "Você está com cara de quem dormiu pouco.", proxima: "c2_n02" },
     c2_n02: { quem: "eu", texto: "Eu fui na lan ontem. Até meia-noite.", proxima: "c2_n03" },
     c2_n03: { quem: "kaito", texto: "Sozinha?", proxima: "c2_nesc" },
 
@@ -138,13 +155,13 @@ Roteiro.registrar("capitulo53", {
       { texto: "C. “Sozinha.”", proxima: "c2_nc1", pontos: {}, flags: ["Mentiu_sozinha"] }
     ]},
     c2_na1: { tipo: "narracao", texto: "Ele não muda a cara. Mas para de piscar. Tira o capacete do guidão, coloca de volta. Tira de novo.", proxima: "c2_na2" },
-    c2_na2: { quem: "kaito", texto: "Machucado?", proxima: "c2_na3" },
+    c2_na2: { quem: "kaito", texto: "Machucado como?", proxima: "c2_na3" },
     c2_na3: { quem: "eu", texto: "Costela. Olho roxo. Ele pediu pra eu não contar pra ninguém.", proxima: "c2_na4" },
-    c2_na4: { quem: "kaito", texto: "...Então eu não sou ninguém. Tá. Fica entre a gente. Mas da próxima vez que sair de noite com ele, liga.", proxima: "c3_01" },
+    c2_na4: { quem: "kaito", texto: "...E eu sou ninguém, então. Tudo bem. Fica entre a gente. Mas da próxima vez que sair de noite com ele, me avisa antes.", proxima: "c3_01" },
     c2_nb1: { tipo: "narracao", texto: "Ele me olha por um tempo. Não pergunta qual amigo.", proxima: "c2_nb2" },
-    c2_nb2: { quem: "kaito", texto: "Da próxima vez, liga. Pra eu saber que voltou.", proxima: "c3_01" },
+    c2_nb2: { quem: "kaito", texto: "Da próxima vez, me manda uma mensagem quando chegar. Só pra eu saber que você voltou.", proxima: "c3_01" },
     c2_nc1: { tipo: "narracao", texto: "Ele me olha por um tempo longo. Eu sei que ele não acredita. Ele também sabe que eu sei.", proxima: "c2_nc2" },
-    c2_nc2: { quem: "kaito", texto: "Tá. Sozinha. ...Liga da próxima vez.", proxima: "c3_01" },
+    c2_nc2: { quem: "kaito", texto: "Tá. Sozinha. ...Da próxima vez, me avisa quando chegar em casa.", proxima: "c3_01" },
 
     /* =================== CENA 3 — O COMBINADO =================== */
     c3_01: { tipo: "narracao", cenario: "cozinha", transicao: "tempo", legenda: "9h40 — Cena 3", sprite: "ren", texto: "Eu lavo as tigelas devagar, uma de cada vez. Quando eu olho o relógio da cozinha, faltam vinte para as dez. O Victor. O ferro-velho. O pastel. Eu não tinha esquecido. Eu só tinha deixado para depois.", proxima: "c3_02" },
@@ -407,7 +424,7 @@ Roteiro.registrar("capitulo53", {
     vt_07: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "[áudio de 40 segundos: um motor ligando, alguém gritando, e uma senhora dizendo que o bolo afundou] ELA LIGOU.", proxima: "vt_08" },
     vt_08: { quem: "mensagem", rotulo: "Mensagem — Ryuji", texto: "socorro. carta. diretor. ...deixa. o Blake me ajudou. ficou parecendo que eu sou uma pessoa. não conta pra ninguém.", proxima: "vt_09" },
     vt_09: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "Treino aberto hoje. Um menino do primeiro ano caiu certo na primeira vez. Lembrei de você.", proxima: "vt_10" },
-    vt_10: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Sábado lotado. O tio cantou a tarde inteira. Eu lavei cento e quarenta tigelas.", proxima: "vt_esc" },
+    vt_10: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Sábado lotado. Meu tio cantou a tarde inteira e eu lavei cento e quarenta tigelas. Chegou bem em casa?", proxima: "vt_esc" },
 
     // ▶ ESCOLHA 9 — Quem responder primeiro
     vt_esc: { escolhas: [
@@ -418,7 +435,7 @@ Roteiro.registrar("capitulo53", {
     ]},
     vt_a1: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "Eu chorei um pouco. Foi o cheiro de gasolina. E o bolo.", proxima: "vt_20" },
     vt_b1: { quem: "mensagem", rotulo: "Mensagem — Ryuji", texto: "NÃO CONTA.", proxima: "vt_20" },
-    vt_c1: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Depois. O tio começou a cantar de novo.", proxima: "vt_20" },
+    vt_c1: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Vou tentar. Ele começou a cantar de novo.", proxima: "vt_20" },
     vt_d1: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "Eu sei. Você bate o braço forte demais.", proxima: "vt_20" },
     vt_20: { tipo: "narracao", cenario: "frente-casa-sn-tarde", transicao: "tempo", legenda: "18h20", sprite: null, texto: "Eu desço na esquina quando o sol já está quase indo. Subo a escada devagar, com ferrugem no braço e cheiro de óleo no cabelo.", proxima: "vt_20b" },
     vt_20b: { tipo: "narracao", cenario: "sala-sn", sprite: "ren", texto: "Lá dentro, o Ren está acordado. Ele olha para o meu nariz.", proxima: "vt_21" },
@@ -464,15 +481,15 @@ Roteiro.registrar("capitulo53", {
     c6_a02: { quem: "mensagem", rotulo: "Mensagem — Ryuji (grupo dos meninos)", texto: "que amigo? a gente conhece?", proxima: "c6_a03" },
     c6_a03: { tipo: "narracao", texto: "Eu fico olhando a pergunta. Os três pontinhos do Ryuji aparecem e somem. Aparecem de novo. E então outra mensagem chega antes da minha.", proxima: "c6_20" },
     c6_b01: { tipo: "narracao", texto: "Eu ligo. Ele atende no primeiro toque. Ao fundo, barulho de panela parando.", proxima: "c6_b02" },
-    c6_b02: { quem: "kaito", texto: "Eu vi.", proxima: "c6_b03" },
+    c6_b02: { quem: "kaito", texto: "Eu vi. Tô olhando agora.", proxima: "c6_b03" },
     c6_b03: { quem: "eu", texto: "Kaito, o Ryuji—", proxima: "c6_b04" },
-    c6_b04: { quem: "kaito", texto: "Eu sei. Desliga. Deixa comigo.", proxima: "c6_20" },
+    c6_b04: { quem: "kaito", texto: "Eu sei. Pode desligar. Eu resolvo.", proxima: "c6_20" },
     c6_c01: { tipo: "narracao", texto: "Eu desligo a tela e viro o celular para baixo. Trinta segundos depois, o meu celular velho, o que o Ren está usando, acende em cima do sofá com a notificação do grupo. Eu ainda estou logada nele. Eu leio de longe.", proxima: "c6_20" },
 
     // (todas as opções continuam aqui)
     c6_20: { quem: "mensagem", rotulo: "Mensagem — Kaito (grupo dos meninos)", texto: "Era eu.", proxima: "c6_21" },
     c6_21: { tipo: "narracao", texto: "O grupo para. Ninguém digita. Por um minuto inteiro, nada.", proxima: "c6_22" },
-    c6_22: { quem: "mensagem", rotulo: "Mensagem — Kaito (grupo dos meninos)", texto: "Eu passei na lan depois de fechar a loja. Ela estava lá. Eu levei ela até a esquina. Estava frio, eu estava de capuz. Fim.", proxima: "c6_23" },
+    c6_22: { quem: "mensagem", rotulo: "Mensagem — Kaito (grupo dos meninos)", texto: "Passei na lan depois de fechar a loja, ela estava lá e eu levei até a esquina. Estava frio, eu estava de capuz. É isso.", proxima: "c6_23" },
     c6_23: { quem: "mensagem", rotulo: "Mensagem — Ryuji (grupo dos meninos)", texto: "...era você?? por que não falou logo, idiota. eu já tava pegando a chave da Relâmpago.", proxima: "c6_24" },
     c6_24: { quem: "mensagem", rotulo: "Mensagem — Blake (grupo dos meninos)", texto: "Tá. Então é só mais uma conta fake. Ignora.", proxima: "c6_25" },
     c6_25: { tipo: "pensamento", texto: "Ele mentiu. Na frente de todo mundo. Pra me cobrir. Pra cobrir alguém que ele nem sabe se merece.", proxima: "c6_26" },
@@ -483,8 +500,8 @@ Roteiro.registrar("capitulo53", {
       { flag: "Avisou_Kaito_lan", proxima: "c6_27k" },
       { flag: "Contou_hoje", proxima: "c6_27k" }
     ], proxima: "c6_27n" },
-    c6_27k: { quem: "mensagem", rotulo: "Mensagem — Kaito (só pra SN)", texto: "Fica quieta. Deixa assim. Ele precisa sarar sem ninguém atrás dele.", proxima: "c6_30" },
-    c6_27n: { quem: "mensagem", rotulo: "Mensagem — Kaito (só pra SN)", texto: "Eu não sei quem é. Você me conta quando quiser. Até lá, era eu.", proxima: "c6_30" },
+    c6_27k: { quem: "mensagem", rotulo: "Mensagem — Kaito (só pra SN)", texto: "Não fala nada. Deixa assim. Ele precisa se recuperar sem ninguém atrás dele.", proxima: "c6_30" },
+    c6_27n: { quem: "mensagem", rotulo: "Mensagem — Kaito (só pra SN)", texto: "Eu não sei quem é. Você me conta quando quiser. Até lá, fui eu.", proxima: "c6_30" },
     c6_30: { tipo: "narracao", texto: "Eu solto o ar. O Ren, do outro lado da mesa, lê por cima do meu ombro. Fica muito tempo olhando para a palavra “eu”.", proxima: "c6_31" },
     c6_31: { quem: "ren", texto: "Ele mentiu por mim.", proxima: "c6_32" },
     c6_32: { quem: "eu", texto: "Por mim.", proxima: "c6_33" },
@@ -505,15 +522,15 @@ Roteiro.registrar("capitulo53", {
 
     // ---------- Rota Kaito ----------
     rk_01: { tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Sábado, 23h30", sprite: null, texto: "Onze e meia. O Kaito liga. Eu atendo e ninguém fala por um tempo.", proxima: "rk_02" },
-    rk_02: { quem: "kaito", texto: "Ela viu o post antes de todo mundo. Ela estava esperando eu escrever.", proxima: "rk_esc" },
+    rk_02: { quem: "kaito", texto: "Ela viu o post antes de todo mundo. Ficou esperando eu escrever. E eu escrevi.", proxima: "rk_esc" },
     rk_esc: { escolhas: [
       { texto: "A. “Você não devia ter mentido por mim.”", proxima: "rk_a1", pontos: { kaito: 2 }, flags: ["Nao_devia_mentir"] },
       { texto: "B. “Obrigada, Kaito.”", proxima: "rk_b1", pontos: { kaito: 3 }, flags: ["Obrigada_mentira"] },
       { texto: "C. “O que a gente faz agora?”", proxima: "rk_c1", pontos: { kaito: 3 }, flags: ["Faz_agora"] }
     ]},
-    rk_a1: { quem: "kaito", texto: "Eu sei. Eu mentiria de novo.", proxima: "r_fim" },
-    rk_b1: { quem: "kaito", texto: "Não agradece ainda. Segunda ainda não chegou.", proxima: "r_fim" },
-    rk_c1: { quem: "kaito", texto: "Segunda, seis e cinquenta. Aqui embaixo. A gente pensa no caminho.", proxima: "r_fim" },
+    rk_a1: { quem: "kaito", texto: "Eu sei. E mentiria de novo.", proxima: "r_fim" },
+    rk_b1: { quem: "kaito", texto: "Não precisa agradecer. Ainda tem a segunda-feira.", proxima: "r_fim" },
+    rk_c1: { quem: "kaito", texto: "Segunda, seis e cinquenta, aqui embaixo. A gente resolve no caminho.", proxima: "r_fim" },
 
     // ---------- Rota Takeo ----------
     rt_01: { tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Sábado, 23h30", sprite: null, texto: "Onze e meia. O Takeo.", proxima: "rt_02" },
@@ -576,7 +593,9 @@ Roteiro.registrar("capitulo53", {
 /*
  * GANCHOS PARA O CAPÍTULO 54 (anotações do roteiro)
  *  • MANHÃ: (Amanha_faco_eu: ela queimou o ovo, "Está salgado." / Troca_Ren: "Não precisa de força." / nenhum: "Você ronca.").
- *  • LÁMEN: o Kaito trouxe o pote do tio. Se sabia do Ren: Kaito_subiu (Kaito e Ren no mesmo cômodo: "Ele não é o que eu achava.")
+ *  • LÁMEN: o Kaito trouxe o pote do tio. Se já sabia do Ren, a SN conta da lan (sexta, 22h, sem avisar). Ele não gosta:
+ *    "Errado foi não me avisar. Eu estava a dez minutos de lá." Se Conto_amanha_lan, ele lembra da promessa.
+ *    Se sabia do Ren: Kaito_subiu (Kaito e Ren no mesmo cômodo: "Ele não é o que eu achava.")
  *    Se não sabia: Contou_hoje / Um_amigo / Mentiu_sozinha.
  *  • ANTES DE SAIR: (Bilhete_remedio / Celular_Ren / Volto_cedo). Se Outro_sabado, ela muda de ideia e vai mesmo assim.
  *  • FERRO-VELHO com o Victor (e o Takeo, se Ferro_velho_Takeo; ele sai ao meio-dia pra ligar a moto).
