@@ -491,7 +491,7 @@ const Capitulos = [
     subtitulo: "",
     pagina: "src/html/capitulo52.html",
     capa: "src/imagens/cenarios/lanhouse.png",
-    descricao: "Um ovo com cebolinha, uma camiseta escrita POSTE e um cavaleiro que perdeu pra uma parede."
+    descricao: "Um ovo feito com uma mão só, uma queimadura que o Kaito chama de nada e um cavaleiro que perdeu pra uma parede."
   },
   {
     id: "capitulo53",
