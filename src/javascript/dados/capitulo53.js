@@ -18,7 +18,8 @@
  *
  *  O QUE ACONTECE
  *    • Manhã: o ovo. A mãe não aparece (plantão estendido; a casa é só da SN e do Ren no sábado).
- *    • O Kaito traz o lámen do tio. Ela conta da lan. Ele fica bravo porque ela não ligou.
+ *    • O Kaito traz o lámen do tio. Ela conta da lan. Ele fica bravo porque ela não ligou. Ela CONVIDA ELE PRA SUBIR: lámen pra três,
+ *      o Kaito comendo de pé encostado na pia, o Ren perguntando "quanto eu devo?" olhando pra ele. "Ele sabe quem você é."
  *    • Ferro-velho com o Victor (ou em casa, Outro_sabado).
  *    • A SERENA ATACA: uma foto da SN de madrugada, na rua da lan, com um garoto de capuz e olho roxo. Primeiro só pro Kaito
  *      ("achei que você devia saber 🤍"). O Kaito responde "Eu sei." Então ela manda pro RYUJI, perguntando "esse não é o Ren?".
@@ -38,7 +39,7 @@
  *    Com imagem: Ren e Victor (roupa de fora da escola).
  *
  *  CENÁRIOS
- *    quarto-sn · cozinha · frente-casa-sn · galpao (ferro-velho) · rua (barraca de pastel) · sala-sn · sala-sn-noite · cozinha-sn-noite · quarto-sn-noite
+ *    quarto-sn · sala-sn · cozinha · frente-casa-sn · rua (ônibus, barraca de pastel) · galpao (ferro-velho) · sala-sn-noite · cozinha-sn-noite · quarto-sn-noite
  *
  *  Crie a entrada "capitulo53" em dados/capitulos.js.
  */
@@ -47,14 +48,22 @@ Roteiro.registrar("capitulo53", {
   cenas: {
 
     /* =================== CENA 1 — O OVO =================== */
-    c1_01: { roupa: "fora", tipo: "narracao", cenario: "quarto-sn", transicao: "tempo", legenda: "Sábado, 7h20 — Cena 1", sprite: null, texto: "Eu acordo antes do despertador. A luz ainda está cinza atrás da cortina. A casa em silêncio, só o barulho da geladeira e, da sala, a respiração lenta do Ren no sofá. É sábado. Não tem escola. Não tem ninguém chegando. Por um minuto, eu fico deitada só ouvindo.", proxima: "c1_02" },
+    c1_01: { roupa: "fora", tipo: "narracao", cenario: "quarto-sn", transicao: "tempo", legenda: "Sábado, 7h20 — Cena 1", sprite: null, texto: "Eu acordo com a luz cinza atrás da cortina e a boca seca. Sábado. Não tem escola. Eu fico deitada, enrolada no cobertor, decidindo se levanto ou se finjo que o mundo não existe por mais uma hora.", proxima: "c1_02" },
     c1_02: { caminhos: [
       { flag: "Amanha_faco_eu", proxima: "c1_f01" },
       { flag: "Troca_Ren", proxima: "c1_t01" }
     ], proxima: "c1_n01" },
 
     // --- Amanha_faco_eu: ela cozinha ---
-    c1_f01: { sprite: "ren", cenario: "cozinha", tipo: "narracao", texto: "Eu coloco a frigideira no fogo, alto, do jeito que eu sempre faço. Quando eu viro para pegar os ovos, o Ren está encostado no batente da porta, com a mão na costela e o pano de prato dobrado no ombro, como quem chegou para fiscalizar uma obra.", proxima: "c1_f03" },
+    c1_f01: { tipo: "narracao", texto: "Da sala, uma voz. Baixa, mas dá pra ouvir através da porta.", proxima: "c1_f01b" },
+    c1_f01b: { quem: "ren", texto: "Você falou que hoje era você.", proxima: "c1_f01c" },
+    c1_f01c: { quem: "eu", texto: "...Bom dia pra você também, Ren.", proxima: "c1_f01d" },
+    c1_f01d: { quem: "ren", texto: "Bom dia. Você falou que hoje era você.", proxima: "c1_f01e" },
+    c1_f01e: { quem: "eu", texto: "Eu acabei de abrir o olho. Deixa eu acordar primeiro. Deixa eu lavar a cara.", proxima: "c1_f01f" },
+    c1_f01f: { quem: "ren", texto: "Eu estou com fome desde as seis.", proxima: "c1_f01g" },
+    c1_f01g: { quem: "eu", texto: "E por que você não comeu alguma coisa?", proxima: "c1_f01h" },
+    c1_f01h: { quem: "ren", texto: "A sua mãe falou que eu não chego perto do fogão. E você falou que hoje era você.", proxima: "c1_f01i" },
+    c1_f01i: { sprite: "ren", cenario: "cozinha", tipo: "narracao", texto: "Eu solto um gemido no travesseiro. Ele não insiste. Ele só espera, do jeito dele, em silêncio, o que é pior do que insistir. Eu levanto, lavo a cara, prendo o cabelo de qualquer jeito e vou para a cozinha. Quando eu coloco a frigideira no fogo, alto, do jeito que eu sempre faço, ele já está encostado no batente da porta, com a mão na costela e o pano de prato no ombro.", proxima: "c1_f03" },
     c1_f03: { quem: "ren", texto: "O fogo está alto.", proxima: "c1_f04" },
     c1_f04: { quem: "eu", texto: "Fogo alto é mais rápido.", proxima: "c1_f05" },
     c1_f05: { quem: "ren", texto: "Por isso o teto.", proxima: "c1_f06" },
@@ -63,7 +72,14 @@ Roteiro.registrar("capitulo53", {
     c1_f08: { tipo: "narracao", texto: "E come tudo. Devagar, até a parte queimada, sem beber água no meio. Igual comeu a lasanha. Quando termina, empurra o prato vazio na minha direção com um dedo, e eu entendo que isso é um elogio.", proxima: "c2_01" },
 
     // --- Troca_Ren: ele ensina ---
-    c1_t01: { sprite: "ren", cenario: "cozinha", tipo: "narracao", texto: "Na cozinha, o Ren já está sentado à mesa, com dois ovos alinhados na frente dele e a frigideira esperando no fogão. Ele não levanta quando eu entro. Só aponta para o fogão com o queixo.", proxima: "c1_t02" },
+    c1_t01: { tipo: "narracao", texto: "Da cozinha, uma voz. Baixa.", proxima: "c1_t01b" },
+    c1_t01b: { quem: "ren", texto: "Acordou? Vem. Hoje você faz o ovo.", proxima: "c1_t01c" },
+    c1_t01c: { quem: "eu", texto: "Oxi. Calma aí. Eu acabei de acordar. Deixa eu pelo menos lavar a cara.", proxima: "c1_t01d" },
+    c1_t01d: { quem: "ren", texto: "O ovo não espera.", proxima: "c1_t01e" },
+    c1_t01e: { quem: "eu", texto: "O ovo está na geladeira, Ren. Ele espera, sim.", proxima: "c1_t01f" },
+    c1_t01f: { tipo: "narracao", texto: "Silêncio do outro lado. Um silêncio de quem está pensando se eu tenho razão.", proxima: "c1_t01g" },
+    c1_t01g: { quem: "ren", texto: "...Lava a cara. Rápido.", proxima: "c1_t01h" },
+    c1_t01h: { sprite: "ren", cenario: "cozinha", tipo: "narracao", texto: "Eu lavo a cara devagar, de propósito. Quando eu chego na cozinha, ele está sentado à mesa, com dois ovos alinhados na frente dele e a frigideira esperando no fogão. Ele aponta para o fogão com o queixo.", proxima: "c1_t02" },
     c1_t02: { quem: "ren", texto: "Troca. Você ensinou o jogo. Fogo baixo. Mais baixo. ...Agora espera.", proxima: "c1_t03" },
     c1_t03: { quem: "eu", texto: "Esperar o quê? Não está acontecendo nada.", proxima: "c1_t04" },
     c1_t04: { quem: "ren", texto: "É isso que tem que acontecer. Nada. Por um tempo.", proxima: "c1_t05" },
@@ -72,7 +88,12 @@ Roteiro.registrar("capitulo53", {
     c1_t07: { tipo: "pensamento", texto: "Ele não sabe da minha força. Mesmo assim, é a frase mais certa que alguém me disse esse mês.", proxima: "c2_01" },
 
     // --- nenhum dos dois ---
-    c1_n01: { sprite: "ren", cenario: "cozinha", tipo: "narracao", texto: "Eu passo o café no coador de pano, devagar, olhando a água escorrer. O cheiro enche a cozinha. Da sala, pela porta aberta, o Ren está deitado, acordado, olhando fixo para o teto da cozinha. Para a marca do ovo.", proxima: "c1_n02" },
+    c1_n01: { sprite: "ren", cenario: "sala-sn", tipo: "narracao", texto: "Eu levanto devagar e vou até a sala. O Ren está acordado no sofá, de olho aberto, como se estivesse acordado faz tempo.", proxima: "c1_n01b" },
+    c1_n01b: { quem: "eu", texto: "Você dormiu?", proxima: "c1_n01c" },
+    c1_n01c: { quem: "ren", texto: "Um pouco.", proxima: "c1_n01d" },
+    c1_n01d: { quem: "eu", texto: "Quanto é um pouco?", proxima: "c1_n01e" },
+    c1_n01e: { quem: "ren", texto: "Menos que você.", proxima: "c1_n01f" },
+    c1_n01f: { cenario: "cozinha", tipo: "narracao", texto: "Eu vou para a cozinha e passo o café no coador de pano, devagar. O cheiro enche a casa. Pela porta aberta, eu vejo que ele está olhando fixo para o teto da cozinha. Para a marca do ovo.", proxima: "c1_n02" },
     c1_n02: { quem: "eu", texto: "Para de olhar pra marca.", proxima: "c1_n03" },
     c1_n03: { quem: "ren", texto: "Eu estou tentando entender a física.", proxima: "c2_01" },
 
@@ -126,25 +147,66 @@ Roteiro.registrar("capitulo53", {
     c2_e01: { quem: "kaito", texto: "Dá metade pra ele. O tio põe ovo a mais. Ajuda a sarar.", proxima: "c2_e02" },
     c2_e02: { quem: "eu", texto: "Você ainda está bravo.", proxima: "c2_e03" },
     c2_e03: { quem: "kaito", texto: "Estou. Liga se acontecer alguma coisa. Hoje. Qualquer coisa.", proxima: "c2_e04" },
-    c2_e04: { tipo: "narracao", texto: "Ele coloca o capacete e sobe na moto. Não liga. Fica esperando. Eu entro no prédio com o pote quente no colo, e só quando a porta fecha atrás de mim é que eu ouço o motor. Mesmo bravo, ele espera a porta fechar.", proxima: "c3_01" },
+    c2_e04: { tipo: "narracao", texto: "Ele coloca a mão no capacete, como quem vai colocar. Não coloca. Fica olhando para a rua.", proxima: "c2_e05" },
+    c2_e05: { quem: "eu", texto: "Sobe.", proxima: "c2_e06" },
+    c2_e06: { quem: "kaito", texto: "Hm?", proxima: "c2_e07" },
+    c2_e07: { quem: "eu", texto: "Sobe. Toma café com a gente. Tem lámen pra três, você mesmo trouxe.", proxima: "c2_e08" },
+    c2_e08: { quem: "kaito", texto: "...Ele está lá.", proxima: "c2_e09" },
+    c2_e09: { quem: "eu", texto: "Está. No sofá. Ele não morde. Ele mal consegue levantar.", proxima: "c2_e10" },
+    c2_e10: { tipo: "narracao", texto: "Ele olha para a janela do quarto andar. Para mim. Para o pote quente nas minhas mãos. Suspira pelo nariz.", proxima: "c2_e11" },
+    c2_e11: { quem: "kaito", texto: "Cinco minutos. Eu abro a loja às dez.", proxima: "c3_01" },
 
     /* =================== CENA 3 — QUANTO EU DEVO =================== */
-    c3_01: { tipo: "narracao", cenario: "cozinha", transicao: "tempo", legenda: "9h20 — Cena 3", sprite: "ren", texto: "Lá em cima, eu divido o lámen em duas tigelas, na mesa da cozinha. A dele com os dois ovos. O vapor sobe entre a gente. O Ren senta devagar, segurando a costela, e olha para a tigela antes de olhar para mim.", proxima: "c3_02" },
-    c3_02: { quem: "ren", texto: "Quanto eu devo?", proxima: "c3_03" },
-    c3_03: { quem: "eu", texto: "Nada.", proxima: "c3_04" },
-    c3_04: { quem: "ren", texto: "Ninguém dá nada sem querer nada.", proxima: "c3_05" },
-    c3_05: { quem: "eu", texto: "O tio do Kaito dá. Ele só quer que a pessoa coma.", proxima: "c3_06" },
-    c3_06: { quem: "ren", texto: "O tio da loja que eu...", proxima: "c3_07" },
-    c3_07: { tipo: "narracao", texto: "Ele não termina a frase. Fica olhando para a tigela, parado, os hashis ainda em cima da mesa. A loja que ele atormentou por meses. As fotos. O medo no rosto do tio. E agora o lámen daquela loja, na frente dele, ainda quente.", proxima: "c3_08" },
-    c3_08: { quem: "eu", texto: "Ele sabe quem você é, Ren. Ele mandou mesmo assim.", proxima: "c3_09" },
-    c3_09: { tipo: "narracao", texto: "Ele pega os hashis. Come devagar, por causa da costela, e não para mais. Até o fim. Até o caldo. Depois empilha a tigela vazia em cima da minha, alinha os hashis do lado, e fica com as duas mãos em cima da mesa, olhando para elas, sem falar nada.", proxima: "c3_10" },
+    c3_01: { tipo: "narracao", cenario: "sala-sn", transicao: "tempo", legenda: "9h10 — Cena 3", sprite: "ren", texto: "A gente sobe a escada sem falar. Quando eu abro a porta, o Ren está sentado no sofá, de costas retas, como se tivesse ouvido a moto e se preparado. Os dois se olham. O Kaito, na porta, com o capacete na mão. O Ren, no sofá, com a mão na costela.", proxima: "c3_02" },
+    c3_02: { tipo: "narracao", texto: "Ninguém fala. A geladeira faz barulho. Eu fico parada no meio, segurando o pote, sem saber se eu sou a dona da casa ou a juíza.", proxima: "c3_03" },
+    c3_03: { quem: "kaito", texto: "...Bom dia.", proxima: "c3_04" },
+    c3_04: { quem: "ren", texto: "...Bom dia.", proxima: "c3_05" },
+    c3_05: { cenario: "cozinha", tipo: "narracao", texto: "Eu divido o lámen em três tigelas na mesa da cozinha. A do Ren com os dois ovos. O Kaito não senta. Fica encostado na pia, de braços cruzados, comendo de pé. O Ren senta devagar e olha para a tigela antes de olhar para qualquer um.", proxima: "c3_06" },
+    c3_06: { quem: "ren", texto: "Quanto eu devo?", proxima: "c3_07" },
+    c3_07: { tipo: "narracao", texto: "Ele pergunta olhando para o Kaito. Não para mim.", proxima: "c3_08" },
+    c3_08: { quem: "kaito", texto: "Nada.", proxima: "c3_08b" },
+    c3_08b: { quem: "ren", texto: "Ninguém dá nada sem querer nada.", proxima: "c3_08c" },
+    c3_08c: { quem: "kaito", texto: "O meu tio quer que você coma. É só isso que ele quer de qualquer pessoa. Come.", proxima: "c3_08d" },
+    c3_08d: { quem: "ren", texto: "O tio da loja que eu...", proxima: "c3_08e" },
+    c3_08e: { tipo: "narracao", texto: "Ele não termina a frase. Fica olhando para a tigela, parado. A loja que ele atormentou por meses. O lámen daquela loja, na frente dele, ainda quente. E o sobrinho do dono encostado na pia.", proxima: "c3_08f" },
+    c3_08f: { quem: "kaito", texto: "Ele sabe quem você é. Eu falei pra ele ontem à noite. Ele colocou o ovo a mais depois disso.", proxima: "c3_08g" },
+    c3_08g: { tipo: "narracao", texto: "O Ren abaixa a cabeça. Pega os hashis. Come devagar, por causa da costela, e não para mais. Até o fim. Até o caldo. O Kaito termina antes, lava a própria tigela sem ninguém pedir e coloca no escorredor.", proxima: "c3_08h" },
+    c3_08h: { quem: "kaito", texto: "A costela. Quem fez?", proxima: "c3_08i" },
+    c3_08i: { quem: "ren", texto: "...Gente da minha casa.", proxima: "c3_08j" },
+    c3_08j: { tipo: "narracao", texto: "O Kaito fica olhando para ele. Não pergunta mais nada. Só faz que sim, uma vez, devagar, como quem guarda uma informação num lugar seguro.", proxima: "c3_08k" },
+    c3_08k: { quem: "kaito", texto: "Eu tenho que abrir a loja.", proxima: "c3_08l" },
+    c3_08l: { tipo: "narracao", texto: "Eu levo ele até a porta. No corredor, ele coloca o capacete debaixo do braço e vira para mim.", proxima: "c3_08m" },
+    c3_08m: { quem: "kaito", texto: "Ele lavou a tigela dele? Ou você lava tudo?", proxima: "c3_08n" },
+    c3_08n: { quem: "eu", texto: "Ele lava. E alinha no escorredor.", proxima: "c3_08o" },
+    c3_08o: { quem: "kaito", texto: "...Tá. Liga.", proxima: "c3_08p" },
+    c3_08p: { tipo: "narracao", texto: "E desce. Eu ouço os passos dele na escada, depois o motor, depois mais nada. Quando eu volto para a cozinha, o Ren está empilhando a tigela dele em cima da minha, com os hashis alinhados do lado.", proxima: "c3_08q" },
+    c3_08q: { quem: "ren", texto: "Ele não me bateu.", proxima: "c3_08r" },
+    c3_08r: { quem: "eu", texto: "Ele não bate em quem já está quebrado.", proxima: "c3_10" },
     c3_10: { caminhos: [
       { flag: "Vai_ferro_velho", proxima: "c4_01" },
       { flag: "Ferro_velho_Takeo", proxima: "c4_01" }
     ], proxima: "c4_o01" },
 
     /* =================== CENA 4 — O FERRO-VELHO =================== */
-    c4_01: { tipo: "narracao", cenario: "galpao", transicao: "tempo", legenda: "10h — Cena 4", sprite: "victor", texto: "O ferro-velho da avenida é um galpão sem parede de um lado, com pilhas de lata, roda empilhada até o teto e um cachorro magro dormindo no sol. Tem cheiro de ferrugem e óleo velho. O Victor já está no portão, de pirulito na boca, as mãos no bolso. Chegou antes. Ele sempre chega antes.", proxima: "c4_02" },
+    c4_01: { tipo: "narracao", cenario: "cozinha", transicao: "tempo", legenda: "9h40 — Cena 4", sprite: "ren", texto: "Eu olho o relógio da cozinha. Quase dez. O Victor. O ferro-velho. Eu tinha esquecido. Eu não tinha esquecido. Eu só não sabia se ia.", proxima: "c4_01b" },
+    c4_01b: { quem: "eu", texto: "Ren. Eu combinei com o Victor de ir no ferro-velho da avenida. Às dez.", proxima: "c4_01c" },
+    c4_01c: { quem: "ren", texto: "Vai.", proxima: "c4_01d" },
+    c4_01d: { quem: "eu", texto: "Você vai ficar bem sozinho?", proxima: "c4_01e" },
+    c4_01e: { quem: "ren", texto: "Eu fiquei bem sozinho a vida inteira. Vai. Leva o celular. Liga pro Kaito se precisar.", proxima: "c4_01f" },
+    c4_01f: { quem: "eu", texto: "Você está me mandando ligar pro Kaito?", proxima: "c4_01g" },
+    c4_01g: { quem: "ren", texto: "Ele pediu. Eu ouvi.", proxima: "c4_01h" },
+    c4_01h: { tipo: "narracao", texto: "Eu me arrumo correndo, pego a mochila e deixo o remédio das duas em cima da mesa, do lado de um copo d'água, com um bilhete: “DUAS HORAS. NÃO ESQUECE.”", proxima: "c4_01i" },
+    c4_01i: { quem: "mensagem", rotulo: "Mensagem — SN", texto: "tô indo. atrasada uns dez minutos.", proxima: "c4_01j" },
+    c4_01j: { quem: "mensagem", rotulo: "Mensagem — Victor", texto: "Eu já estou aqui. Eu espero.", proxima: "c4_01k" },
+    c4_01k: { caminhos: [
+      { flag: "Ferro_velho_Takeo", proxima: "c4_01t" }
+    ], proxima: "c4_01l" },
+    c4_01t: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "Eu também estou indo! Com a caixa de ferramenta! Ela é pesada! Eu vou demorar!", proxima: "c4_01l" },
+    c4_01l: { sprite: null, tipo: "narracao", cenario: "rua", transicao: "tempo", legenda: "10h10", texto: "Eu pego o ônibus da esquina. Sábado de manhã, ônibus quase vazio, um senhor dormindo no banco da frente com a cabeça encostada no vidro. Eu fico olhando a avenida passar e pensando no Kaito encostado na pia, comendo de pé. No Ren perguntando quanto devia, olhando para ele.", proxima: "c4_01m" },
+    c4_01m: { sprite: "victor", cenario: "galpao", tipo: "narracao", texto: "Eu desço dois pontos depois. O ferro-velho da avenida é um galpão sem parede de um lado, com pilhas de lata, roda empilhada até o teto e um cachorro magro dormindo no sol. Tem cheiro de ferrugem e óleo velho. O Victor está no portão, de pirulito na boca, as mãos no bolso.", proxima: "c4_01n" },
+    c4_01n: { quem: "victor", texto: "Doze minutos.", proxima: "c4_01o" },
+    c4_01o: { quem: "eu", texto: "Eu avisei dez.", proxima: "c4_01p" },
+    c4_01p: { quem: "victor", texto: "Eu sei. Eu contei os dois a mais. ...Vem.", proxima: "c4_02" },
     c4_02: { caminhos: [
       { flag: "Ferro_velho_Takeo", proxima: "c4_t01" }
     ], proxima: "c4_03" },
@@ -170,7 +232,8 @@ Roteiro.registrar("capitulo53", {
     c4_11: { tipo: "narracao", texto: "Até o celular dele vibrar em cima do banco de plástico. Depois o meu. Depois o dele de novo. E de novo. Ele olha a tela. Para de mastigar. O pastel fica parado no meio do caminho.", proxima: "c5_01" },
 
     // --- Outro_sabado: ela não foi ---
-    c4_o01: { tipo: "narracao", cenario: "sala-sn", transicao: "tempo", legenda: "12h40 — Cena 4", sprite: "ren", texto: "Eu não fui no ferro-velho. Fico em casa, sentada no chão da sala, fazendo lição de química do lado do sofá, para o caso de o Ren precisar de alguma coisa. Ele não precisa. Mas fica acordado olhando eu errar a mesma equação três vezes, e corrige o meu oxigênio sem levantar a cabeça do travesseiro.", proxima: "c4_o02" },
+    c4_o01: { tipo: "narracao", cenario: "sala-sn", transicao: "tempo", legenda: "10h — Cena 4", sprite: "ren", texto: "Às dez, o celular vibra. Uma foto do Victor: o portão do ferro-velho, vazio, e o pé dele no canto da foto. Sem legenda. Ele foi mesmo assim.", proxima: "c4_o01b" },
+    c4_o01b: { tipo: "narracao", transicao: "tempo", legenda: "12h40", texto: "Eu fico em casa, sentada no chão da sala, fazendo lição de química do lado do sofá, para o caso de o Ren precisar de alguma coisa. Ele não precisa. Mas fica acordado olhando eu errar a mesma equação três vezes, e corrige o meu oxigênio sem levantar a cabeça do travesseiro.", proxima: "c4_o02" },
     c4_o02: { tipo: "narracao", texto: "Ao meio-dia e meia, o meu celular vibra em cima do caderno. Uma vez. Duas. Cinco. Não para. O Ren abre os olhos e olha para o celular antes de mim.", proxima: "c5_01" },
 
     /* =================== CENA 5 — A SERENA =================== */
