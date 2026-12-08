@@ -304,7 +304,7 @@ Roteiro.registrar("capitulo53", {
     /* =================== CENA 5 — O PASTEL =================== */
     ps_01: { tipo: "narracao", cenario: "rua", transicao: "tempo", legenda: "12h20 — Cena 5", sprite: "victor", texto: "Na barraca de pastel do lado do portão: banco de plástico, toldo listrado, óleo chiando. O tanque fica no chão, entre os nossos pés, como um terceiro cliente. O Victor pede carne com queijo sem perguntar o que eu quero. É o que eu ia pedir. Quando eu vou pegar o dinheiro, ele já pagou.", proxima: "ps_02" },
     ps_02: { quem: "eu", texto: "Como você sabia que eu ia pedir carne com queijo?", proxima: "ps_03" },
-    ps_03: { quem: "victor", texto: "Gatinha. Toda quinta, na cantina, você olha o de frango, pensa, suspira e pega o de carne com queijo. Eu fico na fila atrás de você. Eu sei o pedido da escola inteira. O Ryuji pede dois e diz que um é pra Hana.", proxima: "ps_04" },
+    ps_03: { quem: "victor", texto: "Gatinha. Toda quinta, na cantina, você olha o de frango, pensa, suspira e pega o de carne com queijo. Eu fico na fila atrás de você. Eu sei o pedido da escola inteira. O Ryuji pede dois e come os dois.", proxima: "ps_04" },
     ps_04: { quem: "eu", texto: "Você presta atenção em tudo?", proxima: "ps_05" },
     ps_05: { quem: "victor", texto: "Eu presto atenção em tudo. Menos nas aulas.", proxima: "ps_06" },
     ps_06: { tipo: "pensamento", texto: "Ele fala rindo. Mas eu lembro de todas as vezes em que ele sabia uma coisa que ninguém tinha contado pra ele.", proxima: "ps_07" },
@@ -426,19 +426,9 @@ Roteiro.registrar("capitulo53", {
     vt_07: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "[áudio de 40 segundos: um motor ligando, alguém gritando, e uma senhora dizendo que o bolo afundou] ELA LIGOU.", proxima: "vt_08" },
     vt_08: { quem: "mensagem", rotulo: "Mensagem — Ryuji", texto: "socorro. carta. diretor. ...deixa. o Blake me ajudou. ficou parecendo que eu sou uma pessoa. não conta pra ninguém.", proxima: "vt_09" },
     vt_09: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "Treino aberto hoje. Um menino do primeiro ano caiu certo na primeira vez. Lembrei de você.", proxima: "vt_10" },
-    vt_10: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Sábado lotado. Meu tio cantou a tarde inteira e eu lavei cento e quarenta tigelas. Chegou bem em casa?", proxima: "vt_esc" },
+    vt_10: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Sábado lotado. Meu tio cantou a tarde inteira e eu lavei cento e quarenta tigelas. Chegou bem em casa?", proxima: "vt_11" },
 
-    // ▶ ESCOLHA 9 — Quem responder primeiro
-    vt_esc: { escolhas: [
-      { texto: "A. O Takeo. “Eu ouvi o motor daqui. Parabéns.”", proxima: "vt_a1", pontos: { takeo: 2 }, flags: ["Respondeu_Takeo_53"] },
-      { texto: "B. O Ryuji. “Eu sempre soube que você era uma pessoa.”", proxima: "vt_b1", pontos: { ryuji: 2 }, flags: ["Respondeu_Ryuji_53"] },
-      { texto: "C. O Kaito. “Cento e quarenta?? Dorme.”", proxima: "vt_c1", pontos: { kaito: 2 }, flags: ["Respondeu_Kaito_53"] },
-      { texto: "D. O Blake. “Eu caio certo até hoje.”", proxima: "vt_d1", pontos: { blake: 2 }, flags: ["Respondeu_Blake_53"] }
-    ]},
-    vt_a1: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "Eu chorei um pouco. Foi o cheiro de gasolina. E o bolo.", proxima: "vt_20" },
-    vt_b1: { quem: "mensagem", rotulo: "Mensagem — Ryuji", texto: "NÃO CONTA.", proxima: "vt_20" },
-    vt_c1: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Vou tentar. Ele começou a cantar de novo.", proxima: "vt_20" },
-    vt_d1: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "Eu sei. Você bate o braço forte demais.", proxima: "vt_20" },
+    vt_11: { tipo: "narracao", texto: "Eu leio tudo com a testa encostada no vidro do ônibus. Respondo depois. Agora eu só quero ficar olhando a avenida passar.", proxima: "vt_20" },
     vt_20: { tipo: "narracao", cenario: "frente-casa-sn-tarde", transicao: "tempo", legenda: "18h20", sprite: null, texto: "Eu desço na esquina quando o sol já está quase indo. Subo a escada devagar, com ferrugem no braço e cheiro de óleo no cabelo.", proxima: "vt_20b" },
     vt_20b: { tipo: "narracao", cenario: "sala-sn", sprite: "ren", texto: "Lá dentro, o Ren está acordado. Ele olha para o meu nariz.", proxima: "vt_21" },
     vt_21: { quem: "ren", texto: "Você está laranja.", proxima: "vt_22" },
@@ -451,9 +441,9 @@ Roteiro.registrar("capitulo53", {
     c5_01: { tipo: "narracao", cenario: "cozinha-sn-noite", transicao: "tempo", legenda: "Sábado, 21h — Cena 7", sprite: "ren", texto: "À noite, a casa está quieta. Eu e o Ren na cozinha, com dois copos de leite morno. Lá fora, uma moto passa longe.", proxima: "c5_02" },
     c5_02: { quem: "ren", texto: "Como foi a sua tarde?", proxima: "c5_03" },
     c5_03: { tipo: "narracao", texto: "Ele pergunta como quem não sabe se pode perguntar. É a primeira vez que ele me pergunta alguma coisa sobre mim.", proxima: "c5_04" },
-    c5_04: { quem: "eu", texto: "Foi boa. ...Ninguém nunca te pergunta como foi a sua tarde, né?", proxima: "c5_05" },
-    c5_05: { quem: "ren", texto: "Não. Por isso eu perguntei. Pra ver como é.", proxima: "c5_06" },
-    c5_06: { quem: "eu", texto: "E como é?", proxima: "c5_07" },
+    c5_04: { quem: "eu", texto: "Foi boa. Eu achei um tanque de moto num ferro-velho e voltei laranja.", proxima: "c5_05" },
+    c5_05: { quem: "ren", texto: "Eu vi. Ainda tem um pouco atrás da orelha. ...Eu nunca tinha perguntado isso pra ninguém.", proxima: "c5_06" },
+    c5_06: { quem: "eu", texto: "E como é perguntar?", proxima: "c5_07" },
     c5_07: { quem: "ren", texto: "...Estranho. Bom. Estranho.", proxima: "c6_01" },
 
     /* =================== CENA 8 — A FOTO =================== */
@@ -473,7 +463,7 @@ Roteiro.registrar("capitulo53", {
     c6_14: { quem: "mensagem", rotulo: "Mensagem — Ryuji (grupo dos meninos)", texto: "eu não ligo pra conta. eu ligo pra quem tá do lado dela de madrugada sem a gente saber.", proxima: "c6_15" },
     c6_15: { tipo: "narracao", texto: "O Victor não escreve nada. O Takeo não escreve nada. O “visualizado” dos dois aparece embaixo, um do lado do outro.", proxima: "c6_esc3" },
 
-    // ▶ ESCOLHA 10 — O que fazer
+    // ▶ ESCOLHA 9 — O que fazer
     c6_esc3: { escolhas: [
       { texto: "A. Escrever no grupo. “É um amigo. Ele estava passando mal. Eu levei pra casa.”", proxima: "c6_a01", pontos: {}, flags: ["Amigo_mal"] },
       { texto: "B. Não responder no grupo. Ligar pro Kaito.", proxima: "c6_b01", pontos: { kaito: 2 }, flags: ["Ligou_Kaito_foto"] },
@@ -608,8 +598,8 @@ Roteiro.registrar("capitulo53", {
  *  • OFICINA: a mãe do Victor ("A PADROEIRA!"), a foto da SN na parede. O estalo da moto vermelha (Achou_barulho / Graxa_Victor).
  *    Lixando o tanque: um pedaço do verde antigo. (Aprendeu_vela / Foto_tanque / Caramelo_tarde).
  *  • VOLTA: "Você veio. O resto é lata." Mensagens: Takeo ligou a moto · Ryuji e a carta (o Blake ajudou) · Blake no treino ·
- *    Kaito lavou 140 tigelas. (Respondeu_Takeo_53 / Respondeu_Ryuji_53 / Respondeu_Kaito_53 / Respondeu_Blake_53).
- *  • NOITE: o Ren pergunta "Como foi a sua tarde?" pela primeira vez.
+ *    Kaito lavou 140 tigelas.
+ *  • NOITE: o Ren pergunta "Como foi a sua tarde?". "Eu nunca tinha perguntado isso pra ninguém."
  *  • A FOTO (22h40): conta fake, SN de madrugada com um encapuzado na esquina da padaria. NINGUÉM SABE QUE É O REN.
  *    (Amigo_mal / Ligou_Kaito_foto / Desligou_foto). O KAITO NO GRUPO: "Era eu." — passou na lan depois da loja, de capuz.
  *    O Ryuji se acalma. O Blake manda ignorar.
@@ -621,14 +611,14 @@ Roteiro.registrar("capitulo53", {
  *
  * ESCOLHAS DO CAPÍTULO
  *  1 O lámen (subir / contar) · 2 Antes de sair · 3 O som do tanque · 4 O tanque · 5 A pechincha · 6 No pastel ·
- *  7 O estalo · 8 No fim da tarde · 9 Quem responder · 10 A foto · Rota
+ *  7 O estalo · 8 No fim da tarde · 9 A foto · Rota
  *
  * FLAGS NOVAS
  *  Kaito_subiu · Manda_dormir · Contou_hoje · Um_amigo · Mentiu_sozinha
  *  Bilhete_remedio · Celular_Ren · Volto_cedo · Escutou_tanque · Amassou_tanque · Zoando_Victor
  *  Mostrar_pai · So_sua · Carregou_tanque · Quieta_pechincha · Ferrugem_borda · Completou_dez
  *  Nome_moto · Pai_Victor · Estar_la · Achou_barulho · Graxa_Victor · Aprendeu_vela · Foto_tanque · Caramelo_tarde
- *  Respondeu_Takeo_53 · Respondeu_Ryuji_53 · Respondeu_Kaito_53 · Respondeu_Blake_53 · Amigo_mal · Ligou_Kaito_foto · Desligou_foto
+ *  Amigo_mal · Ligou_Kaito_foto · Desligou_foto
  *  Nao_devia_mentir · Obrigada_mentira · Faz_agora · Acredita_Takeo · Conta_segunda_Takeo · Ligou_moto
  *  Conta_segunda_Blake · Confia_mais_Blake · Conta_Ryuji_Blake · Segura_Ryuji · Precisava_ajuda · Serena_mente
  *  Obrigada_Victor_53 · Como_sabe_Victor · Serena_sabe
