@@ -492,15 +492,24 @@ const Capitulos = [
     pagina: "src/html/capitulo52.html",
     capa: "src/imagens/cenarios/lanhouse.png",
     descricao: "Um ovo com cebolinha, uma camiseta escrita POSTE e um cavaleiro que perdeu pra uma parede."
+  },
+  {
+    id: "capitulo53",
+    numero: 53,
+    titulo: "Fogo baixo",
+    subtitulo: "",
+    pagina: "src/html/capitulo53.html",
+    capa: "src/imagens/cenarios/cozinha.png",
+    descricao: "Um ovo no fogo baixo, um pote de lámen que ninguém deixa pagar e um tanque de moto no ferro-velho."
   }
 ];
 
 /* Próximo capítulo, ainda não escrito: aparece bloqueado */
 const CapituloEmBreve = {
-  numero: 53,
-  titulo: "Capítulo 53",
+  numero: 54,
+  titulo: "Capítulo 54",
   capa: "src/imagens/cenarios/sala-de-estar.jpg",
-  descricao: "Sábado. A mãe volta do plantão às oito."
+  descricao: "Em breve."
 };
 
 const capituloPorId = id => Capitulos.find(c => c.id === id);
