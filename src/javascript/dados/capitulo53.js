@@ -225,9 +225,9 @@ Roteiro.registrar("capitulo53", {
     fv_11: { quem: "desconhecido", rotulo: "Dono do ferro-velho", texto: "O menino da oficina. Hoje veio com ajudante?", proxima: "fv_12" },
     fv_12: { quem: "victor", texto: "Ajudante não, seu Zé. Ela é a especialista. Eu sou só o rosto bonito da operação.", proxima: "fv_13" },
     fv_13: { quem: "eu", texto: "Especialista em quê?", proxima: "fv_14" },
-    fv_14: { quem: "victor", texto: "Em escutar, gatinha. Você escuta motor. Pouca gente escuta. Hoje a gente vai escutar lata.", proxima: "fv_15" },
+    fv_14: { quem: "victor", texto: "Em escutar. Você escuta motor. Pouca gente escuta. Hoje a gente vai escutar lata.", proxima: "fv_15" },
     fv_15: { tipo: "narracao", texto: "Ele anda pelo ferro-velho como quem conhece o lugar de cor e, mesmo assim, tropeça em três pneus no caminho, pedindo desculpa para cada um. Em cada tanque que encontra, ele bate de leve com o nó do dedo, encosta a orelha e segue.", proxima: "fv_16" },
-    fv_16: { quem: "eu", texto: "O que você está fazendo?", proxima: "fv_17" },
+    fv_16: { quem: "eu", texto: "Escuto é?? O que você está fazendo?", proxima: "fv_17" },
     fv_17: { quem: "victor", texto: "Tanque bom tem som de sino. Tanque podre tem som de lata de biscoito. Eu aprendi isso com seis anos e nunca mais esqueci. É a única coisa que eu nunca esqueci. Bate nesse, gatinha.", proxima: "fv_esc" },
 
     // ▶ ESCOLHA 3 — O som do tanque
@@ -238,7 +238,7 @@ Roteiro.registrar("capitulo53", {
     ]},
     fv_a1: { tipo: "narracao", texto: "Eu bato. Uma vez. Fecho os olhos. O som sai curto, chocho, e morre antes de terminar.", proxima: "fv_a2" },
     fv_a2: { quem: "eu", texto: "Lata de biscoito.", proxima: "fv_a3" },
-    fv_a3: { quem: "victor", texto: "...Lata de biscoito. GATINHA. Você tem ouvido de mecânico. Eu vou chorar.", proxima: "fv_a4" },
+    fv_a3: { quem: "victor", texto: "...Lata de biscoito. Você tem ouvido de mecânico. Eu vou chorar.", proxima: "fv_a4" },
     fv_a4: { tipo: "narracao", texto: "Ele tira o pirulito da boca para comemorar, deixa cair no chão de terra e fica olhando para ele com luto verdadeiro.", proxima: "fv_20" },
     fv_b1: { tipo: "narracao", texto: "Eu bato. Forte demais. O tanque afunda com um barulho seco e fica lá, com a marca do meu dedo no meio.", proxima: "fv_b2" },
     fv_b2: { quem: "victor", texto: "...Tá. Esse não era o que a gente ia levar. Graças a Deus. Seu Zé, o senhor não viu nada!", proxima: "fv_b3" },
@@ -259,18 +259,22 @@ Roteiro.registrar("capitulo53", {
 
     // ▶ ESCOLHA 4 — O tanque
     fv_esc2: { escolhas: [
-      { texto: "A. “Quando ela ligar, você vai mostrar pra ele?”", proxima: "fv_2a1", pontos: { victor: 2 }, flags: ["Mostrar_pai"] },
-      { texto: "B. “Ela não precisa ser pra ninguém. Pode ser só sua.”", proxima: "fv_2b1", pontos: { victor: 3 }, flags: ["So_sua"] },
-      { texto: "C. Pegar o outro lado do tanque e ajudar a carregar.", proxima: "fv_2c1", pontos: { victor: 3 }, flags: ["Carregou_tanque"] }
+      { texto: "A. “Então é ela.”", proxima: "fv_2a1", pontos: { victor: 3 }, flags: ["Entao_e_ela"] },
+      { texto: "B. “Ela tá horrível, Victor.”", proxima: "fv_2b1", pontos: { victor: 3 }, flags: ["Tanque_horrivel"] },
+      { texto: "C. Agachar do lado dele, sem falar nada.", proxima: "fv_2c1", pontos: { victor: 2 }, flags: ["Agachou_tanque"] }
     ]},
-    fv_2a1: { quem: "victor", texto: "Eu não sei onde ele mora. Mas eu sei o barulho do motor. Se ele passar perto, ele vai saber.", proxima: "fv_2a2" },
-    fv_2a2: { quem: "eu", texto: "E você quer que ele saiba?", proxima: "fv_2a3" },
-    fv_2a3: { quem: "victor", texto: "...Eu quero que ele escute. Só isso. Depois ele pode ir embora de novo. Ele é bom nisso.", proxima: "fv_30" },
-    fv_2b1: { quem: "victor", texto: "...Ninguém nunca falou isso.", proxima: "fv_2b2" },
-    fv_2b2: { tipo: "narracao", texto: "Ele fica olhando o tanque. Depois limpa a ferrugem da borda com a manga, devagar, como quem tira poeira de foto velha. Quando levanta a cabeça, funga alto e diz que é alergia a ferro-velho.", proxima: "fv_30" },
-    fv_2c1: { tipo: "narracao", texto: "A gente levanta junto. Eu tomo cuidado para levantar só a minha metade.", proxima: "fv_2c2" },
-    fv_2c2: { quem: "victor", texto: "...Valeu, gatinha. Você podia ter levantado sozinha. Eu sei que podia. Eu vi a grade.", proxima: "fv_2c3" },
-    fv_2c3: { quem: "eu", texto: "Podia. Mas o tanque é seu. Eu só ajudo a carregar.", proxima: "fv_30" },
+    fv_2a1: { quem: "eu", texto: "Então é ela.", proxima: "fv_2a2" },
+    fv_2a2: { quem: "victor", texto: "...É ela. Gatinha, é ela. Do mesmo ano. Olha o encaixe da tampa. Ninguém fabrica mais isso.", proxima: "fv_2a3" },
+    fv_2a3: { tipo: "narracao", texto: "Ele vira o tanque nas mãos, mostrando cada amassado como se fosse um detalhe de joia. Quando olha para mim, os olhos dele estão brilhando, e ele finge que é poeira.", proxima: "fv_2a4" },
+    fv_2a4: { quem: "victor", texto: "Eu procuro esse tanque faz dois anos. Dois. E ele estava embaixo de uma geladeira. Que humilhação pra ela.", proxima: "fv_30" },
+    fv_2b1: { quem: "eu", texto: "Ela tá horrível, Victor.", proxima: "fv_2b2" },
+    fv_2b2: { quem: "victor", texto: "Horrível! Podre! Amassada! Com cheiro de rato!", proxima: "fv_2b3" },
+    fv_2b3: { tipo: "narracao", texto: "Ele abraça o tanque contra o peito, de ferrugem e tudo, como quem protege um filhote.", proxima: "fv_2b4" },
+    fv_2b4: { quem: "victor", texto: "É perfeita. Não fala assim dela, ela tá ouvindo.", proxima: "fv_30" },
+    fv_2c1: { tipo: "narracao", texto: "Eu agacho do lado dele, no chão de terra, e fico olhando o tanque também. Ninguém fala nada. Lá na frente, o rádio do seu Zé grita um gol.", proxima: "fv_2c2" },
+    fv_2c2: { quem: "victor", texto: "Ele me deixava sentar em cima dela. Do tanque. Eu tinha uns cinco anos. Eu achava que era um cavalo.", proxima: "fv_2c3" },
+    fv_2c3: { tipo: "narracao", texto: "Ele fala baixo, sem olhar para mim. Depois respira fundo, levanta de uma vez, bate a cabeça numa prateleira, xinga baixinho e volta a ser o Victor.", proxima: "fv_2c4" },
+    fv_2c4: { quem: "victor", texto: "Ai. Tá. Bora, gatinha. Antes que o seu Zé descubra o que ela vale.", proxima: "fv_30" },
     fv_30: { tipo: "narracao", texto: "Na saída, o seu Zé pede oitenta. O Victor coloca a mão no peito como se tivesse levado um tiro. Oferece trinta. O seu Zé ri. O Victor ri mais alto. Os dois ficam rindo um da cara do outro enquanto o jogo do rádio vai para o intervalo.", proxima: "fv_31" },
     fv_31: { quem: "desconhecido", rotulo: "Dono do ferro-velho", texto: "Sessenta. É tanque original. Ninguém tem mais isso.", proxima: "fv_32" },
     fv_32: { quem: "victor", texto: "Seu Zé, gatinho, meu amigo. Por isso ninguém compra. Quarenta, e eu venho aqui toda semana fazer companhia pro senhor.", proxima: "fv_33" },
@@ -592,7 +596,7 @@ Roteiro.registrar("capitulo53", {
  *  • ANTES DE SAIR: (Bilhete_remedio / Celular_Ren / Volto_cedo). Se Outro_sabado, ela muda de ideia e vai mesmo assim.
  *  • FERRO-VELHO com o Victor (e o Takeo, se Ferro_velho_Takeo; ele sai ao meio-dia pra ligar a moto).
  *    "Tanque bom tem som de sino." (Escutou_tanque / Amassou_tanque / Zoando_Victor). O tanque verde-escuro: "Era dessa cor."
- *    (Mostrar_pai / So_sua / Carregou_tanque). Pechincha (Quieta_pechincha / Ferrugem_borda / Completou_dez).
+ *    (Entao_e_ela / Tanque_horrivel / Agachou_tanque). Pechincha (Quieta_pechincha / Ferrugem_borda / Completou_dez).
  *  • PASTEL: "Só no que faz barulho diferente." (Nome_moto: a moto se chama Sino / Pai_Victor: a mancha de óleo / Estar_la).
  *    Se ele viu o Ren na lan: "O cara de ontem. Ele está melhor?"
  *  • OFICINA: a mãe do Victor ("A PADROEIRA!"), a foto da SN na parede. O estalo da moto vermelha (Achou_barulho / Graxa_Victor).
@@ -616,7 +620,7 @@ Roteiro.registrar("capitulo53", {
  * FLAGS NOVAS
  *  Kaito_subiu · Manda_dormir · Contou_hoje · Um_amigo · Mentiu_sozinha
  *  Bilhete_remedio · Celular_Ren · Volto_cedo · Escutou_tanque · Amassou_tanque · Zoando_Victor
- *  Mostrar_pai · So_sua · Carregou_tanque · Quieta_pechincha · Ferrugem_borda · Completou_dez
+ *  Entao_e_ela · Tanque_horrivel · Agachou_tanque · Quieta_pechincha · Ferrugem_borda · Completou_dez
  *  Nome_moto · Pai_Victor · Estar_la · Achou_barulho · Graxa_Victor · Aprendeu_vela · Foto_tanque · Caramelo_tarde
  *  Amigo_mal · Ligou_Kaito_foto · Desligou_foto
  *  Nao_devia_mentir · Obrigada_mentira · Faz_agora · Acredita_Takeo · Conta_segunda_Takeo · Ligou_moto
