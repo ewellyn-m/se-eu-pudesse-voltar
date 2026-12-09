@@ -16,6 +16,8 @@
  *    • O KAITO NÃO É DA SALA DA SN. Ele é da sala da SERENA.
  *    • O professor de história sorteia duplas para um trabalho de quinze dias. Kaito e Serena caem juntos.
  *      O Kaito não sabia do sorteio antes. Trabalho em dupla: um dia na casa de cada um.
+ *      O TRABALHO: história do bairro. Entrevistar um morador antigo + cartaz. Apresentação em quinze dias.
+ *      A Serena escolhe o tio do Kaito como entrevistado (a loja está no bairro há décadas).
  *    • A Serena ainda quer o Kaito de volta e tenta de tudo, do jeito dela: boato, foto com legenda, plateia,
  *      invadir os lugares dele (a loja do tio) e transformar a SN na vilã da história.
  *    • Boato novo: "a SN estava com outro e o Kaito mentiu pra não passar vergonha."
@@ -68,15 +70,15 @@ Roteiro.registrar("capitulo55", {
     c2_03: { quem: "eu", texto: "Mais ou menos. E você?", proxima: "c2_04" },
     c2_04: { quem: "kaito", texto: "O tio cantou até uma da manhã. Depois eu fiquei olhando o teto.", proxima: "c2_05" },
     c2_05: { tipo: "narracao", texto: "Eu coloco o capacete. Ele espera eu fechar a fivela. Depois confere a fivela com dois dedos, rápido, como faz todo dia, como se eu não soubesse fechar uma fivela.", proxima: "c2_06" },
-    c2_06: { quem: "kaito", texto: "Se alguém falar alguma coisa hoje, me manda mensagem. Eu fico no bloco B, mas eu atravesso a escola.", proxima: "c2_esc2" },
+    c2_06: { quem: "kaito", texto: "Se alguém falar alguma coisa hoje, me manda mensagem.", proxima: "c2_esc2" },
 
     // ▶ ESCOLHA 2 — Na moto
     c2_esc2: { escolhas: [
-      { texto: "A. “Você vai atravessar a escola inteira por causa de um boato?”", proxima: "c2_2a1", pontos: { kaito: 3 }, flags: ["Atravessa_escola"] },
+      { texto: "A. “E você vai fazer o quê? Atravessar a escola por causa de um boato?”", proxima: "c2_2a1", pontos: { kaito: 3 }, flags: ["Atravessa_escola"] },
       { texto: "B. “Eu sei me virar, Kaito.”", proxima: "c2_2b1", pontos: { kaito: 2 }, flags: ["Sei_me_virar"] },
       { texto: "C. Segurar na camisa dele. “Só dirige.”", proxima: "c2_2c1", pontos: { kaito: 2 }, flags: ["So_dirige"] }
     ]},
-    c2_2a1: { quem: "kaito", texto: "Por você. O boato é detalhe.", proxima: "c2_20" },
+    c2_2a1: { quem: "kaito", texto: "Por que não?", proxima: "c2_20" },
     c2_2b1: { quem: "kaito", texto: "Eu sei que sabe. Mesmo assim, manda. Eu gosto de saber.", proxima: "c2_20" },
     c2_2c1: { tipo: "narracao", texto: "Ele liga a moto. E dirige mais devagar que o normal, o caminho inteiro, como quem quer que a escola demore a chegar.", proxima: "c2_20" },
     c2_20: { tipo: "narracao", cenario: "saida-colegio", transicao: "tempo", legenda: "7h10", texto: "No portão da escola, eu sinto antes de ouvir. Os olhares. As cabeças virando. Um grupo do segundo ano para de rir quando a moto passa e volta a rir quando a moto para.", proxima: "c2_21" },
@@ -116,7 +118,7 @@ Roteiro.registrar("capitulo55", {
     c3_18: { quem: "mensagem", rotulo: "Story — Serena", texto: "o professor sorteou. o universo concordou. 🤍 dupla de novo.", proxima: "c3_19" },
     c3_19: { tipo: "pensamento", texto: "“De novo.” Duas palavras. Uma escola inteira lendo. E ninguém vai lembrar que foi um papel tirado de um pote. Vão lembrar de “de novo”.", proxima: "c3_20" },
     c3_20: { tipo: "narracao", texto: "O meu celular vibra. Não é a Serena. É ele.", proxima: "c3_21" },
-    c3_21: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "O professor sorteou dupla pro trabalho de história. Caiu eu e ela. Quinze dias. Eu ia te contar primeiro. Ela postou antes de eu pegar o celular.", proxima: "c3_esc4" },
+    c3_21: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "O professor sorteou dupla pro trabalho de história. É sobre a história do bairro: entrevistar um morador antigo e montar um cartaz. Quinze dias pra apresentar. Caiu eu e ela. Eu ia te contar primeiro. Ela postou antes de eu pegar o celular.", proxima: "c3_esc4" },
 
     // ▶ ESCOLHA 4 — Responder o Kaito
     c3_esc4: { escolhas: [
@@ -135,7 +137,7 @@ Roteiro.registrar("capitulo55", {
     c4_03: { quem: "desconhecido", rotulo: "Outra menina", texto: "Coitado. E ainda leva ela de moto todo dia.", proxima: "c4_04" },
     c4_04: { tipo: "narracao", texto: "Elas me veem. Param de falar. Uma delas sorri como quem pede desculpa e não sente muito.", proxima: "c4_05" },
     c4_05: { tipo: "pensamento", texto: "Ah. É isso. O Ren tinha razão. Ela não está falando da foto. Ela está contando uma história nova. Uma em que o Kaito é o coitado. E eu sou o motivo.", proxima: "c4_06" },
-    c4_06: { tipo: "pensamento", texto: "A gente nem namora. Mas isso não importa pra história dela. A história dela só precisa de um coitado, uma culpada e uma amiga de infância que estava sempre ali, esperando ele perceber.", proxima: "c4_07" },
+    c4_06: { tipo: "pensamento", texto: "A gente nem namora. Mas isso não importa pra história dela. A história dela só precisa de um coitado, uma culpada e uma ex namorada que estava sempre ali, esperando ele perceber.", proxima: "c4_07" },
     c4_07: { tipo: "narracao", texto: "Eu respiro. Conto até cinco. Deixo o corredor para trás. O intervalo tem vinte minutos. E eu decido com quem eu passo.", proxima: "c4_esc5" },
 
     // ▶ ESCOLHA 5 — O intervalo (livre)
@@ -161,7 +163,7 @@ Roteiro.registrar("capitulo55", {
       { texto: "B. “Faz o trabalho. Faz bem feito. Tira dez. É o que mais vai irritar ela.”", proxima: "c5_kb1", pontos: { kaito: 3 }, flags: ["Tira_dez"] },
       { texto: "C. “Não precisa me explicar onde você vai, Kaito.”", proxima: "c5_kc1", pontos: { kaito: 1 }, flags: ["Nao_precisa_explicar"] }
     ]},
-    c5_ka1: { quem: "kaito", texto: "Eu falei biblioteca. Ela disse que tem cartaz pra fazer e que não cabe cartaz na biblioteca. O professor concordou com ela.", proxima: "c5_k20" },
+    c5_ka1: { quem: "kaito", texto: "Eu falei biblioteca. Ela disse que tem entrevista pra marcar e cartaz pra montar, e que nada disso cabe numa biblioteca. O professor concordou com ela.", proxima: "c5_k20" },
     c5_kb1: { tipo: "narracao", texto: "O canto da boca dele sobe. Quase nada. Para o Kaito, é uma gargalhada.", proxima: "c5_kb2" },
     c5_kb2: { quem: "kaito", texto: "Dez. Tá.", proxima: "c5_k20" },
     c5_kc1: { quem: "kaito", texto: "Eu sei que não precisa. Eu quero.", proxima: "c5_k20" },
@@ -339,7 +341,7 @@ Roteiro.registrar("capitulo55", {
     c8_22: { quem: "eu", texto: "Três horas de história do Japão?", proxima: "c8_23" },
     c8_23: { quem: "kaito", texto: "Quarenta minutos de história. O resto foi ela falando da gente. De antes. Do nono ano. Dos lugares. Eu falei que acabou. Ela chorou. Na sala da casa dela. A mãe dela apareceu na porta e me olhou como se eu tivesse batido nela.", proxima: "c8_24" },
     c8_24: { tipo: "narracao", texto: "Ele para. Do outro lado, um carro passa. Ele espera o carro passar.", proxima: "c8_25" },
-    c8_25: { quem: "kaito", texto: "Aí ela parou de chorar. Do nada. Secou o rosto. E disse que amanhã é a vez da minha casa. Na loja do meu tio. Que ela já tinha ligado pra ele. Que ele adorou a ideia.", proxima: "c8_26" },
+    c8_25: { quem: "kaito", texto: "Aí ela parou de chorar. Do nada. Secou o rosto. E disse que amanhã é a vez da minha casa. Que o entrevistado vai ser o meu tio, porque a loja está no bairro faz mais tempo que a gente é vivo. Que ela já tinha ligado pra ele. Que ele adorou a ideia.", proxima: "c8_26" },
     c8_26: { tipo: "pensamento", texto: "A loja do tio. O balcão onde eu como lámen. A cozinha pequena com vapor. O único lugar onde o Kaito canta junto com o rádio quando acha que ninguém está ouvindo.", proxima: "c8_27" },
     c8_27: { quem: "kaito", texto: "Eu não sabia que ela ainda tinha o número dele.", proxima: "c8_esc9" },
 
@@ -456,7 +458,7 @@ Roteiro.registrar("capitulo55", {
  *    novo chega perto do Kaito.
  *  • MIO E HANA (Volta_meninas_55 / Contar_meninas_depois): sabem que era "alguém machucado", sem o nome. A Mio prometeu:
  *    nenhuma conta fake.
- *  • → NO 56: terça, quatro da tarde, a loja do tio. A Serena no balcão. A SN como cliente. O tio no meio sem saber de nada.
+ *  • → NO 56: terça, quatro da tarde, a loja do tio (entrevista com o tio pro trabalho). A Serena no balcão. A SN como cliente. O tio no meio sem saber de nada.
  *    O Victor "por acaso" na mesma rua.
  *
  * ESCOLHAS DO CAPÍTULO
