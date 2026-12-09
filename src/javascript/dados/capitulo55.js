@@ -378,7 +378,7 @@ Roteiro.registrar("capitulo55", {
     ]},
     rk_a1: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Avisei. Ele perguntou se a cliente das quatro é a que canta Evidências. Eu não respondi. Ele cantou Evidências.", proxima: "r_fim" },
     rk_b1: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Boa noite, Evidências.", proxima: "r_fim" },
-    rk_c1: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Cansado. Ela fala muito. Você fala pouco hoje. Eu prefiro o seu pouco.", proxima: "r_fim" },
+    rk_c1: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Cansado. Ela fala demais", proxima: "r_fim" },
 
     // ---------- Rota Takeo ----------
     rt_01: { tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Segunda, 22h", sprite: null, texto: "Dez da noite. O Takeo.", proxima: "rt_02" },

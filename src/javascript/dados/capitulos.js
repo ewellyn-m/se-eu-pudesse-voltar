@@ -519,13 +519,22 @@ const Capitulos = [
     pagina: "src/html/capitulo55.html",
     capa: "src/imagens/cenarios/sala-de-aula.jpg",
     descricao: "Um papel tirado de um pote, um boato novo no corredor e uma reunião que era pra durar uma hora."
+  },
+  {
+    id: "capitulo56",
+    numero: 56,
+    titulo: "Bom dia",
+    subtitulo: "",
+    pagina: "src/html/capitulo56.html",
+    capa: "src/imagens/cenarios/loja-lamen.png",
+    descricao: "Um bom dia no fundo da sala, um pote de viagem devolvido e um carro preto embaixo do poste."
   }
 ];
 
 /* Próximo capítulo, ainda não escrito: aparece bloqueado */
 const CapituloEmBreve = {
-  numero: 56,
-  titulo: "Capítulo 56",
+  numero: 57,
+  titulo: "Capítulo 57",
   capa: "src/imagens/cenarios/sala-de-estar.jpg",
   descricao: "Em breve."
 };
