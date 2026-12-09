@@ -170,7 +170,7 @@ Roteiro.registrar("capitulo54", {
     c4_05: { tipo: "narracao", texto: "Ele não responde. Fica olhando para o joelho. O braço que sarou está apoiado em cima dele, quieto.", proxima: "c4_06" },
     c4_06: { quem: "takeo", texto: "Por quê?", proxima: "c4_07" },
     c4_07: { tipo: "narracao", texto: "Não é acusação. É uma pergunta de verdade. Ele quer entender. Ele sempre quer entender.", proxima: "c4_08" },
-    c4_08: { quem: "eu", texto: "Numa dessas noites, quando ele não conseguia dormir por causa da costela, ele me contou uma coisa.", proxima: "c4_09" },
+    c4_08: { quem: "eu", texto: "Um tempo atrás, antes de tudo isso, o Ren me contou uma coisa. Em pedaços. Um pedaço de cada vez.", proxima: "c4_09" },
     c4_09: { quem: "eu", texto: "Ele disse que a gente já se conhecia. De pequenos. Eu tinha uns cinco anos. Ele usava uns óculos enormes, de armação marrom, e andava com um tabuleiro de xadrez dobrado embaixo do braço. Um dia, eu sentei do lado dele e mexi as peças tudo errado. O cavalo andando reto. A torre pulando.", proxima: "c4_10" },
     c4_10: { quem: "eu", texto: "Eu não lembrava. Eu juro que eu não lembrava. Mas ele lembrava de tudo. Que a gente jogou errado a tarde inteira. Que eu voltei mais umas vezes, sempre no mesmo lugar. Que o meu cavalo era especial.", proxima: "c4_10b" },
     c4_10b: { quem: "eu", texto: "Ele disse que eu fui a única criança que brincava com ele. Que ele sofria bullying, e não só das outras crianças. Da própria família também. E que eu fui a única que nunca viu ele como diferente.", proxima: "c4_11" },
