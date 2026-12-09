@@ -171,17 +171,17 @@ Roteiro.registrar("capitulo54", {
     c4_06: { quem: "takeo", texto: "Por quê?", proxima: "c4_07" },
     c4_07: { tipo: "narracao", texto: "Não é acusação. É uma pergunta de verdade. Ele quer entender. Ele sempre quer entender.", proxima: "c4_08" },
     c4_08: { quem: "eu", texto: "Numa dessas noites, quando ele não conseguia dormir por causa da costela, ele me contou uma coisa.", proxima: "c4_09" },
-    c4_09: { quem: "eu", texto: "Ele disse que a gente se conhecia. De pequenos. Que eu morei perto da casa dele, quando eu era bem criança. Que a gente brincava no muro do quintal dele, porque ele não podia sair do quintal. Eu ia até o muro. Todo dia.", proxima: "c4_10" },
-    c4_10: { quem: "eu", texto: "Eu não lembrava. Eu juro que eu não lembrava. Mas ele lembrava de tudo. Do meu nome. Da minha mãe me chamando da janela. Do jeito que eu subia no muro.", proxima: "c4_10b" },
+    c4_09: { quem: "eu", texto: "Ele disse que a gente já se conhecia. De pequenos. Eu tinha uns cinco anos. Ele usava uns óculos enormes, de armação marrom, e andava com um tabuleiro de xadrez dobrado embaixo do braço. Um dia, eu sentei do lado dele e mexi as peças tudo errado. O cavalo andando reto. A torre pulando.", proxima: "c4_10" },
+    c4_10: { quem: "eu", texto: "Eu não lembrava. Eu juro que eu não lembrava. Mas ele lembrava de tudo. Que a gente jogou errado a tarde inteira. Que eu voltei mais umas vezes, sempre no mesmo lugar. Que o meu cavalo era especial.", proxima: "c4_10b" },
     c4_10b: { quem: "eu", texto: "Ele disse que eu fui a única criança que brincava com ele. Que ele sofria bullying, e não só das outras crianças. Da própria família também. E que eu fui a única que nunca viu ele como diferente.", proxima: "c4_11" },
-    c4_11: { quem: "eu", texto: "E aí um dia eu fui embora. A minha mãe se mudou. Sem avisar ninguém. E ele ficou no muro. Esperando. Ele disse que esperou uma semana inteira. Todo dia, no mesmo horário. Depois disso, ninguém mais foi até o muro. Nunca mais.", proxima: "c4_12" },
+    c4_11: { quem: "eu", texto: "E aí um dia eu sumi. Uma mulher veio me buscar, com muita pressa, e me levou pelo braço. Eu deixei o cavalo branco cair. E ele voltou. No mesmo lugar, no mesmo horário, com o tabuleiro embaixo do braço. Trinta e um dias. Choveu em nove. Ele foi nos nove.", proxima: "c4_12" },
     c4_12: { tipo: "narracao", texto: "O Takeo vira a cabeça devagar para mim. A luz automática acende sozinha, porque alguém abriu uma porta lá embaixo, e apaga de novo.", proxima: "c4_13" },
     c4_13: { quem: "eu", texto: "Isso não justifica nada, Takeo. Nada. O que ele fez com você não tem desculpa. Ele sabe. Eu sei.", proxima: "c4_14" },
-    c4_14: { quem: "eu", texto: "Mas quando eu achei ele naquele prédio, machucado, sozinho, eu lembrei do muro. De um menino esperando uma semana. E eu não consegui fechar os olhos. Eu tentei. Eu não consegui.", proxima: "c4_15" },
+    c4_14: { quem: "eu", texto: "Mas quando eu achei ele naquele prédio, machucado, sozinho, eu lembrei do menino de óculos. Esperando na chuva, trinta e um dias. E eu não consegui fechar os olhos. Eu tentei. Eu não consegui.", proxima: "c4_15" },
     c4_15: { tipo: "narracao", texto: "O Takeo fica quieto muito tempo. Lá embaixo, a porta do prédio bate. Alguém sobe a escada, vê a gente sentado no escuro, e desce de novo, sem falar nada.", proxima: "c4_16" },
-    c4_16: { quem: "takeo", texto: "Quando ele fez aquilo comigo... eu também estava sozinho. Ninguém foi até o muro.", proxima: "c4_17" },
+    c4_16: { quem: "takeo", texto: "Quando ele fez aquilo comigo... eu também estava sozinho. Ninguém sentou do meu lado.", proxima: "c4_17" },
     c4_17: { quem: "eu", texto: "Eu sei.", proxima: "c4_18" },
-    c4_18: { quem: "takeo", texto: "Mas você foi. Depois. Você foi até mim. O Ryuji foi. O Kaito foi. O Blake. O Victor. Todo mundo foi. Eu tive um muro com gente do outro lado.", proxima: "c4_19" },
+    c4_18: { quem: "takeo", texto: "Mas você sentou. Depois. Você foi até mim. O Ryuji foi. O Kaito foi. O Blake. O Victor. Todo mundo foi. Eu tive gente sentando do meu lado.", proxima: "c4_19" },
     c4_19: { quem: "takeo", texto: "Ele não teve.", proxima: "c4_esc5" },
 
     // ▶ ESCOLHA 5 — Na escada
@@ -193,7 +193,7 @@ Roteiro.registrar("capitulo54", {
     c4_5a1: { quem: "eu", texto: "Você não precisa perdoar ele, Takeo. Nunca. Isso é seu.", proxima: "c4_5a2" },
     c4_5a2: { quem: "takeo", texto: "Eu não perdoo. Eu não sei se um dia vou. Mas eu não quero que ele fique no chão. As duas coisas. Ao mesmo tempo. Igual o Kaito falou.", proxima: "c4_20" },
     c4_5b1: { quem: "eu", texto: "Você é a melhor pessoa que eu conheço. Isso me assusta às vezes.", proxima: "c4_5b2" },
-    c4_5b2: { quem: "takeo", texto: "Eu não sou bom. Eu só fico com medo de virar ele. De deixar alguém no muro. Eu tenho medo disso desde pequeno.", proxima: "c4_20" },
+    c4_5b2: { quem: "takeo", texto: "Eu não sou bom. Eu só fico com medo de virar ele. De deixar alguém esperando na chuva. Eu tenho medo disso desde pequeno.", proxima: "c4_20" },
     c4_5c1: { tipo: "narracao", texto: "Eu não falo nada. A gente fica ali, lado a lado, no escuro da escada, até a luz automática acender e apagar mais três vezes. No fim, ele encosta o ombro no meu. Só um pouco. Só para dizer que ainda está ali.", proxima: "c4_20" },
     c4_20: { quem: "takeo", texto: "O Ryuji vai demorar. Ele não perdoa rápido. Ele não perdoou nem o professor de matemática do sexto ano. Mas ele volta. Ele sempre volta.", proxima: "c4_21" },
     c4_21: { quem: "takeo", texto: "Eu falo com ele. Hoje à noite. Ele escuta mais quando é comigo.", proxima: "c4_22" },
@@ -221,7 +221,7 @@ Roteiro.registrar("capitulo54", {
     c5_6c1: { quem: "kaito", texto: "Ela não cansa. Eu conheço ela desde o nono ano. Ela nunca cansou de nada.", proxima: "c5_10" },
     c5_10: { quem: "kaito", texto: "Segunda. Seis e cinquenta.", proxima: "c5_11" },
     c5_11: { sprite: "ren", tipo: "narracao", texto: "E vai. Eu fecho a porta. Fico encostada nela um tempo. Do sofá, sem abrir os olhos, o Ren fala.", proxima: "c5_12" },
-    c5_12: { quem: "ren", texto: "Você contou pra ele. Do muro.", proxima: "c5_13" },
+    c5_12: { quem: "ren", texto: "Você contou pra ele. Do tabuleiro.", proxima: "c5_13" },
     c5_13: { quem: "eu", texto: "Pro Takeo. Você ouviu?", proxima: "c5_14" },
     c5_14: { quem: "ren", texto: "A escada faz eco.", proxima: "c5_15" },
     c5_15: { tipo: "narracao", texto: "Ele abre os olhos. Fica olhando para o teto por muito tempo.", proxima: "c5_16" },
@@ -230,12 +230,12 @@ Roteiro.registrar("capitulo54", {
     // ▶ ESCOLHA 7 — O Ren
     c5_esc7: { escolhas: [
       { texto: "A. “Isso é o melhor que você vai conseguir dele. E é muito.”", proxima: "c5_7a1", pontos: {}, flags: ["Melhor_que_consegue"] },
-      { texto: "B. “Desculpa por ter ido embora do muro. Eu não lembrava. Mas desculpa.”", proxima: "c5_7b1", pontos: {}, flags: ["Desculpa_muro"] },
+      { texto: "B. “Eu ainda não lembro de tudo. Mas eu lembro da sua risada.”", proxima: "c5_7b1", pontos: {}, flags: ["Lembra_risada"] },
       { texto: "C. “Um dia, você pede desculpa pra ele. Não hoje. Mas um dia.”", proxima: "c5_7c1", pontos: {}, flags: ["Um_dia_desculpa"] }
     ]},
     c5_7a1: { quem: "ren", texto: "É mais do que eu mereço. Eu sei.", proxima: "c5_20" },
-    c5_7b1: { tipo: "narracao", texto: "Ele vira a cabeça para mim. Os olhos dele, de perto, parecem os de um menino em cima de um muro.", proxima: "c5_7b2" },
-    c5_7b2: { quem: "ren", texto: "Você tinha cinco anos. Você não tinha como avisar. ...Mas obrigado. Eu esperei muito tempo pra alguém falar isso.", proxima: "c5_20" },
+    c5_7b1: { tipo: "narracao", texto: "Ele vira a cabeça para mim. Por um segundo, atrás do olho roxo, eu quase vejo os óculos enormes de armação marrom que ele não usa mais.", proxima: "c5_7b2" },
+    c5_7b2: { quem: "ren", texto: "...Ninguém lembra da minha risada. Nem eu.", proxima: "c5_20" },
     c5_7c1: { quem: "ren", texto: "Um dia. Quando eu tiver alguma coisa pra oferecer além de desculpa.", proxima: "c5_20" },
     c5_20: { tipo: "narracao", texto: "Eu sento no chão, encostada no sofá. A tarde passa devagar, cinza. Ninguém liga a TV. Lá pelas cinco, o meu celular vibra. Uma foto, sem mensagem: o saco de coxinha do Ryuji, que ficou na porta do vizinho, agora em cima do capacho do 407. Ele voltou para deixar na porta certa.", proxima: "r_cam" },
 
@@ -262,14 +262,14 @@ Roteiro.registrar("capitulo54", {
 
     // ---------- Rota Takeo ----------
     rt_01: { tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Domingo, 22h", sprite: null, texto: "Dez da noite. O Takeo.", proxima: "rt_02" },
-    rt_02: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "Falei com o Ryuji. Ele chorou. Ele vai negar até morrer. Eu contei do muro. Ele ficou quieto um tempão. Depois falou: “mesmo assim”. Mas ele vai voltar.", proxima: "rt_esc" },
+    rt_02: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "Falei com o Ryuji. Ele chorou. Ele vai negar até morrer. Eu contei do menino na chuva. Ele ficou quieto um tempão. Depois falou: “mesmo assim”. Mas ele vai voltar.", proxima: "rt_esc" },
     rt_esc: { escolhas: [
       { texto: "A. “Você é bom demais, Takeo.”", proxima: "rt_a1", pontos: { takeo: 3 }, flags: ["Bom_demais"] },
       { texto: "B. “Obrigada por ter ido falar com ele.”", proxima: "rt_b1", pontos: { takeo: 3 }, flags: ["Falou_Ryuji_Takeo"] },
       { texto: "C. “E você? Como você está?”", proxima: "rt_c1", pontos: { takeo: 4 }, flags: ["Como_esta_Takeo"] }
     ]},
     rt_a1: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "Eu não sou. Eu só não sei ser de outro jeito.", proxima: "r_fim" },
-    rt_b1: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "Alguém tinha que ir até o muro dele também.", proxima: "r_fim" },
+    rt_b1: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "Alguém tinha que sentar do lado dele também.", proxima: "r_fim" },
     rt_c1: { quem: "mensagem", rotulo: "Mensagem — Takeo", texto: "...Ninguém pergunta isso. Eu estou cansado. Mas bem. Amanhã eu vou de moto. Devagar.", proxima: "r_fim" },
 
     // ---------- Rota Blake ----------
@@ -286,7 +286,7 @@ Roteiro.registrar("capitulo54", {
 
     // ---------- Rota Ryuji ----------
     rr_01: { tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Domingo, 23h50", sprite: null, texto: "Quase meia-noite. Uma mensagem. Do Ryuji. Só pra mim.", proxima: "rr_02" },
-    rr_02: { quem: "mensagem", rotulo: "Mensagem — Ryuji", texto: "o Takeo me contou do muro. eu não ligo pro muro. eu ligo pra você ter escondido de mim. ...a coxinha era de frango. você gosta de frango.", proxima: "rr_esc" },
+    rr_02: { quem: "mensagem", rotulo: "Mensagem — Ryuji", texto: "o Takeo me contou do menino na chuva. eu não ligo pra chuva. eu ligo pra você ter escondido de mim. ...a coxinha era de frango. você gosta de frango.", proxima: "rr_esc" },
     rr_esc: { escolhas: [
       { texto: "A. “Eu comi. Estava fria. Estava boa.”", proxima: "rr_a1", pontos: { ryuji: 3 }, flags: ["Comeu_coxinha"] },
       { texto: "B. “Desculpa, Ryuji. De verdade.”", proxima: "rr_b1", pontos: { ryuji: 3 }, flags: ["Desculpa_Ryuji_54"] },
@@ -310,7 +310,7 @@ Roteiro.registrar("capitulo54", {
 
     /* =================== FIM =================== */
     r_fim: { tipo: "narracao", cenario: "sala-sn-noite", transicao: "tempo", legenda: "Segunda, 0h", sprite: "ren", texto: "Meia-noite. Eu passo pela sala. O Ren está dormindo. Pela primeira vez, de verdade, sem os pés no chão. Deitado, como quem não vai precisar sair correndo.", proxima: "f_02" },
-    f_02: { tipo: "pensamento", texto: "O Ryuji saiu triste. O Blake não perdoa. O Victor sabia. O Takeo foi até o muro de outra pessoa. O Kaito ficou na porta. E eu abri.", proxima: "f_03" },
+    f_02: { tipo: "pensamento", texto: "O Ryuji saiu triste. O Blake não perdoa. O Victor sabia. O Takeo entendeu o menino da chuva. O Kaito ficou na porta. E eu abri.", proxima: "f_03" },
     f_03: { tipo: "pensamento", texto: "Amanhã é segunda. A escola inteira leu o comentário da Serena. Mas agora, quem precisava saber, sabe. Por mim.", proxima: "ep_fim" },
 
     // Fim do Capítulo 54
@@ -329,11 +329,12 @@ Roteiro.registrar("capitulo54", {
  *    cuidar." (Victor, que já sabia desde a lan) · "Ele não é o que eu achava. Mas também não é inocente." (Kaito).
  *    (Nao_pede_perdao / Desculpa_esconder / Chamou_Ren_cozinha: o Ren prometeu não chegar mais perto deles nem da loja).
  *  • ESCADA COM O TAKEO: a SN pediu desculpa por ter ajudado sabendo de tudo. Contou o que o Ren contou: eles se conheceram pequenos;
- *    ela ia até o muro do quintal dele todo dia; um dia a mãe dela se mudou sem avisar e ele esperou uma semana no muro.
- *    "Não justifica nada. Mas eu não consegui fechar os olhos." O Takeo: "Eu tive um muro com gente do outro lado. Ele não teve."
+ *    o menino de óculos e tabuleiro, o xadrez errado, o bullying (escola e família), a mulher com pressa que levou ela,
+ *    os trinta e um dias na chuva (como no Cap. 33 e 39). "Não justifica nada. Mas eu não consegui fechar os olhos."
+ *    O Takeo: "Eu tive gente sentando do meu lado. Ele não teve."
  *    Ele não perdoa, mas não quer o Ren no chão. "Da próxima vez, me conta antes." (Nao_precisa_perdoar / Melhor_pessoa / Escuro_Takeo)
  *  • O Ren ouviu tudo pela escada ("A escada faz eco"). "Ninguém nunca falou as duas coisas pra mim ao mesmo tempo."
- *    (Melhor_que_consegue / Desculpa_muro / Um_dia_desculpa)
+ *    (Melhor_que_consegue / Lembra_risada / Um_dia_desculpa)
  *  • A SERENA: (Cara_Serena_amanha: segunda, juntos / Briga_acabou / Deixa_Serena).
  *  • → NO 55: segunda-feira. O Ryuji senta longe. A escola leu o comentário. A Serena.
  *
@@ -344,7 +345,7 @@ Roteiro.registrar("capitulo54", {
  *  Ren_no_quarto · Avisou_Kaito_54 · Nao_esconder · Abriu_porta · Contou_corredor · Nao_e_sua_mentira
  *  Sou_da_gangue · Foi_atras_Ryuji · Deixou_Ryuji_ir · Nao_pede_perdao · Desculpa_esconder · Chamou_Ren_cozinha
  *  Nao_precisa_perdoar · Melhor_pessoa · Escuro_Takeo · Cara_Serena_amanha · Briga_acabou · Deixa_Serena
- *  Melhor_que_consegue · Desculpa_muro · Um_dia_desculpa · Porta_54 · Falar_Ryuji_Kaito · Dorme_Kaito_54
+ *  Melhor_que_consegue · Lembra_risada · Um_dia_desculpa · Porta_54 · Falar_Ryuji_Kaito · Dorme_Kaito_54
  *  Bom_demais · Falou_Ryuji_Takeo · Como_esta_Takeo · Muito_Blake · Por_que_Blake · Chamo_Blake
  *  Comeu_coxinha · Desculpa_Ryuji_54 · Porta_certa · Fica_falado · Escuto_Victor · Nao_perguntou_lan
  */
