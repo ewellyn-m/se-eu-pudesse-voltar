@@ -128,7 +128,7 @@ Roteiro.registrar("capitulo55", {
     ]},
     c3_4a1: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Eu pedi pra trocar. Ele disse que sorteio é sorteio.", proxima: "c4_01" },
     c3_4b1: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Eu não escrevi isso. Eu não escreveria isso. Eu pedi pra trocar. Ele não deixou.", proxima: "c4_01" },
-    c3_4c1: { tipo: "narracao", texto: "Eu viro o celular para baixo. Ele vibra mais uma vez. Eu não olho. Embaixo da carteira, a minha mão está fechada tão forte que a caneta entorta.", proxima: "c3_4c2" },
+    c3_4c1: { tipo: "narracao", texto: "Eu viro o celular para baixo. Ele vibra mais uma vez. Eu não olho. Embaixo da carteira, a minha mão está fechada tão forte que os dedos doem.", proxima: "c3_4c2" },
     c3_4c2: { tipo: "narracao", texto: "Na hora do intervalo, eu olho. “Eu pedi pra trocar. Ele não deixou.” Enviado às 8h12. Um minuto depois do story.", proxima: "c4_01" },
 
     /* =================== CENA 4 — O BOATO =================== */
@@ -245,7 +245,7 @@ Roteiro.registrar("capitulo55", {
     ]},
     c5_va1: { quem: "victor", texto: "Não. Eu vi uma porta aberta e uma cara sem surpresa. Isso não é certeza. É cheiro. Mas eu tenho bom nariz.", proxima: "c5_v20" },
     c5_vb1: { quem: "victor", texto: "Eu não ia contar pra ele. Ele ia entrar na sala e virar o pote na cabeça de alguém. E aí quem vai pro banco do castigo é ele. E esse banco é meu.", proxima: "c5_v20" },
-    c5_vc1: { quem: "victor", texto: "Porque eu vi você no corredor, ouvindo aquelas meninas. E você não quebrou nada. Eu fiquei impressionado. Achei que merecia um prêmio.", proxima: "c5_v20" },
+    c5_vc1: { quem: "victor", texto: "Porque eu vi você no corredor, ouvindo aquelas meninas. E você não respondeu nada. Eu fiquei impressionado. Achei que merecia um prêmio.", proxima: "c5_v20" },
     c5_v20: { quem: "victor", texto: "Agora vai. Se a coordenadora te pegar aqui, ela vai achar que eu tô te corrompendo. E ela vai estar certa.", proxima: "c6_01" },
 
     /* =================== CENA 6 — O BANHEIRO =================== */
@@ -279,7 +279,7 @@ Roteiro.registrar("capitulo55", {
     c6_6c1: { tipo: "narracao", texto: "Eu seco as mãos. Uma de cada vez. Passo do lado dela sem encostar. Ela tem que sair da frente da porta para eu abrir. Ela sai. Ela não planejou sair.", proxima: "c6_6c2" },
     c6_6c2: { quem: "serena", texto: "(atrás de mim) Silêncio também é resposta, SN!", proxima: "c6_6c3" },
     c6_6c3: { tipo: "pensamento", texto: "É. E é a única que você não consegue postar.", proxima: "c6_20" },
-    c6_20: { cenario: "corredor", tipo: "narracao", sprite: null, texto: "No corredor, eu encosto a mão no armário de metal para respirar. Quando eu tiro a mão, tem uma marca. Cinco dedos, fundos, no metal. Eu olho em volta. Ninguém viu. Eu cubro com a mochila e vou para a aula.", proxima: "c7_01" },
+    c6_20: { cenario: "corredor", tipo: "narracao", sprite: null, texto: "No corredor, eu encosto as costas no armário de metal e respiro. Uma vez. Duas. A minha mão está tremendo. Eu fecho, abro, fecho. Quando ela para, eu vou para a aula.", proxima: "c7_01" },
 
     /* =================== CENA 7 — A SAÍDA =================== */
     c7_01: { tipo: "narracao", cenario: "saida-colegio", transicao: "tempo", legenda: "Saída — Cena 7", sprite: null, texto: "Na saída, a moto preta está no lugar de sempre. Sem ninguém em cima. O Kaito está na porta do bloco B, com a mochila num ombro e a Serena do lado dele, falando sem parar, rindo de alguma coisa que ninguém disse.", proxima: "c7_02" },
@@ -402,7 +402,7 @@ Roteiro.registrar("capitulo55", {
     ]},
     rb_a1: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "Só quando quero. É a parte importante.", proxima: "r_fim" },
     rb_b1: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "Não agradece. Eu não gosto de boato. Nem quando é sobre gente de quem eu não gosto.", proxima: "r_fim" },
-    rb_c1: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "Você não precisa. Você deixou cinco dedos num armário hoje. Eu vi. Ninguém mais viu. Você já assusta. Só não sabe.", proxima: "r_fim" },
+    rb_c1: { quem: "mensagem", rotulo: "Mensagem — Blake", texto: "Você não precisa. Você saiu do banheiro com a Serena lá dentro e não falou nada. Eu vi. Isso assusta mais que qualquer coisa.", proxima: "r_fim" },
 
     // ---------- Rota Ryuji ----------
     rr_01: { tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Segunda, 23h30", sprite: null, texto: "Onze e meia. O Ryuji.", proxima: "rr_02" },
@@ -449,7 +449,7 @@ Roteiro.registrar("capitulo55", {
  *    quem era (e o nome do Ren e o braço do Takeo voltam junto). A SN: "A gente nem namora."
  *  • BANHEIRO DO BLOCO A: a Serena veio "avisar por educação". (Pote_Serena: o sorriso falhou; ela jogou verde: "tanta gente
  *    na sua casa" / Nem_namora: "eu estava lá antes de você" / Silencio_Serena: ela teve que sair da frente da porta.)
- *    A SN deixou cinco dedos no armário de metal. O Blake viu (rota Blake).
+ *    A SN saiu do banheiro sem responder e respirou no corredor. O Blake viu (rota Blake).
  *  • CASA DA SERENA (primeira reunião): três horas. Quarenta minutos de história. A Serena falou de antes, chorou, o Kaito disse que acabou.
  *    Ela parou de chorar de repente e marcou a próxima reunião na casa dele, NA LOJA DO TIO (ela ligou pro tio direto).
  *    (Lamen_amanha: a SN vai às quatro como cliente / Explica_tio / Resto_palco: "Não sou mais plateia.")

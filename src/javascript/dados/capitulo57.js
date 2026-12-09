@@ -27,7 +27,7 @@
  *
  *  REGRAS
  *    • A Serena manipula, nunca explica o plano. Ela não é ridicularizada.
- *    • A SN não quebra nada. Ela quase. O medo é esse.
+ *    • A SN não quebra nem amassa nada. O medo dela aparece na raiva, na mão fechada, não em objetos.
  *    • A mãe da SN fora de cena. O Ren fala pouco e não manda mensagem. Sem narrar roupa. Sem flashback. Sem xadrez.
  *
  *  PERSONAGENS
@@ -61,7 +61,7 @@ Roteiro.registrar("capitulo57", {
 
     // ▶ ESCOLHA 1 — O Kaito no telefone
     c1_esc1: { escolhas: [
-      { texto: "A. “Eu tô puta com você, Kaito.”", proxima: "c1_1a1", pontos: { kaito: 2 }, flags: ["Puta_Kaito"] },
+      { texto: "A. “Eu tô irritada com você, Kaito.”", proxima: "c1_1a1", pontos: { kaito: 2 }, flags: ["irritada_Kaito"] },
       { texto: "B. “Tá. Sexta. Cuida do tio.”", proxima: "c1_1b1", pontos: { kaito: 1 }, flags: ["Ta_sexta"] },
       { texto: "C. “Você ligou só pra avisar isso?”", proxima: "c1_1c1", pontos: { kaito: 2 }, flags: ["Ligou_so_isso"] }
     ]},
@@ -73,7 +73,7 @@ Roteiro.registrar("capitulo57", {
     c1_1a6: { quem: "eu", texto: "Kaito.", proxima: "c1_1a7" },
     c1_1a7: { quem: "kaito", sprite: null, texto: "...Tá. A risada foi de verdade. Eu não vou mentir pra você. Mas foi do gato. Não foi dela.", proxima: "c1_1aesc" },
     c1_1aesc: { escolhas: [
-      { texto: "A. “Continuo puta.”", proxima: "c1_1a8", pontos: { kaito: 2 }, flags: ["Continua_puta"] },
+      { texto: "A. “Continuo irritada.”", proxima: "c1_1a8", pontos: { kaito: 2 }, flags: ["Continua_irritada"] },
       { texto: "B. “Desenha um gato pra mim. Aí a gente fica quite.”", proxima: "c1_1a9", pontos: { kaito: 3 }, flags: ["Gato_pra_mim"] },
       { texto: "C. “Ela sabe exatamente o que lembrar. E você deixa.”", proxima: "c1_1a10", pontos: { kaito: 2 }, flags: ["Voce_deixa"] }
     ]},
@@ -83,7 +83,7 @@ Roteiro.registrar("capitulo57", {
     c1_1a9c: { quem: "eu", texto: "Eu quero um gato meu. Não o dela.", proxima: "c1_1a9d" },
     c1_1a9d: { quem: "kaito", sprite: null, texto: "...Então vai segurar um capacete vermelho.", proxima: "c1_1a11" },
     c1_1a10: { quem: "kaito", sprite: null, texto: "Eu deixava. Por um ano. Eu estou desacostumando. É devagar. Você me fala quando eu deixar. Que nem agora.", proxima: "c1_1a11" },
-    c1_1a11: { quem: "kaito", sprite: null, texto: "Saio do mercado às dez. Chego no intervalo. Se você ainda estiver puta, eu fico do lado mesmo assim.", proxima: "c1_20" },
+    c1_1a11: { quem: "kaito", sprite: null, texto: "Saio do mercado às dez. Chego no intervalo. Se você ainda estiver irritada, eu fico do lado mesmo assim.", proxima: "c1_20" },
     c1_1b1: { quem: "kaito", sprite: null, texto: "Cuido. ...Você está estranha.", proxima: "c1_1b2" },
     c1_1b2: { quem: "eu", texto: "Eu dormi três horas.", proxima: "c1_1b3" },
     c1_1b3: { quem: "kaito", sprite: null, texto: "Não é sono. Mas tá. Eu chego no intervalo. Aí você me fala o que é.", proxima: "c1_20" },
@@ -184,7 +184,7 @@ Roteiro.registrar("capitulo57", {
     c3_33: { quem: "mensagem", rotulo: "Mensagem — Serena", texto: "amanhã eu e o kai vamos ficar a tarde toda na biblioteca. seria chato eu ficar sem nada pra fazer e começar a contar coincidências pros outros. a escola adora uma coincidência.", proxima: "c3_34" },
     c3_34: { tipo: "pensamento", texto: "Ela ligou as coisas. A costela. A gripe. A foto. Ela não precisa provar nada. A escola não pede prova. Só pede uma história.", proxima: "c3_35" },
     c3_35: { tipo: "pensamento", texto: "E a história é: o garoto da foto era o Ren. O Kaito mentiu pra escola inteira pra esconder o Ren. E o Ren dormiu na minha casa. A gangue inteira do Kaito vai saber que eu escondi o Ren. E a escola inteira vai saber que o Takeo deu bom dia pra quem quebrou ele.", proxima: "c3_36" },
-    c3_36: { tipo: "narracao", texto: "Eu estou segurando o celular com tanta força que a capa estala. Eu solto. Devagar. Um dedo de cada vez. A Hana, do meu lado, para de escrever.", proxima: "c3_esc5" },
+    c3_36: { tipo: "narracao", texto: "Eu aperto o celular até os dedos doerem. Eu solto. Devagar. A Hana, do meu lado, para de escrever.", proxima: "c3_esc5" },
 
     // ▶ ESCOLHA 5 — A mensagem da Serena
     c3_esc5: { escolhas: [
@@ -212,7 +212,7 @@ Roteiro.registrar("capitulo57", {
     c4_04: { tipo: "narracao", texto: "Do outro lado da rede, a Reina e mais três. Na arquibancada, o Ren, dispensado por atestado, sentado sozinho na ponta. O Takeo jogando no time dos meninos, na quadra do lado.", proxima: "c4_05" },
     c4_05: { tipo: "narracao", texto: "A bola vem alta. A Hana levanta. Perfeito. A bola sobe na minha frente, no ponto exato. Eu pulo.", proxima: "c4_06" },
     c4_06: { tipo: "pensamento", texto: "A mensagem. A costela. Coincidência. O carro embaixo do poste. A minha mão fecha no ar.", proxima: "c4_07" },
-    c4_07: { tipo: "pensamento", texto: "Se eu bater com tudo, a bola não volta. A bola atravessa. Atravessa a Reina. Atravessa a parede.", proxima: "c4_08" },
+    c4_07: { tipo: "pensamento", texto: "Eu estou com tanta raiva que nem vejo a bola direito. Só vejo a mensagem dela. “A escola adora uma coincidência.”", proxima: "c4_08" },
     c4_08: { tipo: "narracao", efeito: "tremor", texto: "Eu abro a mão no último segundo. Toco na bola com a ponta dos dedos. Ela passa por cima da rede devagar, molinha, e cai no chão do outro lado. Ninguém pega. Ponto.", proxima: "c4_09" },
     c4_09: { quem: "mio", sprite: "mio", texto: "PONTO! ...Mas você bateu fraquinho. Por que você bateu fraquinho? Você nunca bate fraquinho. Você bate como se a bola tivesse xingado a sua mãe.", proxima: "c4_10" },
     c4_10: { tipo: "narracao", texto: "Eu desço. A minha mão está formigando. Eu escondo ela atrás das costas.", proxima: "c4_esc6" },
@@ -250,6 +250,7 @@ Roteiro.registrar("capitulo57", {
     c4_7a2: { quem: "eu", texto: "Ele demorou pra tirar o braço. Ele riu. Ele disse sim pra quinta sem olhar pra mim.", proxima: "c4_7a3" },
     c4_7a3: { quem: "hana", sprite: "hana", texto: "E você falou isso pra ele?", proxima: "c4_7a4" },
     c4_7a4: { caminhos: [
+      { flag: "irritada_Kaito", proxima: "c4_7a5s" },
       { flag: "Puta_Kaito", proxima: "c4_7a5s" }
     ], proxima: "c4_7a5n" },
     c4_7a5s: { quem: "eu", texto: "Falei. Hoje de manhã. Ele disse que sabia. Que ia ligar todo dia até passar.", proxima: "c4_7a6s" },
@@ -334,8 +335,8 @@ Roteiro.registrar("capitulo57", {
     c5_ba1: { quem: "blake", sprite: "blake", texto: "Aí ela gasta. Por isso a gente tem que tirar o valor antes. Se todo mundo que importa já souber, a história dela vale menos.", proxima: "c5_ba2" },
     c5_ba2: { quem: "eu", texto: "Todo mundo que importa já sabe. Vocês.", proxima: "c5_ba3" },
     c5_ba3: { quem: "blake", sprite: "blake", texto: "Não. Falta o Takeo saber que ela sabe. Ele merece saber antes da escola. Conta pra ele.", proxima: "c5_b20" },
-    c5_bb1: { quem: "blake", sprite: "blake", texto: "Eu sei. Você está segurando o tronco da árvore desde que chegou.", proxima: "c5_bb2" },
-    c5_bb2: { tipo: "narracao", texto: "Eu olho. A minha mão está no tronco. A casca embaixo dela está afundando. Eu tiro.", proxima: "c5_bb3" },
+    c5_bb1: { quem: "blake", sprite: "blake", texto: "Eu sei. Você está com a mão fechada desde que chegou.", proxima: "c5_bb2" },
+    c5_bb2: { tipo: "narracao", texto: "Eu olho. A minha mão está fechada, os nós dos dedos brancos. Eu abro.", proxima: "c5_bb3" },
     c5_bb3: { quem: "blake", sprite: "blake", texto: "No dojô a gente aprende uma coisa antes de aprender a bater. Respirar com a mão aberta. Quatro segundos dentro, quatro fora. Faz comigo.", proxima: "c5_bb4" },
     c5_bb4: { tipo: "narracao", texto: "Eu faço. Ele faz junto, sem olhar pra mim, olhando pra janela. Na terceira vez, a minha mão para de formigar.", proxima: "c5_b20" },
     c5_bc1: { quem: "blake", sprite: "blake", texto: "Os gêmeos? Eles ficam na janela esperando eu chegar. Isso é diferente. Isso é bom. A gente reconhece a diferença pela cara.", proxima: "c5_b20" },
@@ -363,18 +364,19 @@ Roteiro.registrar("capitulo57", {
     // ---------- Intervalo: Kaito ----------
     c5_k01: { tipo: "narracao", sprite: "kaito", texto: "Ele estaciona do lado do muro dos fundos. Tira o capacete. Tem cheiro de repolho e de rua. Ele me vê vindo e não fala nada até eu chegar perto.", proxima: "c5_k02" },
     c5_k02: { caminhos: [
+      { flag: "irritada_Kaito", proxima: "c5_k03p" },
       { flag: "Puta_Kaito", proxima: "c5_k03p" },
       { flag: "Mostrou_DM", proxima: "c5_k03d" }
     ], proxima: "c5_k03n" },
-    c5_k03p: { quem: "kaito", sprite: "kaito", texto: "Ainda está puta?", proxima: "c5_k04p" },
+    c5_k03p: { quem: "kaito", sprite: "kaito", texto: "Ainda está irritada?", proxima: "c5_k04p" },
     c5_k04p: { quem: "eu", texto: "Estou.", proxima: "c5_k05p" },
     c5_k05p: { quem: "kaito", sprite: "kaito", texto: "Tá. Eu fico do lado mesmo assim. Eu falei.", proxima: "c5_k06p" },
     c5_k06p: { tipo: "narracao", texto: "Ele encosta no muro. Do meu lado. Perto. O ombro dele encosta no meu. E fica. E ele olha pra frente como se não tivesse percebido. Ele percebeu.", proxima: "c5_k10" },
     c5_k03d: { quem: "kaito", sprite: "kaito", texto: "Ela mandou aquilo na segunda aula.", proxima: "c5_k04d" },
     c5_k04d: { quem: "eu", texto: "Ontem ela riu com você do gato. Hoje manda isso pra mim. São a mesma coisa, Kaito.", proxima: "c5_k05d" },
     c5_k05d: { quem: "kaito", sprite: "kaito", texto: "Eu sei. Eu demorei um ano pra aprender isso. Você aprendeu em dois dias.", proxima: "c5_k10" },
-    c5_k03n: { quem: "kaito", sprite: "kaito", texto: "Você está com cara de quem quer quebrar alguma coisa.", proxima: "c5_k04n" },
-    c5_k04n: { quem: "eu", texto: "Eu estou com cara de quem quer NÃO quebrar alguma coisa. É diferente.", proxima: "c5_k05n" },
+    c5_k03n: { quem: "kaito", sprite: "kaito", texto: "Você está com cara de quem quer brigar com alguém.", proxima: "c5_k04n" },
+    c5_k04n: { quem: "eu", texto: "Eu estou com cara de quem quer NÃO brigar com ninguém. É diferente.", proxima: "c5_k05n" },
     c5_k05n: { quem: "kaito", sprite: "kaito", texto: "...É. É diferente. Senta.", proxima: "c5_k10" },
     c5_k10: { quem: "kaito", sprite: "kaito", texto: "O tio mandou isso.", proxima: "c5_k11" },
     c5_k11: { tipo: "narracao", texto: "Ele tira do bolso da jaqueta um papel dobrado. É um guardanapo da loja. Dentro, um desenho a caneta. Um gato. Bigode torto. Segurando um capacete vermelho maior do que ele.", proxima: "c5_k12" },
@@ -502,8 +504,8 @@ Roteiro.registrar("capitulo57", {
     c7_11: { quem: "eu", texto: "Ele sabe quem eu sou.", proxima: "c7_12" },
     c7_12: { quem: "ren", sprite: "ren", texto: "Ele sabe onde você mora. Quem você é, ele ainda vai querer descobrir. Por isso o jantar.", proxima: "c7_13" },
     c7_13: { tipo: "narracao", efeito: "tremor", texto: "Alguém subiu a minha escada. Parou na minha porta. Abaixou. Empurrou um papel por baixo. Na minha casa. Onde a minha mãe dorme.", proxima: "c7_14" },
-    c7_14: { tipo: "pensamento", texto: "Eu podia descobrir onde fica a casa dele. Não deve ser difícil. Eu podia ir lá agora. Eu podia arrancar o portão. Eu podia arrancar a porta. Eu podia sentar naquela mesa antes de domingo e—", proxima: "c7_15" },
-    c7_15: { tipo: "narracao", texto: "A minha mão está na maçaneta da porta. Eu nem lembro de ter levantado. O metal está quente embaixo dos meus dedos. Mais um pouco e ela entorta.", proxima: "c7_16" },
+    c7_14: { tipo: "pensamento", texto: "Eu podia descobrir onde fica a casa dele. Não deve ser difícil. Eu podia ir lá agora. Tocar a campainha. Falar na cara dele tudo o que eu estou pensando, antes de domingo, e—", proxima: "c7_15" },
+    c7_15: { tipo: "narracao", texto: "Eu estou de pé, com a mão na maçaneta. Eu nem lembro de ter levantado.", proxima: "c7_16" },
     c7_16: { quem: "ren", sprite: "ren", texto: "SN.", proxima: "c7_17" },
     c7_17: { tipo: "narracao", texto: "Ele não levanta. Não encosta em mim. Só fala o meu nome. Baixo. Do sofá.", proxima: "c7_18" },
     c7_18: { quem: "ren", sprite: "ren", texto: "É isso que ele quer. Que você vá. Ele escreveu “educada” de propósito. Ele quer ver se é.", proxima: "c7_esc10" },
@@ -514,7 +516,7 @@ Roteiro.registrar("capitulo57", {
       { texto: "B. “Eu tenho medo de mim, Ren. Não dele.”", proxima: "c7_10b1", pontos: {}, flags: ["Medo_mim_Ren"] },
       { texto: "C. “Se ele subir essa escada de novo, eu não vou ser educada.”", proxima: "c7_10c1", pontos: {}, flags: ["Nao_educada"] }
     ]},
-    c7_10a1: { tipo: "narracao", texto: "Eu solto. Um dedo de cada vez. Quatro segundos dentro. Quatro fora. A maçaneta continua reta. Eu olho pra ela como se fosse uma coisa que eu salvei.", proxima: "c7_20" },
+    c7_10a1: { tipo: "narracao", texto: "Eu solto a maçaneta. Quatro segundos dentro. Quatro fora. Eu volto e sento perto do sofá.", proxima: "c7_20" },
     c7_10b1: { quem: "ren", sprite: "ren", texto: "Eu sei. Eu vi no vôlei. Eu vi agora.", proxima: "c7_10b2" },
     c7_10b2: { quem: "ren", sprite: "ren", texto: "Eu tenho medo dele há dezesseis anos. Você tem medo de você há quanto tempo?", proxima: "c7_10b3" },
     c7_10b3: { quem: "eu", texto: "...Há muito tempo.", proxima: "c7_10b4" },
@@ -549,11 +551,11 @@ Roteiro.registrar("capitulo57", {
 
     // ---------- Rota Kaito ----------
     rk_01: { tipo: "narracao", cenario: "quarto-sn-noite", transicao: "tempo", legenda: "Quarta, 22h", sprite: null, texto: "Dez da noite. O Kaito liga. De novo.", proxima: "rk_cam" },
-    rk_cam: { caminhos: [ { flag: "Puta_Kaito", proxima: "rk_02" } ], proxima: "rk_02n" },
+    rk_cam: { caminhos: [ { flag: "irritada_Kaito", proxima: "rk_02" }, { flag: "Puta_Kaito", proxima: "rk_02" } ], proxima: "rk_02n" },
     rk_02n: { quem: "kaito", sprite: null, texto: "Como foi o dia? De verdade. Não o resumo.", proxima: "rk_esc" },
-    rk_02: { quem: "kaito", sprite: null, texto: "Ainda está puta?", proxima: "rk_esc" },
+    rk_02: { quem: "kaito", sprite: null, texto: "Ainda está irritada?", proxima: "rk_esc" },
     rk_esc: { escolhas: [
-      { texto: "A. “Eu tô puta com você. Mas um pouco menos que de manhã.”", proxima: "rk_a1", pontos: { kaito: 3 }, flags: ["Menos_puta"] },
+      { texto: "A. “Eu tô irritada com você. Mas um pouco menos que de manhã.”", proxima: "rk_a1", pontos: { kaito: 3 }, flags: ["Menos_irritada"] },
       { texto: "B. “Atende amanhã quando eu ligar. Mesmo na biblioteca.”", proxima: "rk_b1", pontos: { kaito: 2 }, flags: ["Atende_amanha"] },
       { texto: "C. Quase contar do envelope. Não contar. “Boa noite, poste.”", proxima: "rk_c1", pontos: { kaito: 2 }, flags: ["Quase_contou_Kaito"] }
     ]},
@@ -591,11 +593,11 @@ Roteiro.registrar("capitulo57", {
     rr_02: { quem: "mensagem", rotulo: "Mensagem — Ryuji", texto: "respondi o takeo. escrevi “ok.” com ponto também. ele mandou um joinha. a gente é muito bom em conversar.", proxima: "rr_esc" },
     rr_esc: { escolhas: [
       { texto: "A. “Vocês são ótimos. Os melhores.”", proxima: "rr_a1", pontos: { ryuji: 2 }, flags: ["Otimos_conversar"] },
-      { texto: "B. “Hoje eu quase quebrei uma maçaneta. Pensei em você e na porta do box.”", proxima: "rr_b1", pontos: { ryuji: 4 }, flags: ["Macaneta_Ryuji"] },
+      { texto: "B. “Hoje eu quase fiz uma besteira. Pensei em você e na porta do box.”", proxima: "rr_b1", pontos: { ryuji: 4 }, flags: ["Macaneta_Ryuji"] },
       { texto: "C. “Amanhã sobra coxinha?”", proxima: "rr_c1", pontos: { ryuji: 3 }, flags: ["Sobra_coxinha"] }
     ]},
     rr_a1: { quem: "mensagem", rotulo: "Mensagem — Ryuji", texto: "não ironiza. eu tô evoluindo. ontem eu não respondia.", proxima: "r_fim" },
-    rr_b1: { quem: "mensagem", rotulo: "Mensagem — Ryuji", texto: "quase. quase é bom. quase é a palavra mais difícil do mundo. ...quem fez você quase quebrar uma maçaneta? não responde. amanhã você me fala. 20% bravo. caiu muito hoje.", proxima: "r_fim" },
+    rr_b1: { quem: "mensagem", rotulo: "Mensagem — Ryuji", texto: "quase. quase é bom. quase é a palavra mais difícil do mundo. ...quem fez você quase fazer besteira? não responde. amanhã você me fala. 20% bravo. caiu muito hoje.", proxima: "r_fim" },
     rr_c1: { quem: "mensagem", rotulo: "Mensagem — Ryuji", texto: "sobra. sempre sobra. é um mistério da padaria.", proxima: "r_fim" },
 
     // ---------- Rota Victor ----------
@@ -615,7 +617,7 @@ Roteiro.registrar("capitulo57", {
     f_02: { quem: "ren", sprite: "ren", texto: "Ela parece ser uma moça educada.", proxima: "f_03" },
     f_03: { quem: "eu", texto: "Para de ler esse cartão.", proxima: "f_04" },
     f_04: { quem: "ren", sprite: "ren", texto: "Eu não estou lendo. Eu decorei.", proxima: "f_05" },
-    f_05: { tipo: "narracao", cenario: "cozinha-sn-noite", texto: "Eu pego o cartão e a chave. Coloco os dois na gaveta da cozinha, embaixo do pano de prato. Fecho devagar. A gaveta continua inteira.", proxima: "f_06" },
+    f_05: { tipo: "narracao", cenario: "cozinha-sn-noite", texto: "Eu pego o cartão e a chave. Coloco os dois na gaveta da cozinha, embaixo do pano de prato. Fecho devagar.", proxima: "f_06" },
     f_06: { quem: "eu", texto: "Pronto. Até sexta, ninguém olha.", proxima: "f_07" },
     f_07: { tipo: "narracao", cenario: "quarto-sn-noite", texto: "Eu volto pro quarto. Olho pra minha mão no escuro. Ela ficou aberta o dia inteiro. Quase.", proxima: "f_08" },
     f_08: { tipo: "pensamento", texto: "Amanhã é quinta. A quinta da Serena. Karaokê às quatro, talvez. Lámen às seis e quinze, talvez. E um homem educado esperando domingo.", proxima: "ep_fim" },
@@ -627,11 +629,11 @@ Roteiro.registrar("capitulo57", {
 
 /*
  * GANCHOS PARA O CAPÍTULO 58 (anotações do roteiro)
- *  • KAITO: entregas cedo do tio (pulso torcido) quarta e quinta. Ligou às seis. (Puta_Kaito: ele admitiu o ombro, a risada
+ *  • KAITO: entregas cedo do tio (pulso torcido) quarta e quinta. Ligou às seis. (irritada_Kaito: ele admitiu o ombro, a risada
  *    e a quinta, "eu ligo todo dia até passar" — Continua_puta / Gato_pra_mim / Voce_deixa · Ta_sexta · Ligou_so_isso)
  *    No intervalo (se escolhido): o gato no guardanapo segurando um capacete vermelho. Amanhã: lámen às 6h15, no canto.
  *  • O MEDO DA SN É DELA MESMA: a janela ("eu queria descer"), o vôlei (abriu a mão no ar, bola molinha), o tronco da árvore
- *    (Blake: respirar quatro e quatro), a maçaneta do 407 quase entortando. Nada quebrou. Quase.
+ *    (Blake: respirar quatro e quatro, mão aberta), a mão na maçaneta do 407. Nada quebrou.
  *    (Medo_de_mim / Deixa_Ren_57 / Medo_Ren_57 · Soltou_macaneta / Medo_mim_Ren / Nao_educada)
  *  • O REN DEU BOM DIA PRIMEIRO. O Takeo: "Bom dia, Ren." Com o nome.
  *  • MIO E HANA: a Hana ofereceu dormir lá (Guarda_oferta_Hana) / contou do pai e da lista (Medo_mesma_Hana). A Mio quer
