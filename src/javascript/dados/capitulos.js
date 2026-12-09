@@ -528,13 +528,22 @@ const Capitulos = [
     pagina: "src/html/capitulo56.html",
     capa: "src/imagens/cenarios/loja-lamen.png",
     descricao: "Um bom dia no fundo da sala, um pote de viagem devolvido e um carro preto embaixo do poste."
+  },
+  {
+    id: "capitulo57",
+    numero: 57,
+    titulo: "O convite",
+    subtitulo: "",
+    pagina: "src/html/capitulo57.html",
+    capa: "src/imagens/cenarios/sala-de-estar.jpg",
+    descricao: "Uma ligação do mercado, uma bola que quase atravessa a rede e um envelope embaixo da porta."
   }
 ];
 
 /* Próximo capítulo, ainda não escrito: aparece bloqueado */
 const CapituloEmBreve = {
-  numero: 57,
-  titulo: "Capítulo 57",
+  numero: 58,
+  titulo: "Capítulo 58",
   capa: "src/imagens/cenarios/sala-de-estar.jpg",
   descricao: "Em breve."
 };
