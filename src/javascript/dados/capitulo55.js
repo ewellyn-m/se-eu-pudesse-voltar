@@ -15,6 +15,7 @@
  *  ACONTECIMENTO PRINCIPAL
  *    • O KAITO NÃO É DA SALA DA SN. Ele é da sala da SERENA.
  *    • O professor de história sorteia duplas para um trabalho de quinze dias. Kaito e Serena caem juntos.
+ *      O Kaito não sabia do sorteio antes. Trabalho em dupla: um dia na casa de cada um.
  *    • A Serena ainda quer o Kaito de volta e tenta de tudo, do jeito dela: boato, foto com legenda, plateia,
  *      invadir os lugares dele (a loja do tio) e transformar a SN na vilã da história.
  *    • Boato novo: "a SN estava com outro e o Kaito mentiu pra não passar vergonha."
@@ -67,23 +68,17 @@ Roteiro.registrar("capitulo55", {
     c2_03: { quem: "eu", texto: "Mais ou menos. E você?", proxima: "c2_04" },
     c2_04: { quem: "kaito", texto: "O tio cantou até uma da manhã. Depois eu fiquei olhando o teto.", proxima: "c2_05" },
     c2_05: { tipo: "narracao", texto: "Eu coloco o capacete. Ele espera eu fechar a fivela. Depois confere a fivela com dois dedos, rápido, como faz todo dia, como se eu não soubesse fechar uma fivela.", proxima: "c2_06" },
-    c2_06: { quem: "kaito", texto: "Hoje na minha sala vai ter sorteio. De dupla. Trabalho de história. O professor avisou sexta.", proxima: "c2_07" },
-    c2_07: { quem: "eu", texto: "E?", proxima: "c2_08" },
-    c2_08: { quem: "kaito", texto: "E a Serena é da minha sala.", proxima: "c2_09" },
-    c2_09: { tipo: "narracao", texto: "Ele fala como quem avisa que vai chover. Sem drama. Mas fala. E o Kaito não fala nada à toa.", proxima: "c2_10" },
-    c2_10: { quem: "kaito", texto: "São trinta e dois alunos. A chance é pequena.", proxima: "c2_esc2" },
+    c2_06: { quem: "kaito", texto: "Se alguém falar alguma coisa hoje, me manda mensagem. Eu fico no bloco B, mas eu atravesso a escola.", proxima: "c2_esc2" },
 
     // ▶ ESCOLHA 2 — Na moto
     c2_esc2: { escolhas: [
-      { texto: "A. “Se cair com ela, você me conta. Por você. Não pela escola.”", proxima: "c2_2a1", pontos: { kaito: 3 }, flags: ["Conta_por_voce"] },
-      { texto: "B. “Trinta e dois. Ela vai dar um jeito de ser um.”", proxima: "c2_2b1", pontos: { kaito: 2 }, flags: ["Ela_da_um_jeito"] },
-      { texto: "C. “É só um trabalho, Kaito.”", proxima: "c2_2c1", pontos: { kaito: 1 }, flags: ["So_um_trabalho"] }
+      { texto: "A. “Você vai atravessar a escola inteira por causa de um boato?”", proxima: "c2_2a1", pontos: { kaito: 3 }, flags: ["Atravessa_escola"] },
+      { texto: "B. “Eu sei me virar, Kaito.”", proxima: "c2_2b1", pontos: { kaito: 2 }, flags: ["Sei_me_virar"] },
+      { texto: "C. Segurar na camisa dele. “Só dirige.”", proxima: "c2_2c1", pontos: { kaito: 2 }, flags: ["So_dirige"] }
     ]},
-    c2_2a1: { quem: "kaito", texto: "...Tá. Eu conto. Antes de qualquer um.", proxima: "c2_20" },
-    c2_2b1: { quem: "kaito", texto: "Não é ela que sorteia.", proxima: "c2_2b2" },
-    c2_2b2: { quem: "eu", texto: "Ela não precisa sortear. Ela precisa só que pareça destino.", proxima: "c2_2b3" },
-    c2_2b3: { tipo: "narracao", texto: "Ele não responde. Mas antes de ligar a moto, ele fica um segundo a mais olhando para a rua.", proxima: "c2_20" },
-    c2_2c1: { quem: "kaito", texto: "Com ela, nada é só.", proxima: "c2_20" },
+    c2_2a1: { quem: "kaito", texto: "Por você. O boato é detalhe.", proxima: "c2_20" },
+    c2_2b1: { quem: "kaito", texto: "Eu sei que sabe. Mesmo assim, manda. Eu gosto de saber.", proxima: "c2_20" },
+    c2_2c1: { tipo: "narracao", texto: "Ele liga a moto. E dirige mais devagar que o normal, o caminho inteiro, como quem quer que a escola demore a chegar.", proxima: "c2_20" },
     c2_20: { tipo: "narracao", cenario: "saida-colegio", transicao: "tempo", legenda: "7h10", texto: "No portão da escola, eu sinto antes de ouvir. Os olhares. As cabeças virando. Um grupo do segundo ano para de rir quando a moto passa e volta a rir quando a moto para.", proxima: "c2_21" },
     c2_21: { tipo: "narracao", texto: "Eu desço. Devolvo o capacete. O Kaito pendura no guidão e fica parado do meu lado um segundo, de propósito. Olhando para o grupo do segundo ano até eles acharem outra coisa para olhar.", proxima: "c2_22" },
     c2_22: { quem: "kaito", texto: "Bloco B. Até o intervalo.", proxima: "c2_23" },
@@ -115,13 +110,13 @@ Roteiro.registrar("capitulo55", {
     c3_12: { quem: "akane", sprite: "akane:escolar", texto: "(sussurrando) SN. A minha prima é da sala do Kaito. Saiu o sorteio de história.", proxima: "c3_13" },
     c3_13: { tipo: "narracao", texto: "Ela vira o celular para mim, por baixo da carteira. Uma mensagem da prima. Uma frase só.", proxima: "c3_14" },
     c3_14: { quem: "mensagem", rotulo: "Mensagem — prima da Akane", texto: "KAITO E SERENA. DUPLA. QUINZE DIAS. O PROFESSOR TIROU O PAPEL E A SALA INTEIRA FEZ “UUUUH”.", proxima: "c3_15" },
-    c3_15: { tipo: "narracao", texto: "Trinta e dois alunos. Eu fico olhando a palavra “dupla” até ela parar de parecer uma palavra.", proxima: "c3_16" },
+    c3_15: { tipo: "narracao", texto: "Trinta e dois alunos na sala dele. Eu fico olhando a palavra “dupla” até ela parar de parecer uma palavra.", proxima: "c3_16" },
     c3_16: { quem: "mensagem", rotulo: "Mensagem — prima da Akane", texto: "ela nem pareceu surpresa. ela já tava com a cadeira puxada do lado dele antes do professor terminar de ler.", proxima: "c3_17" },
     c3_17: { tipo: "narracao", texto: "Dois minutos depois, um story. Da Serena. Uma foto de cima de uma carteira: dois cadernos abertos, um do lado do outro. Uma letra redonda, caprichada. Uma letra torta e apertada que eu conheço de bilhete grudado em capacete.", proxima: "c3_18" },
     c3_18: { quem: "mensagem", rotulo: "Story — Serena", texto: "o professor sorteou. o universo concordou. 🤍 dupla de novo.", proxima: "c3_19" },
     c3_19: { tipo: "pensamento", texto: "“De novo.” Duas palavras. Uma escola inteira lendo. E ninguém vai lembrar que foi um papel tirado de um pote. Vão lembrar de “de novo”.", proxima: "c3_20" },
     c3_20: { tipo: "narracao", texto: "O meu celular vibra. Não é a Serena. É ele.", proxima: "c3_21" },
-    c3_21: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Caiu. Eu ia te contar antes. Ela postou antes de eu pegar o celular.", proxima: "c3_esc4" },
+    c3_21: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "O professor sorteou dupla pro trabalho de história. Caiu eu e ela. Quinze dias. Eu ia te contar primeiro. Ela postou antes de eu pegar o celular.", proxima: "c3_esc4" },
 
     // ▶ ESCOLHA 4 — Responder o Kaito
     c3_esc4: { escolhas: [
@@ -160,13 +155,13 @@ Roteiro.registrar("capitulo55", {
     c5_k05: { quem: "eu", texto: "Desmentir o quê? Se você falar que não era você, volta todo mundo a perguntar quem era.", proxima: "c5_k06" },
     c5_k06: { tipo: "narracao", texto: "Ele fica quieto. Eu vejo ele entender. A Serena não fez uma armadilha. Fez duas. Se ele fica quieto, eu sou a culpada. Se ele fala, o Ren aparece.", proxima: "c5_k07" },
     c5_k07: { quem: "kaito", texto: "...Ela é boa nisso.", proxima: "c5_k08" },
-    c5_k08: { quem: "kaito", texto: "Primeira reunião do trabalho é hoje. Depois da aula. Ela queria na casa dela. Eu falei biblioteca.", proxima: "c5_kesc" },
+    c5_k08: { quem: "kaito", texto: "Trabalho em dupla. Quinze dias. Um dia na casa dela, outro na minha. Hoje é na dela. Ela marcou antes de eu abrir a boca.", proxima: "c5_kesc" },
     c5_kesc: { escolhas: [
-      { texto: "A. “Biblioteca é bom. Tem gente. Tem silêncio.”", proxima: "c5_ka1", pontos: { kaito: 2 }, flags: ["Biblioteca_boa"] },
+      { texto: "A. “Na casa dela. Claro.”", proxima: "c5_ka1", pontos: { kaito: 2 }, flags: ["Casa_dela"] },
       { texto: "B. “Faz o trabalho. Faz bem feito. Tira dez. É o que mais vai irritar ela.”", proxima: "c5_kb1", pontos: { kaito: 3 }, flags: ["Tira_dez"] },
       { texto: "C. “Não precisa me explicar onde você vai, Kaito.”", proxima: "c5_kc1", pontos: { kaito: 1 }, flags: ["Nao_precisa_explicar"] }
     ]},
-    c5_ka1: { quem: "kaito", texto: "Foi por isso. Tem gente.", proxima: "c5_k20" },
+    c5_ka1: { quem: "kaito", texto: "Eu falei biblioteca. Ela disse que tem cartaz pra fazer e que não cabe cartaz na biblioteca. O professor concordou com ela.", proxima: "c5_k20" },
     c5_kb1: { tipo: "narracao", texto: "O canto da boca dele sobe. Quase nada. Para o Kaito, é uma gargalhada.", proxima: "c5_kb2" },
     c5_kb2: { quem: "kaito", texto: "Dez. Tá.", proxima: "c5_k20" },
     c5_kc1: { quem: "kaito", texto: "Eu sei que não precisa. Eu quero.", proxima: "c5_k20" },
@@ -286,10 +281,10 @@ Roteiro.registrar("capitulo55", {
 
     /* =================== CENA 7 — A SAÍDA =================== */
     c7_01: { tipo: "narracao", cenario: "saida-colegio", transicao: "tempo", legenda: "Saída — Cena 7", sprite: null, texto: "Na saída, a moto preta está no lugar de sempre. Sem ninguém em cima. O Kaito está na porta do bloco B, com a mochila num ombro e a Serena do lado dele, falando sem parar, rindo de alguma coisa que ninguém disse.", proxima: "c7_02" },
-    c7_02: { tipo: "narracao", texto: "Eles vão para a biblioteca. Ele combinou. Biblioteca, primeira reunião. Ele está andando dois passos na frente dela. Ela acelera para ficar do lado. Ele acelera também.", proxima: "c7_03" },
-    c7_03: { tipo: "narracao", texto: "No meio do pátio, ela para, pega o celular e tira uma foto. Dele de costas, entrando na biblioteca. A luz da tarde batendo bonito. Dez segundos depois, o meu celular vibra.", proxima: "c7_04" },
-    c7_04: { quem: "mensagem", rotulo: "Story — Serena", texto: "primeira reunião. igual nos velhos tempos. 📚🤍", proxima: "c7_05" },
-    c7_05: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Biblioteca. Uma hora. Hoje não dá pra levar você. Desculpa. Vai com alguém. Não vai sozinha.", proxima: "c7_06" },
+    c7_02: { tipo: "narracao", texto: "Eles vão juntos para a casa dela. Primeira reunião. Ele anda dois passos na frente dela até o portão. Ela acelera para ficar do lado. Ele acelera também.", proxima: "c7_03" },
+    c7_03: { tipo: "narracao", texto: "No portão da escola, ela para, pega o celular e tira uma foto. Dele de costas, esperando ela, com a luz da tarde batendo bonito. Dez segundos depois, o meu celular vibra.", proxima: "c7_04" },
+    c7_04: { quem: "mensagem", rotulo: "Story — Serena", texto: "primeira reunião lá em casa. igual nos velhos tempos. 📚🤍", proxima: "c7_05" },
+    c7_05: { quem: "mensagem", rotulo: "Mensagem — Kaito", texto: "Trabalho na casa dela. Uma hora. Hoje não dá pra levar você. Desculpa. Vai com alguém. Não vai sozinha.", proxima: "c7_06" },
     c7_06: { tipo: "pensamento", texto: "Ele pediu desculpa. O Kaito. Por mensagem. Do mesmo celular que ela acabou de transformar em vitrine.", proxima: "c7_esc7" },
 
     // ▶ ESCOLHA 7 — A volta pra casa
@@ -311,7 +306,7 @@ Roteiro.registrar("capitulo55", {
     c7_b01: { cenario: "rua", tipo: "narracao", sprite: "blake", texto: "O Blake anda do meu lado sem falar por três quarteirões. No quarto quarteirão, ele fala.", proxima: "c7_b02" },
     c7_b02: { quem: "blake", texto: "A Serena não para quando ganha. Ela para quando perde o público. Hoje ela teve público.", proxima: "c7_b03" },
     c7_b03: { quem: "eu", texto: "E como tira o público dela?", proxima: "c7_b04" },
-    c7_b04: { quem: "blake", texto: "Não sei ainda. Mas o Kaito já começou. Ele andou na frente dela até a biblioteca. Todo mundo viu. Ninguém postou isso.", proxima: "c8_01" },
+    c7_b04: { quem: "blake", texto: "Não sei ainda. Mas o Kaito já começou. Ele andou na frente dela até o portão. Todo mundo viu. Ninguém postou isso.", proxima: "c8_01" },
     c7_m01: { cenario: "parquinho-tarde", tipo: "narracao", sprite: "mio", texto: "Na pracinha do lado da escola, num banco de cimento, eu conto. Não tudo. Não o nome. Conto que era alguém machucado, que eu levei pra casa, que o Kaito sabia e mentiu pra me proteger.", proxima: "c7_m02" },
     c7_m02: { quem: "mio", texto: "...Então ela está inventando que você traiu um menino com quem você nem namora, por causa de um menino machucado que você salvou.", proxima: "c7_m03" },
     c7_m03: { quem: "hana", sprite: "hana", texto: "Mio. Respira.", proxima: "c7_m04" },
@@ -340,11 +335,11 @@ Roteiro.registrar("capitulo55", {
     c8_8c1: { tipo: "narracao", texto: "Ele vira o rosto para a parede, igual ao Ryuji no banco da diretoria. Os meninos desta história têm todos o mesmo defeito: ninguém sabe receber obrigado.", proxima: "c8_8c2" },
     c8_8c2: { quem: "ren", texto: "...Não foi nada. Tinha miojo e internet. Foi uma tarde boa.", proxima: "c8_20" },
     c8_20: { tipo: "narracao", transicao: "tempo", legenda: "21h40", texto: "Às nove e quarenta, o meu celular toca. Não mensagem. Ligação. O Kaito nunca liga. Eu atendo e ouço o barulho da moto parada, o motor desligando.", proxima: "c8_21" },
-    c8_21: { quem: "kaito", sprite: "kaito", texto: "Saí da biblioteca agora. Era pra ser uma hora. Foram três.", proxima: "c8_22" },
+    c8_21: { quem: "kaito", sprite: "kaito", texto: "Saí da casa dela agora. Era pra ser uma hora. Foram três.", proxima: "c8_22" },
     c8_22: { quem: "eu", texto: "Três horas de história do Japão?", proxima: "c8_23" },
-    c8_23: { quem: "kaito", texto: "Quarenta minutos de história. O resto foi ela falando da gente. De antes. Do nono ano. Dos lugares. Eu falei que acabou. Ela chorou. Na biblioteca. A bibliotecária me olhou como se eu tivesse batido nela.", proxima: "c8_24" },
+    c8_23: { quem: "kaito", texto: "Quarenta minutos de história. O resto foi ela falando da gente. De antes. Do nono ano. Dos lugares. Eu falei que acabou. Ela chorou. Na sala da casa dela. A mãe dela apareceu na porta e me olhou como se eu tivesse batido nela.", proxima: "c8_24" },
     c8_24: { tipo: "narracao", texto: "Ele para. Do outro lado, um carro passa. Ele espera o carro passar.", proxima: "c8_25" },
-    c8_25: { quem: "kaito", texto: "Aí ela parou de chorar. Do nada. Secou o rosto. E disse que amanhã a gente faz na loja do meu tio. Que ela já tinha ligado pra ele. Que ele adorou a ideia.", proxima: "c8_26" },
+    c8_25: { quem: "kaito", texto: "Aí ela parou de chorar. Do nada. Secou o rosto. E disse que amanhã é a vez da minha casa. Na loja do meu tio. Que ela já tinha ligado pra ele. Que ele adorou a ideia.", proxima: "c8_26" },
     c8_26: { tipo: "pensamento", texto: "A loja do tio. O balcão onde eu como lámen. A cozinha pequena com vapor. O único lugar onde o Kaito canta junto com o rádio quando acha que ninguém está ouvindo.", proxima: "c8_27" },
     c8_27: { quem: "kaito", texto: "Eu não sabia que ela ainda tinha o número dele.", proxima: "c8_esc9" },
 
@@ -453,8 +448,8 @@ Roteiro.registrar("capitulo55", {
  *  • BANHEIRO DO BLOCO A: a Serena veio "avisar por educação". (Pote_Serena: o sorriso falhou; ela jogou verde: "tanta gente
  *    na sua casa" / Nem_namora: "eu estava lá antes de você" / Silencio_Serena: ela teve que sair da frente da porta.)
  *    A SN deixou cinco dedos no armário de metal. O Blake viu (rota Blake).
- *  • BIBLIOTECA: três horas. Quarenta minutos de história. A Serena falou de antes, chorou, o Kaito disse que acabou.
- *    Ela parou de chorar de repente e marcou a próxima reunião NA LOJA DO TIO (ela ligou pro tio direto).
+ *  • CASA DA SERENA (primeira reunião): três horas. Quarenta minutos de história. A Serena falou de antes, chorou, o Kaito disse que acabou.
+ *    Ela parou de chorar de repente e marcou a próxima reunião na casa dele, NA LOJA DO TIO (ela ligou pro tio direto).
  *    (Lamen_amanha: a SN vai às quatro como cliente / Explica_tio / Resto_palco: "Não sou mais plateia.")
  *  • RYUJI: amassou a porta do box no banheiro por causa de um do terceiro. Diretoria. Advertência. Ainda bravo, mas perto.
  *  • REN: "Ela quer ganhar. Ele é o troféu. Você é o placar." Estudou o perfil da Serena: o mesmo post toda vez que alguém
@@ -469,10 +464,10 @@ Roteiro.registrar("capitulo55", {
  *  6 A Serena no banheiro · 7 A volta pra casa (livre) · 8 O Ren e a Serena · 9 O Kaito no telefone · Rota
  *
  * FLAGS NOVAS
- *  Ren_avisou_55 · Ren_Serena_55 · Ren_dormiu_55 · Conta_por_voce · Ela_da_um_jeito · So_um_trabalho
+ *  Ren_avisou_55 · Ren_Serena_55 · Ren_dormiu_55 · Atravessa_escola · Sei_me_virar · So_dirige
  *  Contar_meninas_depois · Amigo_meninas · Provocou_Mio_55 · Voce_contou_55 · Ironia_dupla · Nao_respondeu_55
  *  Intervalo_Kaito_55 · Intervalo_Ryuji_55 · Intervalo_Takeo_55 · Intervalo_Blake_55 · Intervalo_Victor_55
- *  Biblioteca_boa · Tira_dez · Nao_precisa_explicar · Banco_Ryuji_55 · Mao_Ryuji_55 · Obrigada_bravo
+ *  Casa_dela · Tira_dez · Nao_precisa_explicar · Banco_Ryuji_55 · Mao_Ryuji_55 · Obrigada_bravo
  *  Ninguem_fala · Pensou_nele · Voce_aguenta · Briga_boato · Deixar_passar · Blake_observa
  *  Certeza_Victor · Segura_pote · Por_que_Victor_55 · Pote_Serena · Nem_namora · Silencio_Serena
  *  Volta_Takeo_55 · Volta_Ryuji_55 · Volta_Blake_55 · Volta_meninas_55 · Ren_estudou · Nao_jogar · Obrigada_Ren_55
