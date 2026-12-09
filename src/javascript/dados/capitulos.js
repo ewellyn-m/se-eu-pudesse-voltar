@@ -510,13 +510,22 @@ const Capitulos = [
     pagina: "src/html/capitulo54.html",
     capa: "src/imagens/cenarios/sala-de-estar.jpg",
     descricao: "Um saco de coxinha no corredor, cinco meninos na porta e uma conversa no escuro da escada."
+  },
+  {
+    id: "capitulo55",
+    numero: 55,
+    titulo: "Dupla",
+    subtitulo: "",
+    pagina: "src/html/capitulo55.html",
+    capa: "src/imagens/cenarios/sala-de-aula.jpg",
+    descricao: "Um papel tirado de um pote, um boato novo no corredor e uma reunião que era pra durar uma hora."
   }
 ];
 
 /* Próximo capítulo, ainda não escrito: aparece bloqueado */
 const CapituloEmBreve = {
-  numero: 55,
-  titulo: "Capítulo 55",
+  numero: 56,
+  titulo: "Capítulo 56",
   capa: "src/imagens/cenarios/sala-de-estar.jpg",
   descricao: "Em breve."
 };
