@@ -11,6 +11,7 @@ const Estado = (() => {
   const CHAVE_PROGRESSO = daConta("progresso");
   const CHAVE_PERFIL = daConta("perfil");
   const CHAVE_ACUMULADO = daConta("acumulado");
+  const CHAVE_ACUM_CAP = daConta("acumuladoCap");   // { "3": {pontos, flags}, ... } estado ao terminar cada capítulo
   const CHAVE_GALERIA = daConta("galeria");
 
   const CONFIG_PADRAO = {
@@ -70,9 +71,25 @@ const Estado = (() => {
       }
     },
 
-    /* Afinidade, desvio e flags acumulados até o último capítulo concluído */
-    acumulado: () => ({ pontos: {}, flags: [], ...ler(CHAVE_ACUMULADO, {}) }),
-    salvarAcumulado: ({ pontos, flags }) => gravar(CHAVE_ACUMULADO, { pontos, flags }),
+    /* Afinidade, desvio e flags acumulados.
+       acumulado()       → até o último capítulo concluído (menu, imagens)
+       acumulado(numero) → até o capítulo ANTERIOR a esse número. Assim, rejogar um capítulo antigo
+                           não herda escolhas feitas em capítulos que vêm depois dele. */
+    acumulado(antesDe) {
+      const ultimo = { pontos: {}, flags: [], ...ler(CHAVE_ACUMULADO, {}) };
+      if (antesDe == null) return ultimo;
+      const mapa = ler(CHAVE_ACUM_CAP, {});
+      const anteriores = Object.keys(mapa).map(Number).filter(n => n < antesDe);
+      if (anteriores.length) return { pontos: {}, flags: [], ...mapa[Math.max(...anteriores)] };
+      return Object.keys(mapa).length ? { pontos: {}, flags: [] } : ultimo;   // saves antigos, de antes desta mudança
+    },
+    salvarAcumulado({ pontos, flags }, numero) {
+      gravar(CHAVE_ACUMULADO, { pontos, flags });
+      if (numero == null) return;
+      const mapa = numero === 0 ? {} : ler(CHAVE_ACUM_CAP, {});
+      if (numero > 0) mapa[numero] = { pontos, flags };
+      gravar(CHAVE_ACUM_CAP, mapa);
+    },
 
     /* Perfil da conta: nome (do cadastro) e aparência da personagem */
     perfil: () => ler(CHAVE_PERFIL, null),

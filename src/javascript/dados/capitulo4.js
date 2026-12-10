@@ -16,7 +16,7 @@
  *    Biblioteca do bairro (encontro com o Takeo) → "clube-leitura"
  *    Ginásio velho (encontro com o Kaito) → "vestiario"
  *    Pracinha (encontro com o Blake) → "saida-colegio"
- *    Auditório da escola primária (encontro com o Ryuji) → "sala-de-aula"
+ *    Auditório da escola primária (encontro com o Ryuji) → "auditorio-bale"
  *
  *  FLAGS DOS CAPÍTULOS ANTERIORES USADAS AQUI (com caminhos)
  *    SN_costela_machucada, Ameacou_Jin, Alianca_Reina, Mentiu_Reina,
@@ -270,7 +270,7 @@ Roteiro.registrar("capitulo4", {
 
     /* =================== ENCONTRO — RYUJI: O BALÉ =================== */
     // Cenário: auditório da escola primária (usa "sala-de-aula"). Música: piano de balé, delicado.
-    e_r_01: { tipo: "narracao", cenario: "sala-de-aula", transicao: "tempo", legenda: "Sábado à tarde — O balé", sprite: "ryuji", texto: "O auditório da escola primária está lotado de pais com celulares levantados. No meio deles, de camisa social amassada e jaqueta preta por cima, está o Ryuji, com um buquê de flores de plástico na mão.", proxima: "e_r_02" },
+    e_r_01: { tipo: "narracao", cenario: "auditorio-bale", transicao: "tempo", legenda: "Sábado à tarde — O balé", sprite: "ryuji", texto: "O auditório da escola primária está lotado de pais com celulares levantados. No meio deles, de camisa social amassada e jaqueta preta por cima, está o Ryuji, com um buquê de flores de plástico na mão.", proxima: "e_r_02" },
     e_r_02: { quem: "ryuji", texto: "Não ri. As de verdade eram caras. E essas duram pra sempre.", proxima: "e_r_03" },
     e_r_03: { quem: "eu", texto: "Eu não ia rir.", proxima: "e_r_04" },
     e_r_04: { quem: "ryuji", texto: "Você está rindo com os olhos.", proxima: "e_r_05" },
@@ -321,12 +321,12 @@ Roteiro.registrar("capitulo4", {
     // A pergunta da Mio depende do Capítulo 3
     // A fala da Mio muda conforme com quem a SN saiu no sábado (Escolha 3)
     c3_cam1: { caminhos: [
-      { flag: "Mio_magoada_Blake", proxima: "c3_m_magoada" },
-      { flag: "Encontro_Blake", proxima: "c3_m_praca" }
+      { flag: "Encontro_Blake", proxima: "c3_m_praca" },
+      { flag: "Mio_magoada_Blake", proxima: "c3_m_magoada" }
     ], proxima: "c3_m_normal" },
     c3_m_magoada: { quem: "mio", texto: "No karaokê, você disse que escolheria o Blake. Você gosta dele de verdade?", proxima: "c3_10" },
     c3_m_praca: { quem: "mio", texto: "Ontem você foi na praça com o Blake. O Theo me mandou mensagem pelo celular da mãe dele, com quinze emojis de coração. Você gosta dele?", proxima: "c3_10" },
-    c3_m_normal: { quem: "mio", texto: "Quando eu falei do menino sério, no karaokê... você sabia de quem eu estava falando, né? E ontem você estudou com ele. Você gosta do Blake?", proxima: "c3_10" },
+    c3_m_normal: { quem: "mio", texto: "Quando eu falei do menino sério, no karaokê... você sabia de quem eu estava falando, né? E na sexta você estudou física com ele. Você gosta do Blake?", proxima: "c3_10" },
 
     c3_10: { tipo: "narracao", texto: "A Mio continua olhando para o teto. A voz dela está leve. Leve demais. As mãos estão apertando a colcha com força.", proxima: "c3_11" },
     c3_11: { quem: "mio", texto: "Porque se você gostar, tudo bem. Sério. Eu juro. Você é mais importante. Eu tiro da cabeça. Eu sou boa em tirar coisas da cabeça.", proxima: "c3_12" },

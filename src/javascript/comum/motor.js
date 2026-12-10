@@ -73,7 +73,7 @@ const Motor = (() => {
     if (typeof Galeria === "undefined") return;
     const semCena = (Galeria[capitulo] || []).filter(img => !img.cena && !img.foto && img.rota);
     if (!semCena.length) return;
-    const antes = Estado.acumulado().pontos || {};
+    const antes = Estado.acumulado(capituloPorId(capitulo)?.numero).pontos || {};
     const ganho = r => (estado.pontos[r] || 0) - (antes[r] || 0);
     const melhor = semCena.reduce((a, b) =>
       ganho(b.rota) > ganho(a.rota) || (ganho(b.rota) === ganho(a.rota) && (estado.pontos[b.rota] || 0) > (estado.pontos[a.rota] || 0)) ? b : a);
@@ -181,7 +181,7 @@ const Motor = (() => {
       Estado.concluir(cena.fim);
       liberarPorAfinidade(cena.fim);
       // afinidade, desvio e flags seguem para o próximo capítulo
-      Estado.salvarAcumulado({ pontos: estado.pontos, flags: estado.flags });
+      Estado.salvarAcumulado({ pontos: estado.pontos, flags: estado.flags }, capituloPorId(cena.fim)?.numero);
       Estado.apagarJogo();
       ocupado = false;
       mostrarFim(cena.fim);
@@ -544,8 +544,9 @@ const Motor = (() => {
     estado.nome = nome;
     estado.aparencia = aparencia;
     // Capítulo 1 começa do zero; os seguintes herdam afinidade, desvio e flags dos anteriores
-    if (capituloPorId(capitulo).numero === 1) Estado.salvarAcumulado({ pontos: {}, flags: [] });
-    const herdado = Estado.acumulado();
+    const numero = capituloPorId(capitulo).numero;
+    if (numero === 1) Estado.salvarAcumulado({ pontos: {}, flags: [] }, 0);   // recomeçar do 1 apaga o histórico por capítulo
+    const herdado = Estado.acumulado(numero);
     estado.pontos = { ...herdado.pontos };
     estado.flags = [...herdado.flags];
     mostrarCena(Roteiro.inicio[capitulo]);

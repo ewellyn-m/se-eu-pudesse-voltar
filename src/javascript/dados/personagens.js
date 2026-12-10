@@ -341,6 +341,7 @@ const Cenarios = {
   "armario":         { img: CEN + "armario.png" },                    // armário de limpeza do bloco C
   "predio-abandonado": { img: CEN + "galpao.png", tom: "noite" },      // prédio inacabado do pai do Ren, por fora (provisório)
   "predio-abandonado-topo": { img: CEN + "predio-abandonado.png" }, // último andar do prédio abandonado, à noite
+  "auditorio-bale":  { img: CEN + "Auditoriobale.png" },               // auditório da escola primária (balé da Momo)
   "oficina":         { img: CEN + "Garagem.png" },                     // oficina da mãe do Victor
   "garagem-takeo":   { img: CEN + "Garagem.png", tom: "entardecer" }, // garagem da casa do Takeo
   "dojo":            { img: CEN + "clube-box.png" },                   // dojô do Blake (em cima da padaria)
