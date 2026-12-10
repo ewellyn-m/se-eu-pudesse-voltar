@@ -71,6 +71,13 @@
     height: min(78vh, 62vw);
 }
 
+/* crianças (gêmeos do Blake): menores que os adolescentes */
+.sprite[data-personagem="noah"],
+.sprite[data-personagem="theo"] {
+    top: 32vh;
+    height: 100vh;
+}
+
 .sprite.visivel {
     opacity: 1;
     transform: translate(-50%, 0);
@@ -766,6 +773,7 @@
 /* ---------- telas pequenas ---------- */
 @media (max-width: 640px) {
     .sprite { height: 150vh; top: 6vh; }
+    .sprite[data-personagem="noah"], .sprite[data-personagem="theo"] { height: 88vh; top: 34vh; }
     .retrato { width: 72px; height: 72px; }
         .retrato-avatar { width: 96px; left: -14px; top: -1px; }
     .caixa.com-retrato { padding-left: calc(72px + 1.8rem); }

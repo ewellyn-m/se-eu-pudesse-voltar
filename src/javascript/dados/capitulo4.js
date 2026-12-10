@@ -31,7 +31,7 @@ Roteiro.registrar("capitulo4", {
 
     /* =================== CENA 1 — O QUE A MÃE SABE =================== */
     // Cenário: cozinha da casa da SN, sábado de manhã (usa "quarto-sn"). Música: piano leve.
-    c1_01: { tipo: "narracao", cenario: "quarto-sn", transicao: "tempo", legenda: "Cena 1 — O que a mãe sabe", sprite: null, texto: "Sábado. Acordo às nove, depois de dormir quatro horas mal dormidas. Antes de abrir os olhos, eu já sei onde estou. As flores da colcha. O cheiro de café vindo lá de baixo.", proxima: "c1_02" },
+    c1_01: { roupa: "fora", tipo: "narracao", cenario: "quarto-sn", transicao: "tempo", legenda: "Cena 1 — O que a mãe sabe", sprite: null, texto: "Sábado. Acordo às nove, depois de dormir quatro horas mal dormidas. Antes de abrir os olhos, eu já sei onde estou. As flores da colcha. O cheiro de café vindo lá de baixo.", proxima: "c1_02" },
     c1_02: { tipo: "pensamento", texto: "Ainda aqui. Terceiro dia.", proxima: "c1_03" },
     c1_03: { tipo: "pensamento", texto: "Engraçado. Ontem eu tinha medo de acordar aos vinte e oito. Hoje eu tenho medo de não acordar aqui.", proxima: "c1_04" },
     c1_04: { tipo: "narracao", cenario: "cozinha", sprite: "mae", texto: "Na cozinha, a minha mãe está de folga. Ainda de pijama, cabelo preso num coque torto, lendo o jornal com uma xícara na mão. Ela não levanta os olhos quando eu entro.", proxima: "c1_05" },
@@ -80,7 +80,7 @@ Roteiro.registrar("capitulo4", {
     c1_15: { quem: "eu", texto: "...Esse tempo todo tinha um envelope embaixo da geladeira?", proxima: "c1_16" },
     c1_16: { quem: "mae", texto: "Lugar mais seguro da casa. Ninguém levanta geladeira.", proxima: "c1_17" },
     c1_17: { tipo: "narracao", texto: "Ela coloca a geladeira de volta no lugar, sem barulho, e me entrega o envelope. Dentro, uma folha dobrada, escrita com a letra apertada da vovó.", proxima: "c1_18" },
-    c1_18: { tipo: "narracao", texto: "“Nossa força não existe para ferir. Existe para proteger. Mas lembre: a força protege o corpo. Não protege o coração. Para o coração, você vai precisar de gente.”", proxima: "c1_19" },
+    c1_18: { tipo: "narracao", texto: "“Nossa força não existe para ferir. Existe para proteger. Mas lembre: a força protege o corpo. Não protege o coração. Para o coração, você vai precisar de amigos.”", proxima: "c1_19" },
     c1_19: { quem: "mae", texto: "Sua avó achava que a nossa família tinha um defeito. A gente é tão forte que acha que precisa carregar tudo sozinha.", proxima: "c1_20" },
     c1_20: { quem: "mae", texto: "Ela carregou. Eu carreguei. E eu vejo você tentando carregar agora. Com essa cara de quem fez uma conta e deu errado.", proxima: "c1_21" },
     c1_21: { tipo: "pensamento", texto: "O Blake falou a mesma coisa. A mesma frase.", proxima: "c1_22" },
@@ -145,10 +145,10 @@ Roteiro.registrar("capitulo4", {
     c2_2c_6: { quem: "eu", texto: "Ninguém pode saber. Nunca. É um segredo de família. Eu estou confiando em vocês.", proxima: "c2_28" },
 
     // (todas as opções continuam aqui)
-    c2_28: { tipo: "narracao", sprite: "hana", texto: "A Hana, que não disse uma palavra até agora, tira um caderno da bolsa. Um caderno pequeno, cheio de anotações e gatinhos.", proxima: "c2_29" },
-    c2_29: { quem: "hana", texto: "Eu fiz uma lista ontem. De tudo que a gente sabe do Jin. O carro, o anel, o sotaque. O barro vermelho no sapato, que a SN viu.", proxima: "c2_30" },
+    c2_28: { tipo: "narracao", sprite: "hana", texto: "A Hana, que não disse uma palavra até agora, levanta a mão, meio sem jeito.", proxima: "c2_29" },
+    c2_29: { quem: "hana", texto: "Eu fiquei pensando ontem em tudo que a gente sabe do Jin. O carro, o anel, o sotaque. E o barro vermelho no sapato, que a SN viu.", proxima: "c2_30" },
     c2_30: { quem: "hana", texto: "Barro vermelho só tem perto da olaria velha, do outro lado do rio. Perto do Colégio Técnico. Onde estudam os Oda.", proxima: "c2_31" },
-    c2_31: { tipo: "narracao", texto: "Todo mundo olha para a Hana como quem vê um fantasma. A Hana fica vermelha e esconde o rosto atrás do caderno.", proxima: "c2_32" },
+    c2_31: { tipo: "narracao", texto: "Todo mundo olha para a Hana como quem vê um fantasma. A Hana fica vermelha e esconde o rosto atrás da tigela de lámen.", proxima: "c2_32" },
     c2_32: { quem: "kaito", sprite: "kaito", texto: "...Hana. Você quer entrar pra gangue?", proxima: "c2_33" },
     c2_33: { quem: "hana", sprite: "hana", texto: "Não. Obrigada. Eu tenho clube de leitura.", proxima: "c2_34" },
     c2_34: { tipo: "narracao", sprite: null, texto: "Pela primeira vez desde o beco, todo mundo ri. Até o Takeo. Até o tio do Kaito, lá dos fundos.", proxima: "c2_35" },
@@ -251,20 +251,20 @@ Roteiro.registrar("capitulo4", {
     e_b_05: { tipo: "narracao", sprite: "blake", texto: "O Blake fecha os olhos e respira fundo. Eu mordo o lábio para não rir.", proxima: "e_b_06" },
     e_b_06: { tipo: "narracao", texto: "Durante uma hora, eu vejo um Blake que ninguém na escola conhece. Ele empurra os dois no balanço. Faz curativo num joelho ralado com um cuidado que ninguém imaginaria naquelas mãos. Divide um picolé no meio, com exatidão matemática, para ninguém brigar.", proxima: "e_b_07" },
     e_b_07: { tipo: "narracao", texto: "Quando os gêmeos se distraem no escorregador, ele senta no banco ao meu lado. O banco range.", proxima: "e_b_08" },
-    e_b_08: { quem: "blake", texto: "A Mio está brava comigo. Desde ontem. Ela não olhou pra mim na reunião nem uma vez.", proxima: "e_b_09" },
-    e_b_09: { quem: "blake", texto: "Eu não sei o que eu fiz. E eu não sei perguntar pra ela. Ela faz piada de tudo e eu nunca sei quando é sério.", proxima: "e_b_10" },
-    e_b_10: { tipo: "pensamento", texto: "Ele não sabe. Ele realmente não sabe que ela gosta dele.", proxima: "e_b_11" },
-    e_b_11: { tipo: "pensamento", texto: "E ele está me contando isso. Num banco de praça. Num sábado. Depois de pentear o cabelo.", proxima: "e_b_12" },
-    e_b_12: { tipo: "pensamento", texto: "Eu não sei o que eu quero que ele sinta. E isso me assusta.", proxima: "e_b_esc" },
+    e_b_08: { quem: "blake", texto: "Eles gostaram de você. Eles não gostam de ninguém. Morderam a professora de natação semana passada.", proxima: "e_b_09" },
+    e_b_09: { quem: "blake", texto: "Meus pais trabalham o dia inteiro. Quem cuida deles sou eu. Desde que eles nasceram. Eu sei trocar fralda desde os dez anos.", proxima: "e_b_10" },
+    e_b_10: { tipo: "pensamento", texto: "Dezesseis anos. Na escola, todo mundo acha que o Blake é só tamanho. Ninguém imagina ele fazendo trança em criança.", proxima: "e_b_11" },
+    e_b_11: { tipo: "pensamento", texto: "Às vezes eu esqueço que eu também tenho dezesseis. Hoje eu lembrei um pouco.", proxima: "e_b_12" },
+    e_b_12: { tipo: "pensamento", texto: "Aos vinte e oito, eu saberia o que responder. Aos dezesseis, eu só fico quieta, ouvindo o banco ranger.", proxima: "e_b_esc" },
     e_b_esc: { escolhas: [
-      { texto: "A. “Ela não está brava. Ela está com medo. Pergunta pra ela. Ela merece ouvir de você.”", proxima: "e_b_a1", pontos: { blake: 1, mio: 3 }, flags: ["SN_ajudou_Mio_Blake"] },
-      { texto: "B. “E você, Blake? O que você quer que ela sinta?”", proxima: "e_b_b1", pontos: { blake: 2 }, flags: ["Blake_confuso"] },
-      { texto: "C. “Você penteou o cabelo pra vir com a Mio ou comigo?”", proxima: "e_b_c1", pontos: { blake: 3, desvio: 1 }, flags: ["Blake_cabelo_SN"] }
+      { texto: "A. “Eles têm sorte de ter você, Blake.”", proxima: "e_b_a1", pontos: { blake: 2 }, flags: ["Blake_bom_irmao"] },
+      { texto: "B. “E você, Blake? O que você quer pra você?”", proxima: "e_b_b1", pontos: { blake: 2 }, flags: ["Blake_confuso"] },
+      { texto: "C. “Você penteou o cabelo pra vir na pracinha?”", proxima: "e_b_c1", pontos: { blake: 3, desvio: 1 }, flags: ["Blake_cabelo_SN"] }
     ]},
-    e_b_a1: { tipo: "narracao", texto: "O Blake olha para mim por muito tempo. Depois concorda, uma vez.", proxima: "e_b_a2" },
-    e_b_a2: { quem: "blake", texto: "Medo de quê?", proxima: "e_b_a3" },
-    e_b_a3: { quem: "eu", texto: "Isso ela tem que te contar.", proxima: "e_b_a4" },
-    e_b_a4: { tipo: "pensamento", texto: "Eu fiz a coisa certa. Pela Mio. Então por que eu estou com vontade de chorar?", proxima: "e_b_fim" },
+    e_b_a1: { tipo: "narracao", texto: "O Blake olha para os gêmeos no escorregador e não responde. Mas as orelhas dele ficam vermelhas.", proxima: "e_b_a2" },
+    e_b_a2: { quem: "blake", texto: "Eles têm sorte que eu sei fazer curativo. O resto eu vou inventando.", proxima: "e_b_a3" },
+    e_b_a3: { quem: "eu", texto: "Você inventa muito bem.", proxima: "e_b_a4" },
+    e_b_a4: { tipo: "narracao", texto: "Ele não sorri. Mas, pela primeira vez, ele também não parece estar carregando nada.", proxima: "e_b_fim" },
     e_b_b1: { tipo: "narracao", texto: "O Blake abre a boca. Fecha. Fica olhando os gêmeos no escorregador.", proxima: "e_b_b2" },
     e_b_b2: { quem: "blake", texto: "Eu não sei. Eu nunca pensei nisso. Eu nunca tive tempo de pensar no que eu quero.", proxima: "e_b_b3" },
     e_b_b3: { quem: "blake", texto: "...Mas eu penso em você estudando polia comigo. Isso conta?", proxima: "e_b_b4" },
@@ -374,80 +374,59 @@ Roteiro.registrar("capitulo4", {
     /* =================== CENA 4 — O QUE A HANA DESCOBRIU =================== */
     // Cenário: sala do clube de leitura, domingo à tarde (o clube abre aos domingos para estudo). Música: violino suave.
     c4_01: { tipo: "narracao", cenario: "clube-leitura", transicao: "tempo", legenda: "Cena 4 — O que a Hana descobriu", sprite: "hana", texto: "À tarde, a Hana me pede para encontrar com ela no clube de leitura. Sozinha. A Mio leva nós duas até a porta da escola e fica esperando do lado de fora, como uma guarda-costas loira e mastigando chiclete.", proxima: "c4_02" },
-    c4_02: { tipo: "narracao", texto: "A Hana está sentada na mesa de sempre, com o caderno pequeno de gatinhos aberto na frente dela. Ela não levanta os olhos quando eu entro.", proxima: "c4_03" },
+    c4_02: { tipo: "narracao", texto: "A Hana está sentada na mesa de sempre, com um livro fechado na frente dela. Ela não levanta os olhos quando eu entro.", proxima: "c4_03" },
     c4_03: { quem: "hana", texto: "Senta, por favor.", proxima: "c4_04" },
-    c4_04: { tipo: "narracao", texto: "Eu sento. A Hana vira o caderno para mim. Uma lista. Com datas. Com a letra caprichada de sempre.", proxima: "c4_05" },
-    c4_05: { tipo: "narracao", texto: "Quarta: dormiu na aula e acordou como se não soubesse onde estava. Perguntou que dia era. Olhou para o Takeo como se ele tivesse voltado de algum lugar.", proxima: "c4_06" },
-    c4_06: { tipo: "narracao", texto: "Quarta: sabia da briga antes de todo mundo. Ficou com medo quando ouviu a palavra “mercado”, porque esperava ouvir outra.", proxima: "c4_07" },
-    c4_07: { tipo: "narracao", texto: "Quinta: sabia que os Oda iam aparecer? Não. Ficou com medo porque NÃO sabia. Como quem lê um livro e encontra uma página que não estava lá antes.", proxima: "c4_08" },
-    c4_08: { tipo: "narracao", texto: "Sexta: resolveu a questão de química como gente grande. Fala de trabalho, de planilha, de rótulo de remédio. Disse “acabei de chegar” como se fosse verdade.", proxima: "c4_09" },
-    c4_09: { tipo: "narracao", texto: "Embaixo de tudo, sublinhado duas vezes, com um ponto de interrogação tímido no final: “Ela veio de outro lugar? De outro... tempo?”", proxima: "c4_10" },
+    c4_04: { tipo: "narracao", texto: "Ela demora pra começar. Mexe na ponta da capa do livro. Depois fala baixinho, como quem ensaiou a conversa a semana inteira e esqueceu o ensaio.", proxima: "c4_05" },
+    c4_05: { quem: "hana", texto: "Na quarta, você dormiu na aula e acordou como se não soubesse onde estava. Perguntou que dia era. E olhou pro Takeo como se ele tivesse voltado de algum lugar.", proxima: "c4_06" },
+    c4_06: { quem: "hana", texto: "Depois você sabia da briga antes de todo mundo. E ficou com medo quando ouviu a palavra “mercado”. Como se estivesse esperando ouvir outra.", proxima: "c4_07" },
+    c4_07: { quem: "hana", texto: "E na sexta você resolveu aquela questão de química como gente grande. Falou de planilha, SN. De rótulo de remédio. Ninguém da nossa idade fala desse jeito.", proxima: "c4_08" },
+    c4_08: { tipo: "narracao", texto: "Ela respira fundo e, pela primeira vez, olha direto pra mim.", proxima: "c4_09" },
+    c4_09: { quem: "hana", texto: "Você veio de outro lugar? De outro... tempo?", proxima: "c4_10" },
     c4_10: { tipo: "narracao", texto: "O meu coração para por um segundo.", proxima: "c4_11" },
     c4_11: { quem: "hana", texto: "Eu sei que parece maluquice. Eu leio muito livro. Eu sei. Mas eu juntei tudo, e não tem outra resposta que faça sentido.", proxima: "c4_12" },
     c4_12: { quem: "hana", texto: "Eu não vou contar pra ninguém. Eu só... eu queria que você soubesse que você não precisa carregar isso sozinha. Seja o que for.", proxima: "c4_13" },
-    c4_13: { tipo: "pensamento", texto: "“Para o coração, você vai precisar de gente.”", proxima: "c4_14" },
-    c4_14: { tipo: "pensamento", texto: "A carta da vovó. A Hana. As duas falando a mesma coisa no mesmo fim de semana.", proxima: "c4_esc5" },
+    c4_13: { tipo: "pensamento", texto: "“Para o coração, você vai precisar de amigos.”", proxima: "c4_14" },
+    c4_14: { tipo: "pensamento", texto: "A carta da vovó. A Hana. As duas falando a mesma coisa no mesmo fim de semana. Eu não vou mentir pra ela.", proxima: "c4_5a_1" },
 
-    // ▶ ESCOLHA 5 — Contar a verdade para a Hana?
-    c4_esc5: { escolhas: [
-      { texto: "A. Contar tudo. Os vinte e oito anos. O desejo. O Takeo no futuro.", proxima: "c4_5a_1", pontos: { hana: 3, desvio: 3 }, flags: ["Hana_sabe_tudo"] },
-      { texto: "B. Contar só que veio do futuro. Não contar o que acontece com o Takeo.", proxima: "c4_5b_1", pontos: { hana: 2, desvio: 2 }, flags: ["Hana_sabe_viagem"] },
-      { texto: "C. “É uma teoria muito bonita, Hana. Você devia escrever um livro.”", proxima: "c4_5c_1", pontos: { hana: -1 }, flags: ["Negou_para_Hana"] }
-    ]},
-    c4_5a_1: { tipo: "narracao", texto: "Eu conto. Desde o apartamento cheio de caixas. A foto. A mensagem de voz que corta no meio. O trovão. O sinal da escola.", proxima: "c4_5a_2" },
+    c4_5a_1: { flags: ["Hana_sabe_tudo"], pontos: { hana: 3, desvio: 3 }, tipo: "narracao", texto: "Eu conto. Desde o apartamento cheio de caixas. A foto. A mensagem de voz que corta no meio. O trovão. O sinal da escola.", proxima: "c4_5a_2" },
     c4_5a_2: { tipo: "narracao", texto: "Quando chego na parte do enterro, a voz falha. A Hana não fala nada. Ela só estica a mão por cima da mesa e segura a minha. E não solta mais.", proxima: "c4_5a_3" },
     c4_5a_3: { quem: "hana", texto: "Então é por isso. A sua cara quando ele entrou na sala. Era uma despedida mesmo.", proxima: "c4_5a_4" },
     c4_5a_4: { quem: "eu", texto: "Era um reencontro. A despedida eu já tinha feito.", proxima: "c4_5a_5" },
     c4_5a_5: { tipo: "narracao", texto: "A Hana chora em silêncio. Eu também. Lá fora, a Mio bate no vidro da porta, preocupada. Nós duas fazemos sinal de que está tudo bem, ao mesmo tempo, e rimos no meio do choro.", proxima: "c4_15" },
-    c4_5b_1: { tipo: "narracao", texto: "Eu conto do apartamento, das caixas, do trovão. Dos vinte e oito anos. Mas, quando chego na parte do Takeo, eu paro.", proxima: "c4_5b_2" },
-    c4_5b_2: { quem: "eu", texto: "Tem uma coisa que eu não posso contar ainda. Desculpa. Não é que eu não confie em você.", proxima: "c4_5b_3" },
-    c4_5b_3: { quem: "hana", texto: "É uma coisa ruim.", proxima: "c4_5b_4" },
-    c4_5b_4: { quem: "eu", texto: "É.", proxima: "c4_5b_5" },
-    c4_5b_5: { quem: "hana", texto: "Então eu espero. Quando você estiver pronta. Eu sou boa em esperar.", proxima: "c4_15" },
-    c4_5c_1: { tipo: "narracao", texto: "A Hana fecha o caderno devagar. Ela não parece brava. Parece triste.", proxima: "c4_5c_2" },
-    c4_5c_2: { quem: "hana", texto: "Tá. Desculpa. Eu leio livro demais mesmo.", proxima: "c4_5c_3" },
-    c4_5c_3: { tipo: "pensamento", texto: "Ela sabe que eu menti. Ela sempre sabe. E agora ela acha que eu não confio nela.", proxima: "c4_5c_4" },
-    c4_5c_4: { tipo: "pensamento", texto: "Regra número 1. Nada de “um dia”. E eu acabei de dizer “um dia eu conto” sem dizer.", proxima: "c4_15" },
-
-    // (todas as opções continuam aqui)
-    c4_15: { tipo: "narracao", texto: "Antes de saírem, a Hana vira mais uma página do caderno. Tem uma última anotação, escrita com uma letra mais apressada.", proxima: "c4_16" },
-    c4_16: { quem: "hana", texto: "Tem uma coisa que eu não entendi. Ontem eu fui na olaria velha, do outro lado do rio. Por causa do barro vermelho. Sozinha. Desculpa, eu sei que não devia.", proxima: "c4_17" },
-    c4_17: { quem: "eu", texto: "Hana!", proxima: "c4_18" },
-    c4_18: { quem: "hana", texto: "Eu não entrei. Eu só olhei de longe. O carro preto estava lá. E, no muro da olaria, alguém pintou uma coisa. Com tinta branca. Várias vezes.", proxima: "c4_19" },
-    c4_19: { tipo: "narracao", texto: "Ela mostra a foto no celular. Um muro de tijolo vermelho. E, pintada nele, repetida dezenas de vezes, a mesma frase, com a mesma letra dos setes cortados.", proxima: "c4_20" },
-    c4_20: { tipo: "narracao", efeito: "eco", texto: "“DESSA VEZ NINGUÉM MORRE.”", proxima: "c4_21" },
-    c4_21: { tipo: "narracao", texto: "Fico gelada da cabeça aos pés.", proxima: "c4_22" },
-    c4_22: { tipo: "pensamento", texto: "É a minha frase. É a frase que eu escrevi no caderno. É a regra número 4.", proxima: "c4_23" },
-    c4_23: { tipo: "pensamento", texto: "Por que o Jin escreveu a minha frase num muro?", proxima: "c5_01" },
+    c4_15: { tipo: "narracao", texto: "Quando a gente sai, a Mio está sentada na escada, comendo salgadinho. Ela olha pra nossa cara e arregala os olhos.", proxima: "c4_16" },
+    c4_16: { quem: "mio", sprite: "mio", texto: "Vocês choraram? Por que vocês duas choraram? O que aconteceu lá dentro?", proxima: "c4_17" },
+    c4_17: { quem: "hana", sprite: "hana", texto: "Livro triste.", proxima: "c4_18" },
+    c4_18: { tipo: "narracao", sprite: null, texto: "A Mio olha pra mim. Eu confirmo com a cabeça. Ela bufa e oferece o salgadinho pras duas.", proxima: "c4_19" },
+    c4_19: { tipo: "pensamento", texto: "Livro triste. E pronto. A Hana não vai contar pra ninguém. Nem pra Mio. E a gente não vai precisar ficar falando disso. Ela sabe. Isso basta.", proxima: "c5_01" },
 
     /* =================== CENA 5 — A VINGANÇA DA SAYURI =================== */
-    // Cenário: quarto da SN, domingo à noite. Música: tensão leve.
-    c5_01: { tipo: "narracao", cenario: "quarto-sn", transicao: "tempo", legenda: "Cena 5 — A vingança da Sayuri", sprite: null, texto: "Domingo à noite. Estou deitada, olhando para a foto do muro no celular, quando o grupo da turma começa a apitar sem parar.", proxima: "c5_02" },
+    c5_01: { tipo: "narracao", cenario: "quarto-sn", transicao: "tempo", legenda: "Cena 5 — A vingança da Sayuri", sprite: null, texto: "Domingo à noite. Estou deitada, olhando para o teto e pensando na Hana, quando o grupo da turma começa a apitar sem parar.", proxima: "c5_02" },
     c5_02: { tipo: "narracao", texto: "Trinta mensagens. Cinquenta. Cem. Abro o grupo.", proxima: "c5_03" },
-    c5_03: { tipo: "narracao", texto: "Alguém postou uma foto tirada de longe, escura, tremida. Eu, sentada no chão de um beco, abraçando os joelhos, na sexta à noite. E, embaixo, uma legenda escrita em rosa, cheia de emojis.", proxima: "c5_04" },
-    c5_04: { tipo: "narracao", texto: "“A Fantasma agora anda com gangue. Olha onde ela foi parar na sexta. Será que é namorada de quem?”", proxima: "c5_05" },
-    c5_05: { tipo: "narracao", texto: "As respostas não param. Risadas. Apostas. Nomes. Kaito. Ryuji. Até o nome do Takeo, com uma piada cruel do lado.", proxima: "c5_06" },
-    c5_06: { tipo: "pensamento", sprite: "sayuri", texto: "Sayuri.", proxima: "c5_07" },
-    c5_07: { tipo: "pensamento", sprite: null, texto: "Como ela tirou essa foto? Ela estava lá? Ela me seguiu?", proxima: "c5_08" },
-    c5_08: { tipo: "pensamento", texto: "Ou alguém deu essa foto pra ela?", proxima: "c5_09" },
+    c5_03: { tipo: "narracao", texto: "Um perfil novo, sem foto, sem nome, entrou no grupo dez minutos atrás. Postou uma foto tirada de longe, escura. Eu, sentada no chão de um beco, abraçando os joelhos, na sexta à noite. E, embaixo, uma frase seca.", proxima: "c5_04" },
+    c5_04: { tipo: "narracao", texto: "“A aluna nova certinha. Sexta, 23h, no beco atrás do mercado, com a gangue do Kaito. Mandei a mesma foto pra coordenação.”", proxima: "c5_05" },
+    c5_05: { tipo: "narracao", texto: "As respostas não param. Gente perguntando quem é o perfil. Gente apostando. Nomes. Kaito. Ryuji. Até o nome do Takeo, com uma piada cruel do lado.", proxima: "c5_06" },
+    c5_06: { tipo: "pensamento", sprite: null, texto: "Ninguém sabe quem é. Mas eu sei.", proxima: "c5_07" },
+    c5_07: { tipo: "pensamento", sprite: null, texto: "Domingo, quase meia-noite, pra dar tempo de todo mundo ver antes da aula. Perfil sem nome. Uma cópia pra coordenação, pra parecer preocupação. Eu já vi isso antes. Eu tinha treze anos da primeira vez.", proxima: "c5_08" },
+    c5_08: { tipo: "pensamento", texto: "Sayuri. Ela não mudou o jeito. Só cresceu.", proxima: "c5_09" },
     c5_09: { tipo: "narracao", texto: "Aos dezesseis, eu teria desligado o celular, chorado no travesseiro e faltado na escola no dia seguinte, e no outro, e no outro.", proxima: "c5_10" },
     c5_10: { tipo: "narracao", texto: "A minha mão começa a fazer exatamente isso. O dedo vai para o botão de desligar.", proxima: "c5_11" },
     c5_11: { tipo: "narracao", texto: "E para.", proxima: "c5_esc6" },
 
-    // ▶ ESCOLHA 6 — Responder a Sayuri
+    // ▶ ESCOLHA 5 — A foto
     c5_esc6: { escolhas: [
-      { texto: "A. Responder no grupo, calma: “Na sexta, um homem me ameaçou com uma faca naquele beco. Quem tirou essa foto viu e não chamou ninguém.”", proxima: "c5_6a_1", pontos: { desvio: 2 }, flags: ["SN_expos_Sayuri"] },
-      { texto: "B. Não responder no grupo. Mandar mensagem só para a Sayuri: “Quem te deu essa foto?”", proxima: "c5_6b_1", pontos: { desvio: 1 }, flags: ["SN_perguntou_Sayuri"] },
+      { texto: "A. Descer e mostrar pra minha mãe, antes que a coordenação ligue pra ela.", proxima: "c5_6a_1", pontos: { desvio: 2 }, flags: ["SN_mostrou_mae_foto"] },
+      { texto: "B. Mandar mensagem só para a Sayuri: “Eu sei que foi você.”", proxima: "c5_6b_1", pontos: { desvio: 1 }, flags: ["SN_perguntou_Sayuri"] },
       { texto: "C. Sair do grupo. E não deixar isso estragar a noite.", proxima: "c5_6c_1", pontos: { mio: 1 }, flags: ["SN_saiu_grupo"] }
     ]},
-    c5_6a_1: { tipo: "narracao", texto: "Escrevo. Mando. E o grupo, que estava explodindo de mensagem, para. Completamente.", proxima: "c5_6a_2" },
-    c5_6a_2: { tipo: "narracao", texto: "Um minuto. Dois. Cinco. Ninguém escreve nada.", proxima: "c5_6a_3" },
-    c5_6a_3: { tipo: "narracao", texto: "Depois, uma mensagem da Mio: “é verdade. eu tava lá depois. e quem riu disso vai ter que falar comigo amanhã.” E outra do Kaito: “Concordo.” E outra do Ryuji, só com um emoji de faca e uma caveira.", proxima: "c5_6a_4" },
-    c5_6a_4: { tipo: "narracao", texto: "A foto é apagada em menos de dez minutos.", proxima: "c5_12" },
-    c5_6b_1: { tipo: "narracao", texto: "Os dois risquinhos azuis aparecem quase na hora. A Sayuri leu. Ela não responde.", proxima: "c5_6b_2" },
-    c5_6b_2: { tipo: "narracao", texto: "Dez minutos depois, quando eu já desisti de esperar, chega uma mensagem curta. Sem emoji. Sem caneta rosa.", proxima: "c5_6b_3" },
-    c5_6b_3: { quem: "mensagem", rotulo: "Mensagem — Sayuri", texto: "um cara loiro me mandou. eu não sei quem é. ele disse que você ia entender.", proxima: "c5_6b_4" },
-    c5_6b_4: { tipo: "pensamento", texto: "Loiro.", proxima: "c5_12" },
+    c5_6a_1: { tipo: "narracao", cenario: "cozinha", sprite: "mae", texto: "Eu desço com o celular na mão. A minha mãe está na cozinha, lavando a última xícara. Eu mostro a foto. Ela seca as mãos devagar e olha muito tempo.", proxima: "c5_6a_2" },
+    c5_6a_2: { quem: "mae", texto: "Essa é a sexta-feira. A do portão.", proxima: "c5_6a_3" },
+    c5_6a_3: { quem: "eu", texto: "Mandaram pra coordenação também. Amanhã eles vão te ligar.", proxima: "c5_6a_4" },
+    c5_6a_4: { quem: "mae", texto: "Então amanhã eles vão me ouvir. Uma menina de dezesseis anos foi ameaçada num beco, e alguém achou que o certo era tirar foto e mandar pra escola. Eu quero saber quem fotografou. Não onde você estava.", proxima: "c5_6a_5" },
+    c5_6a_5: { tipo: "pensamento", sprite: null, texto: "Aos dezesseis, da primeira vez, eu escondi tudo dela. Ela só ficou sabendo anos depois. Dessa vez, ela vai estar lá antes.", proxima: "c5_12" },
+    c5_6b_1: { tipo: "narracao", texto: "Os dois risquinhos azuis aparecem quase na hora. A Sayuri leu. Ela demora para responder.", proxima: "c5_6b_2" },
+    c5_6b_2: { tipo: "narracao", texto: "Dez minutos depois, chega uma mensagem curta. Educada. Sem nenhum erro de português.", proxima: "c5_6b_3" },
+    c5_6b_3: { quem: "mensagem", rotulo: "Mensagem — Sayuri", texto: "Não sei do que você está falando. Mas, se alguém te mandou isso, sinto muito. Espero que você esteja bem.", proxima: "c5_6b_4" },
+    c5_6b_4: { tipo: "pensamento", texto: "“Espero que você esteja bem.” Ela não vai assumir nunca. Ela não precisa. Ela sabe que eu sei. Era isso que ela queria.", proxima: "c5_12" },
     c5_6c_1: { tipo: "narracao", texto: "Saio do grupo. Coloco o celular virado para baixo na escrivaninha. Respiro.", proxima: "c5_6c_2" },
     c5_6c_2: { tipo: "narracao", texto: "Trinta segundos depois, o celular vibra. Não é o grupo. É uma mensagem da Mio: “eu vi. eu tô indo aí. não discute.”", proxima: "c5_6c_3" },
     c5_6c_3: { tipo: "pensamento", texto: "Ninguém sozinho até segunda. Eles levaram isso a sério.", proxima: "c5_12" },
@@ -474,8 +453,8 @@ Roteiro.registrar("capitulo4", {
 
     /* =================== EPÍLOGO — SEGUNDA-FEIRA =================== */
     // Cenário: a esquina perto da casa da SN, segunda de manhã (usa "saida-colegio"). Música: piano do prólogo, interrompido.
-    ep_01: { tipo: "narracao", cenario: "rua", transicao: "tempo", legenda: "Epílogo — Segunda-feira", sprite: null, texto: "Segunda-feira. Sete e dez da manhã. O céu está cinza e baixo, como se fosse chover a qualquer momento.", proxima: "ep_02" },
-    ep_02: { tipo: "narracao", texto: "Saio de casa com a carta da vovó no bolso, o pendrive escondido no estojo e o cartão branco do Jin dentro da capinha do celular. A minha mãe fica na porta, olhando até eu virar a esquina.", proxima: "ep_03" },
+    ep_01: { roupa: null, tipo: "narracao", cenario: "rua", transicao: "tempo", legenda: "Epílogo — Segunda-feira", sprite: null, texto: "Segunda-feira. Sete e dez da manhã. O céu está cinza e baixo, como se fosse chover a qualquer momento.", proxima: "ep_02" },
+    ep_02: { tipo: "narracao", texto: "Saio de casa com o pendrive escondido no estojo e o cartão branco do Jin dentro da capinha do celular. A minha mãe fica na porta, olhando até eu virar a esquina.", proxima: "ep_03" },
     ep_03: { tipo: "narracao", texto: "Na esquina da padaria, eu paro.", proxima: "ep_04" },
     ep_04: { tipo: "narracao", texto: "O poste está lá. A padaria está lá. O cachorro que late para todo mundo está lá, latindo.", proxima: "ep_05" },
     ep_05: { tipo: "narracao", texto: "O Takeo não está.", proxima: "ep_06" },
@@ -487,11 +466,11 @@ Roteiro.registrar("capitulo4", {
     ep_11: { tipo: "narracao", texto: "O chão parece sumir debaixo dos meus pés.", proxima: "ep_12" },
     ep_12: { tipo: "narracao", texto: "No pé do poste, encostado no meio-fio, eu vejo uma coisa pequena e branca. Uma caixinha de leite de morango. Fechada. Ainda gelada.", proxima: "ep_13" },
     ep_13: { tipo: "narracao", texto: "E, presa na caixinha com um elástico, um cartão branco. Sem nome. Com uma letra que eu já conheço. Os setes cortados no meio.", proxima: "ep_14" },
-    ep_14: { quem: "mensagem", rotulo: "Cartão", efeito: "eco", texto: "“Bom dia. Segunda-feira chegou. Olaria, ao meio-dia. Traz a foto. Vem sozinha. Dessa vez, ninguém precisa morrer.”", proxima: "ep_15" },
-    ep_15: { tipo: "narracao", texto: "Fico parada na esquina, com a caixinha de leite gelada na mão, enquanto a primeira gota de chuva cai no cartão e borra a palavra “morrer”.", proxima: "ep_16" },
-    ep_16: { tipo: "pensamento", texto: "Regra número 4.", proxima: "ep_17" },
-    ep_17: { tipo: "pensamento", texto: "Ninguém morre.", proxima: "ep_18" },
-    ep_18: { tipo: "pensamento", efeito: "eco", texto: "Ninguém.", proxima: "ep_fim" },
+    ep_14: { quem: "mensagem", rotulo: "Cartão", efeito: "eco", texto: "“Bom dia. Segunda-feira chegou. Olaria, ao meio-dia. Traz a foto. Vem sozinha. Dessa vez, ninguém precisa se machucar.”", proxima: "ep_15" },
+    ep_15: { tipo: "narracao", texto: "Fico parada na esquina, com a caixinha de leite gelada na mão, enquanto a primeira gota de chuva cai no cartão e borra a palavra “machucar”.", proxima: "ep_16" },
+    ep_16: { tipo: "pensamento", texto: "Ninguém precisa se machucar. Quem escreve isso é quem já decidiu quem vai.", proxima: "ep_17" },
+    ep_17: { tipo: "pensamento", texto: "Olaria. Meio-dia. Sozinha.", proxima: "ep_18" },
+    ep_18: { tipo: "pensamento", efeito: "eco", texto: "Takeo.", proxima: "ep_fim" },
 
     // Fim do Capítulo 4 (crie a entrada "capitulo4" em dados/capitulos.js)
     ep_fim: { fim: "capitulo4" }
@@ -501,23 +480,25 @@ Roteiro.registrar("capitulo4", {
 /*
  * GANCHO PARA O CAPÍTULO 5 (anotações do roteiro)
  *  • O Jin levou o Takeo. Olaria, ao meio-dia. “Vem sozinha.” Ela vai sozinha? Ou chama o grupo?
- *  • Por que o Jin pintou “DESSA VEZ NINGUÉM MORRE” no muro? É a frase da SN.
  *  • A Akane sumiu. Ela tirou a foto do beco? A Reina é confiável?
  *  • Quem viu a SN no encontro de sábado (Encontro_Takeo/Kaito/Blake/Ryuji) é quem
  *    pode reagir primeiro ao sumiço do Takeo.
  *  • A Mio prometeu falar com o Blake “depois que essa história do Jin acabar”.
- *  • A Hana sabe da viagem no tempo? (Hana_sabe_tudo / Hana_sabe_viagem / Negou_para_Hana)
+ *  • A HANA SABE DE TUDO (Hana_sabe_tudo, sempre). É a única. Não conta pra ninguém, nem pra Mio.
+ *    As duas não precisam ficar falando disso nos próximos capítulos.
  *
- * ESCOLHAS DO CAPÍTULO (6 + 1 no encontro)
+ * ESCOLHAS DO CAPÍTULO (5 + 1 no encontro)
  *  1 Mãe · 2 O que contar ao grupo · 3 Encontro de sábado (Takeo, Kaito, Blake ou Ryuji)
- *  + escolha dentro do encontro · 4 Mio · 5 Hana · 6 Sayuri
+ *  + escolha dentro do encontro · 4 Mio · 5 A foto (Sayuri)
+ *  A Hana pergunta e a SN conta tudo (sem escolha).
+ *  Roupa: o fim de semana todo com roupa "fora"; segunda de manhã, uniforme.
  *
  * FLAGS NOVAS
  *  Mae_sabe_portao · Mae_sabe_Jin · Mentiu_Mae · Grupo_sabe_Jin · Grupo_sabe_pressentimento
  *  Grupo_viu_forca · Encontro_Takeo/Kaito/Blake/Ryuji · Takeo_mao_biblioteca
  *  Aniversario_avo_Takeo · Pediu_Takeo_sair · Kaito_aliviado · Kaito_round_extra
- *  Kaito_sem_mascara · SN_ajudou_Mio_Blake · Blake_confuso · Blake_cabelo_SN
+ *  Kaito_sem_mascara · Blake_bom_irmao · Blake_confuso · Blake_cabelo_SN
  *  Momo_contou · Momo_gosta_SN · Ryuji_admitiu · SN_abriu_mao_Blake · SN_honesta_Mio
- *  Mio_vai_falar_Blake · Hana_sabe_tudo · Hana_sabe_viagem · Negou_para_Hana
- *  SN_expos_Sayuri · SN_perguntou_Sayuri · SN_saiu_grupo
+ *  Mio_vai_falar_Blake · Hana_sabe_tudo
+ *  SN_mostrou_mae_foto · SN_perguntou_Sayuri · SN_saiu_grupo
  */
