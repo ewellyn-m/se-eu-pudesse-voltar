@@ -123,8 +123,7 @@ Roteiro.registrar("capitulo4", {
     // ▶ ESCOLHA 2 — O que contar para o grupo?
     c2_esc2: { escolhas: [
       { texto: "A. Contar tudo o que sabe do Jin e do beco, mas esconder a viagem no tempo.", proxima: "c2_2a_1", pontos: { kaito: 1, blake: 1 }, flags: ["Grupo_sabe_Jin"] },
-      { texto: "B. “Eu tenho pressentimentos. Às vezes eu sei o que vai acontecer. Não me perguntem como.”", proxima: "c2_2b_1", pontos: { blake: 2, desvio: 2 }, flags: ["Grupo_sabe_pressentimento"] },
-      { texto: "C. Mostrar a força. Levantar o balcão inteiro, com a panela em cima, sem derramar uma gota.", proxima: "c2_2c_1", pontos: { kaito: 1, ryuji: 2, desvio: 2 }, flags: ["Grupo_viu_forca"] }
+      { texto: "B. “Eu tenho pressentimentos. Às vezes eu sei o que vai acontecer. Não me perguntem como.”", proxima: "c2_2b_1", pontos: { blake: 2, desvio: 2 }, flags: ["Grupo_sabe_pressentimento"] }
     ]},
     c2_2a_1: { tipo: "narracao", texto: "Eu conto do beco. Das palavras exatas do Jin. Do cartão branco. Da janela da cozinha. Do prazo. Não conto como sabia do mercado.", proxima: "c2_2a_2" },
     c2_2a_2: { tipo: "narracao", texto: "O Blake percebe que tem um buraco na história. Eu vejo nos olhos dele. Mas ele não pergunta. Só concorda com a cabeça.", proxima: "c2_2a_3" },
@@ -137,14 +136,6 @@ Roteiro.registrar("capitulo4", {
     c2_2b_5: { tipo: "pensamento", texto: "Isso é mentira. Ela está me defendendo.", proxima: "c2_2b_6" },
     c2_2b_6: { quem: "blake", sprite: "blake", texto: "Eu já acreditei nisso ontem. Continuo acreditando.", proxima: "c2_28" },
 
-    c2_2c_1: { tipo: "narracao", texto: "Eu me levanto, seguro a borda do balcão de madeira maciça com as duas mãos e levanto. O balcão inteiro. A panela de caldo em cima. As sete tigelas. O gato.", proxima: "c2_2c_2" },
-    c2_2c_2: { tipo: "narracao", texto: "O gato abre um olho, olha para mim com desprezo e volta a dormir.", proxima: "c2_2c_3" },
-    c2_2c_3: { tipo: "narracao", texto: "Coloco o balcão de volta. Sem barulho. Nenhuma gota de caldo no chão.", proxima: "c2_2c_4" },
-    c2_2c_4: { quem: "ryuji", sprite: "ryuji", texto: "EU FALEI! EU FALEI QUE ADRENALINA NÃO FAZ ISSO!", proxima: "c2_2c_5" },
-    c2_2c_5: { quem: "kaito", sprite: "kaito", texto: "É por isso que eu perdi no parquinho. Eu não estou mais com vergonha. Eu estou com medo.", proxima: "c2_2c_6" },
-    c2_2c_6: { quem: "eu", texto: "Ninguém pode saber. Nunca. É um segredo de família. Eu estou confiando em vocês.", proxima: "c2_28" },
-
-    // (todas as opções continuam aqui)
     c2_28: { tipo: "narracao", sprite: "hana", texto: "A Hana, que não disse uma palavra até agora, levanta a mão, meio sem jeito.", proxima: "c2_29" },
     c2_29: { quem: "hana", texto: "Eu fiquei pensando ontem em tudo que a gente sabe do Jin. O carro, o anel, o sotaque. E o barro vermelho no sapato, que a SN viu.", proxima: "c2_30" },
     c2_30: { quem: "hana", texto: "Barro vermelho só tem perto da olaria velha, do outro lado do rio. Perto do Colégio Técnico. Onde estudam os Oda.", proxima: "c2_31" },
@@ -495,7 +486,7 @@ Roteiro.registrar("capitulo4", {
  *
  * FLAGS NOVAS
  *  Mae_sabe_portao · Mae_sabe_Jin · Mentiu_Mae · Grupo_sabe_Jin · Grupo_sabe_pressentimento
- *  Grupo_viu_forca · Encontro_Takeo/Kaito/Blake/Ryuji · Takeo_mao_biblioteca
+ *  Encontro_Takeo/Kaito/Blake/Ryuji · Takeo_mao_biblioteca
  *  Aniversario_avo_Takeo · Pediu_Takeo_sair · Kaito_aliviado · Kaito_round_extra
  *  Kaito_sem_mascara · Blake_bom_irmao · Blake_confuso · Blake_cabelo_SN
  *  Momo_contou · Momo_gosta_SN · Ryuji_admitiu · SN_abriu_mao_Blake · SN_honesta_Mio

@@ -239,7 +239,7 @@ Roteiro.registrar("capitulo6", {
     // Cenário: pátio dos fundos, arquibancada, à tarde. Música: tema calmo, violão.
     // Romance mais lento: ninguém se declara. São só pequenas coisas.
     c5_01: { tipo: "narracao", cenario: "patio-fundos", transicao: "tempo", legenda: "Cena 5 — Pequenas coisas", sprite: null, texto: "Na aula vaga da tarde, vou para a arquibancada dos fundos. Eu preciso pensar. E, de algum jeito, a arquibancada da gangue virou o lugar onde eu penso melhor.", proxima: "c5_02" },
-    c5_02: { tipo: "narracao", sprite: "ryuji", texto: "O Ryuji já está lá. Claro. Deitado no degrau mais alto, matando aula, com o elástico preto ou o coelhinho no pulso, dependendo do dia.", proxima: "c5_03" },
+    c5_02: { tipo: "narracao", sprite: "ryuji", texto: "O Ryuji já está lá. Claro. Deitado no degrau mais alto, matando aula, com o curativo torto ainda na testa.", proxima: "c5_03" },
     c5_03: { quem: "ryuji", texto: "Princesa. Veio se esconder do líder mal-humorado também?", proxima: "c5_04" },
     c5_04: { quem: "eu", texto: "Vim me esconder do aluno novo.", proxima: "c5_05" },
     c5_05: { tipo: "narracao", texto: "O Ryuji se senta na hora. A preguiça some da cara dele.", proxima: "c5_06" },

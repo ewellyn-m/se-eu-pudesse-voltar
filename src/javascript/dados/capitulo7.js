@@ -214,21 +214,20 @@ Roteiro.registrar("capitulo7", {
     c4_t_visita4: { quem: "takeo", texto: "...ele é bonito, né? E alto. E todas as meninas gostam dele. Todas. A escola inteira.", proxima: "c4_t_visita5" },
     c4_t_visita5: { tipo: "narracao", texto: "Ele enfia um bolinho de arroz inteiro na boca, para não ter que falar mais nada.", proxima: "c4_14" },
     c4_14: { tipo: "narracao", texto: "Depois do almoço, quando a Mio e a Hana vão devolver a marmita na cantina, o Takeo fica olhando para a própria mão em cima da mesa.", proxima: "c4_15" },
-    c4_15: { quem: "takeo", texto: "Aquele bilhete. Da olaria. Eu sei que eu disse que você não precisava responder.", proxima: "c4_16" },
-    c4_16: { quem: "takeo", texto: "E você não precisa. Sério. Eu só... queria saber se ficou estranho. Entre a gente.", proxima: "c4_esc5" },
+    c4_15: { quem: "takeo", texto: "Na olaria... eu fiquei com mais medo do que eu falei no hospital.", proxima: "c4_16" },
+    c4_16: { quem: "takeo", texto: "Eu ainda sonho com aquela cadeira. Acordo achando que a fita está no pulso.", proxima: "c4_esc5" },
 
-    // ▶ ESCOLHA 5 — O bilhete do Takeo (o romance continua devagar)
+    // ▶ ESCOLHA 5 — O Takeo depois da olaria
     c4_esc5: { escolhas: [
-      { texto: "A. “Não ficou estranho. Ficou mais bonito.”", proxima: "c4_5a_1", pontos: { takeo: 2 } },
-      { texto: "B. “Eu ainda tenho o bilhete. No bolso. Todo dia.”", proxima: "c4_5b_1", pontos: { takeo: 3 }, flags: ["Bilhete_no_bolso"] },
+      { texto: "A. “Eu também sonho com aquele lugar.”", proxima: "c4_5a_1", pontos: { takeo: 2 } },
+      { texto: "B. “Me liga quando acordar de pesadelo. Qualquer hora.”", proxima: "c4_5b_1", pontos: { takeo: 3 }, flags: ["Liga_pesadelo"] },
       { texto: "C. Empurrar o último bolinho de arroz pra ele: “Come. Você precisa de força pra subir a bandeira na segunda.”", proxima: "c4_5c_1", pontos: { takeo: 1 } }
     ]},
-    c4_5a_1: { tipo: "narracao", texto: "O Takeo levanta os olhos. Fica olhando para mim como quem tenta decorar a frase.", proxima: "c4_5a_2" },
-    c4_5a_2: { quem: "takeo", texto: "...Tá. Ficou mais bonito. Eu vou repetir isso a noite inteira.", proxima: "c4_17" },
-    c4_5b_1: { tipo: "narracao", texto: "Tiro o papel do bolso. Dobrado em quatro. Já meio gasto nas bordas. O Takeo fica olhando para o papel na minha mão como se fosse a coisa mais incrível do mundo.", proxima: "c4_5b_2" },
-    c4_5b_2: { quem: "takeo", texto: "Você... carrega isso?", proxima: "c4_5b_3" },
-    c4_5b_3: { quem: "eu", texto: "Junto com a carta da minha avó.", proxima: "c4_5b_4" },
-    c4_5b_4: { tipo: "narracao", texto: "O Takeo não responde. Ele só abaixa a cabeça e sorri para a mesa, com as orelhas pegando fogo.", proxima: "c4_17" },
+    c4_5a_1: { tipo: "narracao", texto: "O Takeo levanta os olhos. Parece aliviado de não ser o único.", proxima: "c4_5a_2" },
+    c4_5a_2: { quem: "takeo", texto: "...Então a gente sonha junto. Cada um na sua casa. É menos ruim assim.", proxima: "c4_17" },
+    c4_5b_1: { quem: "takeo", texto: "Qualquer hora? Até três da manhã?", proxima: "c4_5b_2" },
+    c4_5b_2: { quem: "eu", texto: "Principalmente às três da manhã.", proxima: "c4_5b_3" },
+    c4_5b_3: { tipo: "narracao", texto: "Ele não responde. Só faz que sim com a cabeça e sorri para a mesa.", proxima: "c4_17" },
     c4_5c_1: { tipo: "narracao", texto: "O Takeo ri e pega o bolinho. A tensão some.", proxima: "c4_5c_2" },
     c4_5c_2: { quem: "takeo", texto: "Você sempre muda de assunto quando eu fico nervoso. Eu percebi.", proxima: "c4_5c_3" },
     c4_5c_3: { quem: "takeo", texto: "Obrigado.", proxima: "c4_17" },
@@ -503,6 +502,6 @@ Roteiro.registrar("capitulo7", {
  *  Respondeu_fotos_Ren · Guardou_fotos_Ren · Grupo_sabe_fotos · Festival_karaoke
  *  Festival_casa_assombrada · Festival_cafe · Victor_gatinha_nao · Victor_contou
  *  Victor_ignorado · Victor_sabado_sim · Victor_sabado_nao · Victor_provocado · Victor_sabado_confirmado
- *  Bilhete_no_bolso · Promessa_Sora · Lembrou_Lu · SN_foi_Kaito
+ *  Liga_pesadelo · Promessa_Sora · Lembrou_Lu · SN_foi_Kaito
  *  SN_cortou_Victor · Amigas_viram_fotos · Escondeu_fotos · Rasgou_fotos
  */
