@@ -122,7 +122,7 @@ Roteiro.registrar("capitulo31", {
     c2_05: { tipo: "narracao", texto: "Ela levanta. Atravessa o refeitório com o queixo alto. Abre o pote do Takeo sem dizer nada. Volta. Senta. Os olhos dela estão vermelhos.", proxima: "c2_06" },
     c2_06: { quem: "akane", texto: "Briga limpa não tem regra pra isso, né.", proxima: "c2_07" },
     c2_07: { quem: "reina", sprite: "reina", texto: "Não. Isso é só gostar de alguém que apanhou.", proxima: "c2_08" },
-    c2_08: { tipo: "narracao", sprite: "hana", texto: "A Hana está com o caderno de gatinho aberto no colo, embaixo da mesa. Eu vejo. A tabela de ontem. Ela escreveu mais uma linha, em letra pequena: “Takeo — quarta à noite.” E um ponto de interrogação.", proxima: "c2_09" },
+    c2_08: { tipo: "narracao", sprite: "hana", texto: "A Hana está com o caderno aberto no colo, embaixo da mesa. Eu vejo. A tabela de ontem. Ela escreveu mais uma linha, em letra pequena: “Takeo — quarta à noite.” E um ponto de interrogação.", proxima: "c2_09" },
     c2_09: { tipo: "narracao", texto: "Eu levanto. Digo que vou no banheiro.", proxima: "c2_10" },
     c2_10: { tipo: "narracao", cenario: "banheiro", transicao: "tempo", sprite: null, texto: "O banheiro do segundo andar. O que ninguém usa porque a descarga faz barulho de avião. Tranco a porta da cabine. Sento na tampa fechada.", proxima: "c2_11" },
     c2_11: { tipo: "pensamento", texto: "O Victor. Demitido no meio do turno. A mãe dele vai voltar pra três empregos.", proxima: "c2_12" },

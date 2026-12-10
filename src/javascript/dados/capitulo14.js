@@ -331,7 +331,7 @@ Roteiro.registrar("capitulo14", {
     ], proxima: "c5_31" },
     c5_mio_falou: { tipo: "narracao", sprite: "hana", texto: "A Hana caminha do meu lado e fala baixinho, sem mexer muito a boca, como uma espiã.", proxima: "c5_mio_falou2" },
     c5_mio_falou2: { quem: "hana", texto: "Ele foi até ela. Ficou na frente dela. Falou umas quatro frases. Eu não ouvi. Mas eu vi ela segurando a manga da camiseta dele no final. E não soltando.", proxima: "c5_mio_falou3" },
-    c5_mio_falou3: { quem: "hana", texto: "Eu vou anotar isso. Num caderno separado. Esse é importante demais pro caderno de gatinho.", proxima: "c5_31" },
+    c5_mio_falou3: { quem: "hana", texto: "Eu vou anotar isso. Num caderno separado. Esse é importante demais pro caderno de sempre.", proxima: "c5_31" },
     c5_31: { tipo: "narracao", sprite: "mio", texto: "A Mio engancha o braço nas duas de novo. Forte. E fala, olhando para frente:", proxima: "c5_32" },
     c5_32: { quem: "mio", texto: "Cabine de foto. Agora. Antes que eu comece a chorar no meio do shopping e estrague o sábado de meninas.", proxima: "c6_01" },
 

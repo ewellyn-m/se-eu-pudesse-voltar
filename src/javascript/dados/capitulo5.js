@@ -60,7 +60,7 @@ Roteiro.registrar("capitulo5", {
     c1_r_alianca: { tipo: "narracao", sprite: "reina", texto: "Um carro para na frente do portão. Não é preto. É vermelho, velho, com um lírio desenhado no vidro de trás. A Reina desce de jaqueta de couro, sem guarda-chuva, o cabelo grudado no rosto.", proxima: "c1_r_alianca2" },
     c1_r_alianca2: { quem: "reina", texto: "Eu soube. Uma das minhas viu o carro preto saindo da rua do Takeo às seis e quarenta. Eu sei onde fica cada porta da olaria. Eu cresci do outro lado do rio.", proxima: "c1_r_alianca3" },
     c1_r_alianca3: { quem: "reina", texto: "E a Akane está lá. Eu tenho certeza. Isso é problema meu também.", proxima: "c1_21" },
-    c1_r_sem: { tipo: "narracao", sprite: "hana", texto: "A Hana tira o caderno de gatinhos da mochila e abre numa página que ela claramente desenhou ontem à noite. Um mapa. A olaria vista de cima. Três portas. Uma janela quebrada nos fundos.", proxima: "c1_r_sem2" },
+    c1_r_sem: { tipo: "narracao", sprite: "hana", texto: "A Hana tira o caderno da mochila e abre numa página que ela claramente desenhou ontem à noite. Um mapa. A olaria vista de cima. Três portas. Uma janela quebrada nos fundos.", proxima: "c1_r_sem2" },
     c1_r_sem2: { quem: "hana", texto: "Eu fui lá ontem. Eu não entrei. Mas eu desenhei o que vi. Tem uma porta nos fundos que dá pro rio. Ninguém vigia o rio.", proxima: "c1_21" },
 
     c1_21: { tipo: "narracao", sprite: "blake", texto: "O Blake olha para o mapa. Depois para mim. E aquele quase sorriso aparece.", proxima: "c1_22" },
@@ -403,7 +403,7 @@ Roteiro.registrar("capitulo5", {
     c5_7b_4: { quem: "takeo", texto: "...Eu aceito. Por enquanto, eu aceito muito.", proxima: "c5_43" },
     c5_7c_1: { tipo: "narracao", texto: "O Takeo concorda com a cabeça, sem nenhuma decepção no rosto.", proxima: "c5_7c_2" },
     c5_7c_2: { quem: "takeo", texto: "Eu esperei dez anos sem falar. Eu espero mais um pouco agora que falei. É bem mais fácil.", proxima: "c5_43" },
-    c5_43: { tipo: "narracao", sprite: null, texto: "Do fim do corredor, a Hana está olhando para nós. Quando eu percebo, a Hana sorri e vira a página do caderno de gatinhos, fingindo que estava lendo.", proxima: "c5_44" },
+    c5_43: { tipo: "narracao", sprite: null, texto: "Do fim do corredor, a Hana está olhando para nós. Quando eu percebo, a Hana sorri e vira a página do caderno, fingindo que estava lendo.", proxima: "c5_44" },
     c5_44: { tipo: "narracao", sprite: "hana", texto: "Mais tarde, ela senta do meu lado e fala baixinho, só para eu ouvir.", proxima: "c5_cam_h" },
     c5_cam_h: { caminhos: [
       { flag: "Hana_sabe_tudo", proxima: "c5_h_sabe" },

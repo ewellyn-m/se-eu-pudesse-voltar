@@ -255,7 +255,7 @@ Roteiro.registrar("capitulo33", {
     // (todas as opções continuam aqui)
     c4_12: { tipo: "narracao", sprite: "takeo:machucado", texto: "Na linha de chegada, o Takeo anota os tempos com a mão boa, numa prancheta emprestada da Hana. O Ryuji chega primeiro e deita no chão da quadra como se tivesse morrido.", proxima: "c4_13" },
     c4_13: { quem: "ryuji", sprite: "ryuji", texto: "Eu vi a luz. A luz era amarela. A luz era a Relâmpago.", proxima: "c4_14" },
-    c4_14: { tipo: "narracao", cenario: "vestiario", transicao: "tempo", sprite: null, texto: "No vestiário, depois, a Reina passa protetor de rosto na frente do espelho, a Akane prende o cabelo com um lápis, e a Hana anota o próprio tempo no caderno de gatinho, numa tabela nova chamada “Evolução física (ruim)”.", proxima: "c4_15" },
+    c4_14: { tipo: "narracao", cenario: "vestiario", transicao: "tempo", sprite: null, texto: "No vestiário, depois, a Reina passa protetor de rosto na frente do espelho, a Akane prende o cabelo com um lápis, e a Hana anota o próprio tempo no caderno, numa tabela nova chamada “Evolução física (ruim)”.", proxima: "c4_15" },
     c4_15: { quem: "reina", sprite: "reina", texto: "SN, você nem suou. Que ódio. Eu pareço uma esponja e você parece que acabou de sair do banho.", proxima: "c4_16" },
     c4_16: { quem: "eu", texto: "Eu suo por dentro.", proxima: "c4_17" },
     c4_17: { quem: "reina", sprite: "reina", texto: "Isso não existe. Mas se existir, eu quero.", proxima: "sd_01" },

@@ -78,6 +78,12 @@
     height: 100vh;
 }
 
+/* Momo (8 anos): um pouco maior que os gêmeos */
+.sprite[data-personagem="momo"] {
+    top: 26vh;
+    height: 112vh;
+}
+
 .sprite.visivel {
     opacity: 1;
     transform: translate(-50%, 0);
@@ -774,6 +780,7 @@
 @media (max-width: 640px) {
     .sprite { height: 150vh; top: 6vh; }
     .sprite[data-personagem="noah"], .sprite[data-personagem="theo"] { height: 88vh; top: 34vh; }
+    .sprite[data-personagem="momo"] { height: 98vh; top: 28vh; }
     .retrato { width: 72px; height: 72px; }
         .retrato-avatar { width: 96px; left: -14px; top: -1px; }
     .caixa.com-retrato { padding-left: calc(72px + 1.8rem); }

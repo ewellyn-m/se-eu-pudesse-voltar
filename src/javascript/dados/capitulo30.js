@@ -57,7 +57,7 @@ Roteiro.registrar("capitulo30", {
       { flag: "Duas_contra_Ren", proxima: "c1_dupla" }
     ], proxima: "c1_07" },
     c1_dupla: { tipo: "pensamento", texto: "A pior dupla da escola. Ela respondeu o bom dia dele sem tremer a voz. Eu vi.", proxima: "c1_07" },
-    c1_07: { tipo: "narracao", cenario: "corredor", transicao: "tempo", sprite: "mio", texto: "No intervalo, a escada do bloco A. A Mio sentada um degrau acima, de braços cruzados. A Hana do lado, com o caderno de gatinho aberto numa página com uma tabela desenhada à régua.", proxima: "c1_08" },
+    c1_07: { tipo: "narracao", cenario: "corredor", transicao: "tempo", sprite: "mio", texto: "No intervalo, a escada do bloco A. A Mio sentada um degrau acima, de braços cruzados. A Hana do lado, com o caderno aberto numa página com uma tabela desenhada à régua.", proxima: "c1_08" },
     c1_08: { quem: "mio", sprite: "mio", texto: "Relatório. Com gestos. Você prometeu.", proxima: "c1_cam2" },
     c1_cam2: { caminhos: [
       { flag: "Mio_sabe_Sayuri", proxima: "c1_sabe" }

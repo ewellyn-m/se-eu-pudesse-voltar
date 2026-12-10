@@ -58,7 +58,7 @@ Roteiro.registrar("capitulo28", {
     c1_nome: { quem: "mio", sprite: "mio", texto: "Eu sei. Eu sei que é “Mio da Madrugada”. Eu já decidi. Eu só estou treinando o jeito de falar. O nome é seu. O jeito é meu.", proxima: "c1_07" },
     c1_07: { quem: "eu", texto: "Você está ensaiando programa de rádio às sete da manhã?", proxima: "c1_08" },
     c1_08: { quem: "mio", sprite: "mio", texto: "Locutora de madrugada tem que treinar de manhã. É o contrário. Igual vampiro.", proxima: "c1_09" },
-    c1_09: { tipo: "narracao", sprite: "hana", texto: "A Hana chega. Senta. Abre o caderno de gatinho. E olha para mim um segundo a mais do que o normal.", proxima: "c1_cam2" },
+    c1_09: { tipo: "narracao", sprite: "hana", texto: "A Hana chega. Senta. Abre o caderno. E olha para mim um segundo a mais do que o normal.", proxima: "c1_cam2" },
     c1_cam2: { caminhos: [
       { flag: "Plano_com_Hana", proxima: "c1_hana_sabe" }
     ], proxima: "c1_hana_nao" },

@@ -298,7 +298,7 @@ Roteiro.registrar("capitulo7", {
     c5_6a_1: { tipo: "narracao", texto: "A Hana não diz nada. Ela só ajeita o ombro para a minha cabeça encaixar melhor. Ficamos assim até o sinal da saída tocar.", proxima: "c5_29" },
     c5_6b_1: { quem: "hana", texto: "Sem morrer. Essa parte é a mais importante. Promete essa parte.", proxima: "c5_6b_2" },
     c5_6b_2: { quem: "eu", texto: "Prometo.", proxima: "c5_29" },
-    c5_6c_1: { tipo: "narracao", texto: "Leio a página da Lu em voz alta. Baixinho. A Hana ouve com os olhos fechados. Quando eu termino, a Hana escreve “Lu” no caderno de gatinhos, com um coração do lado.", proxima: "c5_6c_2" },
+    c5_6c_1: { tipo: "narracao", texto: "Leio a página da Lu em voz alta. Baixinho. A Hana ouve com os olhos fechados. Quando eu termino, a Hana escreve “Lu” no caderno, com um coração do lado.", proxima: "c5_6c_2" },
     c5_6c_2: { quem: "hana", texto: "Pronto. Agora tem mais gente lembrando dela.", proxima: "c5_29" },
     c5_29: { tipo: "narracao", sprite: null, texto: "O sinal toca. Guardo o diário da Sora na mochila, embrulhado no lenço velho, com cuidado.", proxima: "c5_30" },
     c5_30: { tipo: "pensamento", texto: "Ainda tem a montagem do festival hoje. Com a gangue inteira. E com o Victor. Ótimo.", proxima: "c6_01" },

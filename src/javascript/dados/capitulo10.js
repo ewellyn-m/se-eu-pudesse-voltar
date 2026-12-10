@@ -157,7 +157,7 @@ Roteiro.registrar("capitulo10", {
     c3_3a_2: { tipo: "narracao", texto: "No corredor, as pessoas olham. Algumas cochicham. Eu olho de volta. Uma por uma. Até elas desviarem primeiro.", proxima: "c3_3a_3" },
     c3_3a_3: { tipo: "pensamento", texto: "As pernas estão tremendo. Ninguém precisa saber disso.", proxima: "c4_01" },
     c3_3b_1: { tipo: "narracao", texto: "Em menos de dois minutos, alguém bate na porta da cabine. Duas batidas rápidas, uma lenta. A Mio inventou essa batida no terceiro ano do fundamental.", proxima: "c3_3b_2" },
-    c3_3b_2: { tipo: "narracao", texto: "Eu abro. A Mio entra na cabine apertada sem pedir licença. A Hana fica do lado de fora, encostada na porta, de guarda, com o caderno de gatinhos aberto.", proxima: "c3_3b_3" },
+    c3_3b_2: { tipo: "narracao", texto: "Eu abro. A Mio entra na cabine apertada sem pedir licença. A Hana fica do lado de fora, encostada na porta, de guarda, com o caderno aberto.", proxima: "c3_3b_3" },
     c3_3b_3: { quem: "mio", sprite: "mio", texto: "Eu vi a página. Eu já denunciei todas as fotos. Quarenta vezes. Do meu celular, do celular da minha mãe e do celular do meu primo.", proxima: "c3_3b_4" },
     c3_3b_4: { quem: "hana", sprite: "hana", texto: "Eu anotei o horário de cada post. Todos depois das onze da noite. A Sayuri dorme às dez, ela vive reclamando disso. Alguém postou por ela.", proxima: "c3_3b_5" },
     c3_3b_5: { tipo: "narracao", texto: "A Mio me abraça na cabine apertada. Os cotovelos batem na parede. Ninguém liga.", proxima: "c3_3b_6" },

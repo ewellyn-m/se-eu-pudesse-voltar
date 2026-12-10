@@ -140,8 +140,8 @@ Roteiro.registrar("capitulo26", {
     c2_20: { quem: "reina", sprite: "reina", texto: "Decidido. Hoje, depois da aula. Karaokê da galeria. As cinco. Pra comemorar a minha avó em casa e brava. Eu pago a primeira hora.", proxima: "c2_21" },
     c2_21: { quem: "hana", sprite: "hana", texto: "Eu canto. Mas só se tiver “Depois da Chuva” no catálogo.", proxima: "c2_21b" },
     c2_21b: { quem: "mio", sprite: "mio", texto: "Reina. Ela canta igual uma janela abrindo. Prepara o coração.", proxima: "c2_22" },
-    c2_22: { quem: "reina", sprite: "reina", texto: "A Hana? A do caderno de gatinho? ...Tá. Agora eu preciso ver isso.", proxima: "c2_23" },
-    c2_23: { tipo: "narracao", sprite: "hana", texto: "A Hana não responde. Abre o caderno de gatinho e começa uma página nova.", proxima: "c2_24" },
+    c2_22: { quem: "reina", sprite: "reina", texto: "A Hana? A quietinha do clube de leitura? ...Tá. Agora eu preciso ver isso.", proxima: "c2_23" },
+    c2_23: { tipo: "narracao", sprite: "hana", texto: "A Hana não responde. Abre o caderno e começa uma página nova.", proxima: "c2_24" },
     c2_24: { quem: "hana", sprite: "hana", texto: "...Eu vou fazer uma tabela. De afinação. De vocês.", proxima: "c3_01" },
 
     /* =================== CENA 3 — CABINE 4 =================== */
@@ -186,7 +186,7 @@ Roteiro.registrar("capitulo26", {
     c4_01: { roupa: "escolar", tipo: "narracao", transicao: "tempo", legenda: "Cena 4 — Cabine 5", sprite: null, texto: "A porta da cabine 4 abre antes que alguém decida alguma coisa. O Ryuji está no corredor, de uniforme, gravata frouxa, com um microfone na mão que ele arrancou do fio sem querer.", proxima: "c4_02" },
     c4_02: { quem: "ryuji", sprite: "ryuji", texto: "...Vocês. Por que são vocês? Quem cantou? Foi a Hana? Fala que foi a Hana.", proxima: "c4_03" },
     c4_03: { quem: "hana", sprite: "hana", texto: "Fui eu.", proxima: "c4_03b" },
-    c4_03b: { quem: "ryuji", sprite: "ryuji", texto: "...A Hana do caderno de gatinho? A Hana das placas? Eu passei um ano contando fofoca pra uma cantora.", proxima: "c4_04" },
+    c4_03b: { quem: "ryuji", sprite: "ryuji", texto: "...A Hana do clube de leitura? A Hana das placas? Eu passei um ano contando fofoca pra uma cantora.", proxima: "c4_04" },
     c4_04: { tipo: "narracao", sprite: null, texto: "Atrás do Ryuji, pela porta aberta da cabine 5, eu vejo. Sentados no sofá de couro falso, todos de uniforme da escola. Mochila no chão. Gravata solta. Como cinco alunos normais numa segunda-feira.", proxima: "c4_05" },
     c4_05: { tipo: "narracao", sprite: "kaito", texto: "O Kaito, com os braços cruzados, sem microfone, do jeito de quem foi arrastado. O Blake, ocupando metade do sofá, comendo batata frita. O Victor, em pé na mesa, que não pode subir. E, na ponta, segurando o outro microfone com as duas mãos, de óculos tortos, o Takeo.", proxima: "c4_06" },
     c4_06: { quem: "takeo", sprite: "takeo", texto: "Eles disseram que era estudo em grupo.", proxima: "c4_07" },
